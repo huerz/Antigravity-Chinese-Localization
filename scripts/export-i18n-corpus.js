@@ -81,10 +81,10 @@ const ICU_TEMPLATES = [
     id: 'home.greeting.good_to_see_you.named',
     category: 'greetings',
     en: "Good to see you, {name}. What's next?",
-    zhCN: '很高兴见到你，{name}。接下来做什么？',
+    zhCN: '很高兴见到您，{name}。接下来做什么？',
     example: {
       en: "Good to see you, Alex. What's next?",
-      zhCN: '很高兴见到你，Alex。接下来做什么？',
+      zhCN: '很高兴见到您，Alex。接下来做什么？',
     },
   },
 
@@ -93,10 +93,10 @@ const ICU_TEMPLATES = [
     id: 'quota.plan.label',
     category: 'quota',
     en: 'Your Plan: {plan}',
-    zhCN: '当前方案：{plan}',
+    zhCN: '当前套餐：{plan}',
     example: {
       en: 'Your Plan: Pro',
-      zhCN: '当前方案：Pro',
+      zhCN: '当前套餐：Pro',
     },
   },
   {
@@ -193,10 +193,10 @@ const ICU_TEMPLATES = [
     id: 'quota.baseline.refresh_on',
     category: 'quota',
     en: "Your plan's baseline quota will refresh on {date}.",
-    zhCN: '您当前方案的基础配额将于 {date} 刷新。',
+    zhCN: '您当前套餐的基础配额将于 {date} 刷新。',
     example: {
       en: "Your plan's baseline quota will refresh on Jan 1, 2027.",
-      zhCN: '您当前方案的基础配额将于 Jan 1, 2027 刷新。',
+      zhCN: '您当前套餐的基础配额将于 Jan 1, 2027 刷新。',
     },
   },
   {
@@ -774,7 +774,7 @@ function buildGlossaryMarkdown() {
     '3. **Proper nouns & literals (专有名词与字面量保留)**: Preserve product names (`Antigravity`, `Google DeepMind`, `Gemini`, `Claude`, `Swarm`, `Git`, `SSH`), file names (`view.json`, `members.json`), slash commands (`/swarm`, `/btw`), and `@mention` handles verbatim.',
     '4. **Placeholders & ICU MessageFormat (占位符与动态格式)**: Keep ICU parameter names (`{count}`, `{name}`, `{duration}`, `{seq}`) untouched, and adapt Chinese word order naturally rather than concatenating literal word-by-word fragments.',
     '5. **Concise UI voice (简洁自然的界面口吻)**: Prefer clear, concise imperative labels for buttons and menus (e.g., `清除筛选`, `加载更早动态`, `导出 GIF`) and polite, unambiguous phrasing for error and permission prompts.',
-    '6. **Ellipsis & second-person tone (省略号与第二人称)**: Mirror the source string\'s ellipsis style (`...` -> `...`, `…` -> `…`; avoid `……`). Choose “你” or “您” naturally according to sentence tone and context rather than forcing a rigid global replacement.',
+    '6. **Ellipsis & second-person tone (省略号与第二人称)**: Use a single Chinese ellipsis (`…`) at the end of Chinese UI strings (avoid `...` and `……`). Use the formal second person “您” consistently across zh-CN translations, while keeping source English strings unchanged.',
     '',
   ].join('\n');
 }

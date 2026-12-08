@@ -99,7 +99,8 @@ function createPackageInstaller({
   stopProcesses,
   stopTimeoutMs = 3000,
   securityToken,
-  writeLock
+  writeLock,
+  stateStore = null
 } = {}) {
   if (!workspaceDir || !releaseManager || typeof releaseManager.withCachedFile !== 'function' ||
       typeof getAppDir !== 'function' || typeof getResourcesDir !== 'function' || typeof isAppRunning !== 'function') {
@@ -281,13 +282,42 @@ function createPackageInstaller({
       checkOrigin(req);
       const params = await readBody(req);
       const runInstall = () => releaseManager.withCachedFile(params.cacheId, cache => install(cache, params));
-      if (writeLock && typeof writeLock.tryRun === 'function') {
-        return writeLock.tryRun(runInstall, {
-          owner: 'release-install',
-          conflictMessage: '已有汉化、恢复或安装操作正在进行，请等待完成后重试'
+      const runSerializedInstall = () => {
+        if (writeLock && typeof writeLock.tryRun === 'function') {
+          return writeLock.tryRun(runInstall, {
+            owner: 'release-install',
+            conflictMessage: '已有汉化、恢复或安装操作正在进行，请等待完成后重试'
+          });
+        }
+        return runInstall();
+      };
+      if (!stateStore) return runSerializedInstall();
+
+      const cleanUsername = params.username !== undefined ? sanitizeSingleSegmentUsername(params.username) : '';
+      const appDir = path.resolve(getAppDir(cleanUsername, params.useDefault !== false, params.customPath || ''));
+      const asarPath = path.join(path.resolve(getResourcesDir(appDir)), 'app.asar');
+      const locked = await stateStore.withTargetLock(asarPath, async () => {
+        await stateStore.setDesiredState({
+          asarPath,
+          desiredState: 'localized',
+          appVersion: readAsarPackageVersion(asarPath)
         });
-      }
-      return runInstall();
+        const installed = await runSerializedInstall();
+        let stateWarning = null;
+        try {
+          await stateStore.recordSuccess({
+            asarPath,
+            desiredState: 'localized',
+            appVersion: readAsarPackageVersion(asarPath),
+            fileHash: installed.sha256
+          });
+        } catch (error) {
+          stateWarning = error.message;
+        }
+        return { ...installed, stateWarning };
+      });
+      if (!locked.acquired) throw failure('同一客户端已有汉化检查或恢复操作正在进行', 409);
+      return locked.warning ? { ...locked.result, lockWarning: locked.warning } : locked.result;
     })().then(installed => {
       if (res.destroyed || res.writableEnded) return;
       res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });

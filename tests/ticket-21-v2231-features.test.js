@@ -132,7 +132,7 @@ check('动态数字短语', translate('Explored 3 files, ran 2 commands, edited 
 
 // 智能体与沙盒通用文案汉化
 check('Agent 状态文案 - Idle', translate('Idle'), '空闲');
-check('Agent 状态文案 - Thinking', translate('Thinking...'), '思考中...');
+check('Agent 状态文案 - Thinking', translate('Thinking...'), '思考中…');
 check('Settings 文案 - General', translate('General'), '通用');
 check('Settings 文案 - Sandbox', translate('Sandbox'), '沙盒');
 

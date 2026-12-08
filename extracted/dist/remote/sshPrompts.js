@@ -62,7 +62,7 @@ const CANCEL = { kind: 'cancel' };
 const PROMPT_PARTITION = 'ssh-prompt';
 /** The secret windows open now. */
 const promptWindows = new Set();
-const TOUCH_TITLE = '请轻触你的安全密钥';
+const TOUCH_TITLE = '请轻触您的安全密钥';
 /** Longer titles are cut: a host can name itself at length. */
 const MAX_TITLE_CHARS = 100;
 /** A path's last part: a key's file name. */

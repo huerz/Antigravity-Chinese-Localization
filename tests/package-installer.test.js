@@ -9,6 +9,7 @@ const os = require('os');
 const crypto = require('crypto');
 const { createReleaseManager } = require('../release-manager');
 const { createPackageInstaller } = require('../package-installer');
+const { createRecoveryStateStore } = require('../src/recovery-state');
 
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 
@@ -27,7 +28,7 @@ function makeMinimalAsar(version, marker = '') {
   return Buffer.concat([headerPickle, headerBuf, pkgJson]);
 }
 
-async function fixture(t, { isAppRunning, stopProcesses, stopTimeoutMs = 0 } = {}) {
+async function fixture(t, { isAppRunning, stopProcesses, stopTimeoutMs = 0, withState = false } = {}) {
   const workspaceDir = await fs.mkdtemp(path.join(os.tmpdir(), 'antigravity-install-test-'));
   const appDir = path.join(workspaceDir, 'fake-program');
   const resources = path.join(appDir, 'resources');
@@ -49,7 +50,10 @@ async function fixture(t, { isAppRunning, stopProcesses, stopTimeoutMs = 0 } = {
     size: localized.length, sha256, downloadedAt: '2026-10-15T00:00:00Z'
   }));
   const releaseManager = createReleaseManager({ workspaceDir });
-  const installer = createPackageInstaller({ workspaceDir, releaseManager,
+  const stateStore = withState
+    ? createRecoveryStateStore({ directory: path.join(workspaceDir, 'recovery-state') })
+    : null;
+  const installer = createPackageInstaller({ workspaceDir, releaseManager, stateStore,
     getAppDir(username, useDefault, customPath) { return useDefault ? appDir : customPath; },
     getResourcesDir(directory) { return path.join(directory, 'resources'); },
     isAppRunning: isAppRunning || (() => false), stopProcesses, stopTimeoutMs });
@@ -88,7 +92,7 @@ async function fixture(t, { isAppRunning, stopProcesses, stopTimeoutMs = 0 } = {
   }
   const stages = async () => (await fs.readdir(resources)).filter(name => name.endsWith('.stage'));
   const backups = async () => (await fs.readdir(resources)).filter(name => name.startsWith('app.asar.backup-') && name !== 'app.asar.backup-previous');
-  return { workspaceDir, appDir, resources, asarPath, original, localized, cacheId, cachePath, sha256, call, port, stages, backups };
+  return { workspaceDir, appDir, resources, asarPath, original, localized, cacheId, cachePath, sha256, stateStore, call, port, stages, backups };
 }
 
 test('selected cache installs with verified backup and skips identical repeated installation', async t => {
@@ -112,6 +116,17 @@ test('selected cache installs with verified backup and skips identical repeated 
   assert.deepEqual(await f.stages(), []);
   assert.equal((await f.call('/api/release-install', 'GET')).status, 405);
   assert.equal((await f.call('/unmanaged', 'GET')).status, 404);
+});
+
+test('release-package installation records localized intent and the committed target hash', async t => {
+  const f = await fixture(t, { withState: true });
+  const installed = await f.call();
+  assert.equal(installed.status, 200);
+  assert.equal(installed.body.success, true);
+  const target = await f.stateStore.readTarget(f.asarPath);
+  assert.equal(target.desiredState, 'localized');
+  assert.equal(target.appVersion, '1.0.0');
+  assert.equal(target.fileHash, f.sha256);
 });
 
 test('switching packages reuses backups by content and retains distinct contents', async t => {

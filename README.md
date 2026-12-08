@@ -110,7 +110,7 @@ node localize.js --now # 或无头命令行直接部署
 | **绝对物理免疫** | 叶子 `TextNode` 级 React 安全 | 严格免疫 Monaco 代码编辑器、Diff 视图、`INPUT`/`TEXTAREA`、用户气泡、AI 回复 Markdown 正文（`[data-markdown-root]`）与行内代码；模型名（Gemini 4 / Orchestrator / Claude 等）、相对时间与思考链保持原生英文。 |
 | **极致算力调度** | 吞吐量 `168 万次/秒` | 解耦 `src/dictionary.js` 与 `src/dom-translator.js`，前置 `O(1)` 哈希查找、ASCII 纯中文短路、DOM 祖先剪枝、`queueMicrotask` 帧聚合与 `coreWords` 100% 防夹生守卫。 |
 | **安全与轻量打包** | 约 `8.56 MiB` 官方瘦身规格 | 控制中心强制绑定 `127.0.0.1` + 一次性 CSRF 鉴权；双轨备份防白屏门禁；`--unpack-dir` 排除外置解包依赖，零体积膨胀。 |
-| **自动化质量门禁** | `84/84` 组 TDD + 三端 CI | 覆盖长对话零回流、AI 正文隔离、组合句与无障碍标签、主进程沙盒、AST 语法门禁、纯语料导出与 Windows 无 Node 离线桥接验证。 |
+| **自动化质量门禁** | `89/89` 组 TDD + 三端 CI | 覆盖长对话零回流、AI 正文隔离、组合句与无障碍标签、主进程沙盒、AST 语法门禁、纯语料导出与 Windows 无 Node 离线桥接验证。 |
 
 ---
 
@@ -130,9 +130,31 @@ node localize.js --check-status
 
 # 仅对已解包的 extracted 目录注入汉化文本（开发者调试用）
 node localize.js --apply-only
+
+# 切号工具写完账号数据后、重新启动客户端前调用；不会主动恢复陌生英文客户端
+node localize.js --post-account-switch --json
+
+# Windows：一次性启动自检，必要时恢复后启动客户端；执行完即退出，不驻留
+node localize.js --launch-localized
 ```
 
-> **参数白名单**：`localize.js` 接受上述参数及 macOS 的 `--launch-signed`。传入其它参数（包括旧版文档里曾出现、但从未实现的 `--restore`、`--extract-only`、`--pack-only`）会立即报错并以退出码 `1` 结束，不会再静默启动 Web 面板。
+也可双击 `启动汉化版.bat` 使用 Windows 启动自检。切号工具需要在“账号数据写完、客户端尚未重启”的节点调用 `--post-account-switch`；不支持该钩子的工具可改用启动器。主动恢复官方英文版后，状态账本会阻止自动重新汉化。
+
+### 外置自定义词典（Windows）
+
+主进程按需读取 `%APPDATA%\Antigravity-Chinese-Localization\zh-CN.json`，sandbox preload 通过 IPC 获取；也可用环境变量 `ANTIGRAVITY_I18N_DICT` 指定文件。保存后按 `Ctrl+R` 或重启客户端生效，无需重新打包 ASAR，也不会监视文件：
+
+```json
+{
+  "schemaVersion": 1,
+  "dictionary": { "File": "文件" },
+  "coreWords": { "Run": "运行" }
+}
+```
+
+外部词条覆盖内置词条；文件缺失或格式无效时回退内置词典。仅接受非空字符串，拒绝 `__proto__`、`prototype`、`constructor` 等危险键，不执行外部脚本。
+
+> **参数白名单**：`localize.js` 接受上述参数及 macOS 的 `--launch-signed`；`--json` 仅作为切号钩子的输出修饰参数。传入其它参数（包括旧版文档里曾出现、但从未实现的 `--restore`、`--extract-only`、`--pack-only`）会立即报错并以退出码 `1` 结束，不会再静默启动 Web 面板。
 
 ---
 

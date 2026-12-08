@@ -107,7 +107,7 @@ check('webviewPopupSecurity.js 包含 确定 按钮汉化', webviewSecuritySourc
 console.log('\n--- 4. UI 界面细节与动态保障断言 ---');
 const preloadSource = fs.readFileSync(path.join(distDir, 'preload.js'), 'utf-8');
 
-check('preload.js 包含 搜索自定义项... 占位符汉化', preloadSource.includes('搜索自定义项...'), true);
+check('preload.js 包含 搜索自定义项… 占位符汉化', preloadSource.includes('搜索自定义项…'), true);
 check('preload.js 包含 搜索框动态正则保障', preloadSource.includes('Search customizations'), true);
 check('preload.js 包含 自动化空状态单复数自适应正则', preloadSource.includes('No\\s+(?:automations?|自动化)\\s+yet'), true);
 check('preload.js 包含 第三方免责声明前缀匹配', preloadSource.includes('Google does not control the availability or functionality of third party developer tools'), true);
@@ -125,7 +125,7 @@ check('preload.js 包含 软件工程 汉化', preloadSource.includes('软件工
 check('preload.js 包含 涵盖编程、开发者工具与智能体管理的完整界面 汉化', preloadSource.includes('涵盖编程、开发者工具与智能体管理的完整界面。'), true);
 check('preload.js 包含 对话布局 (Chat Layout) 汉化', preloadSource.includes('对话布局'), true);
 check('preload.js 包含 铺满 (Fill) 汉化', preloadSource.includes('铺满'), true);
-check('preload.js 包含 搜索快捷键... 汉化', preloadSource.includes('搜索快捷键...'), true);
+check('preload.js 包含 搜索快捷键… 汉化', preloadSource.includes('搜索快捷键…'), true);
 check('preload.js 包含 搜索快捷键正则保障', preloadSource.includes('(?:Search|搜索)\\s+shortcuts'), true);
 check('preload.js 包含 浏览器操作控制规则描述汉化', preloadSource.includes('配置浏览器子智能体（通过 /browser 调用）允许和拒绝访问的 URL。需要 Google Chrome。'), true);
 check('preload.js 包含 自动置顶 (Auto Pin) 汉化', preloadSource.includes('自动置顶'), true);
@@ -149,7 +149,7 @@ const asarSource = fs.readFileSync(readyAsarPath).toString('utf-8');
 
 check('app.asar.ready 包含 连接设备', asarSource.includes('连接设备'), true);
 check('app.asar.ready 包含 连接信息…', asarSource.includes('连接信息…'), true);
-check('app.asar.ready 包含 搜索自定义项...', asarSource.includes('搜索自定义项...'), true);
+check('app.asar.ready 包含 搜索自定义项…', asarSource.includes('搜索自定义项…'), true);
 check('app.asar.ready 包含 暂无自动化', asarSource.includes('暂无自动化'), true);
 check('app.asar.ready 包含 第三方免责声明汉化', asarSource.includes('Google 不控制第三方开发者工具的可用性或功能'), true);
 check('app.asar.ready 包含 复制项目名称', asarSource.includes('复制项目名称'), true);
@@ -161,7 +161,7 @@ check('app.asar.ready 包含 自定义排序', asarSource.includes('自定义排
 check('app.asar.ready 包含 界面布局', asarSource.includes('界面布局'), true);
 check('app.asar.ready 包含 对话布局', asarSource.includes('对话布局'), true);
 check('app.asar.ready 包含 铺满', asarSource.includes('铺满'), true);
-check('app.asar.ready 包含 搜索快捷键...', asarSource.includes('搜索快捷键...'), true);
+check('app.asar.ready 包含 搜索快捷键…', asarSource.includes('搜索快捷键…'), true);
 check('app.asar.ready 包含 浏览器操作控制规则描述', asarSource.includes('配置浏览器子智能体（通过 /browser 调用）允许和拒绝访问的 URL。需要 Google Chrome。'), true);
 check('app.asar.ready 包含 自动置顶', asarSource.includes('自动置顶'), true);
 check('app.asar.ready 包含 选择 Antigravity 的声音', asarSource.includes('选择 Antigravity 的声音'), true);

@@ -114,20 +114,20 @@ const asarSource = fs.readFileSync(readyAsarPath, 'utf-8');
 
 check('localize.js 包含 2.29.1 扩展市场全量插件补充分组', localizeSource.includes('2.29.1 扩展市场全量插件、提示词与生态卡片汉化'), true);
 check('preload.js 包含 2.29.1 扩展市场全量插件补充分组', preloadSource.includes('2.29.1 扩展市场全量插件、提示词与生态卡片汉化'), true);
-check('preload.js 包含 Notion 插件描述汉化', preloadSource.includes('通过 Notion MCP 服务器将 Antigravity 连接到你的 Notion 工作区'), true);
-check('preload.js 包含 Notion 提示词配置汉化', preloadSource.includes('配置 Notion，以便你可以将我的工作区作为上下文使用'), true);
+check('preload.js 包含 Notion 插件描述汉化', preloadSource.includes('通过 Notion MCP 服务器将 Antigravity 连接到您的 Notion 工作区'), true);
+check('preload.js 包含 Notion 提示词配置汉化', preloadSource.includes('配置 Notion，以便您可以将我的工作区作为上下文使用'), true);
 check('preload.js 包含 Notion 提示词实施计划汉化', preloadSource.includes('将 Notion 中的这份规范转换为带有具体任务的实施计划'), true);
 check('preload.js 包含 Stripe 插件描述汉化', preloadSource.includes('接受在线付款并拓展业务。Stripe 官方 MCP 服务器让 AI 智能体能够管理客户'), true);
 check('preload.js 包含 Semrush 插件描述汉化', preloadSource.includes('基于实时 Semrush 数据的专业 SEO 工作流'), true);
-check('preload.js 包含 Wispr Flow 会议笔记描述汉化', preloadSource.includes('搜索并阅读你的 Wispr Flow 会议笔记、语音转写文本'), true);
-check('preload.js 包含 Looker 插件描述汉化', preloadSource.includes('连接到你的托管 Looker MCP 服务器以探索数据'), true);
-check('preload.js 包含 invideo 插件描述汉化', preloadSource.includes('将你的智能体连接到 invideo AI 原生视频编辑器'), true);
+check('preload.js 包含 Wispr Flow 会议笔记描述汉化', preloadSource.includes('搜索并阅读您的 Wispr Flow 会议笔记、语音转写文本'), true);
+check('preload.js 包含 Looker 插件描述汉化', preloadSource.includes('连接到您的托管 Looker MCP 服务器以探索数据'), true);
+check('preload.js 包含 invideo 插件描述汉化', preloadSource.includes('将您的智能体连接到 invideo AI 原生视频编辑器'), true);
 check('preload.js 包含 Neo4j 插件描述汉化', preloadSource.includes('Neo4j 图数据库智能体技能——编写 Cypher 查询'), true);
 check('preload.js 包含 第三方开发者工具免责声明汉化', preloadSource.includes('Google 不控制第三方开发者工具的可用性或功能'), true);
 check('preload.js 包含 plugin for Antigravity 通用动态正则', preloadSource.includes('Antigravity 的 $1 插件'), true);
-check('preload.js 包含 OAuth 浏览器授权通用动态正则', preloadSource.includes('首次调用 $1 工具时会打开浏览器窗口以授权你的工作区。'), true);
+check('preload.js 包含 OAuth 浏览器授权通用动态正则', preloadSource.includes('首次调用 $1 工具时会打开浏览器窗口以授权您的工作区。'), true);
 
-check('app.asar.ready 包含 Notion 插件描述汉化', asarSource.includes('通过 Notion MCP 服务器将 Antigravity 连接到你的 Notion 工作区'), true);
+check('app.asar.ready 包含 Notion 插件描述汉化', asarSource.includes('通过 Notion MCP 服务器将 Antigravity 连接到您的 Notion 工作区'), true);
 check('app.asar.ready 包含 Stripe 插件描述汉化', asarSource.includes('接受在线付款并拓展业务。Stripe 官方 MCP 服务器让 AI 智能体能够管理客户'), true);
 check('app.asar.ready 包含 第三方开发者工具免责声明汉化', asarSource.includes('Google 不控制第三方开发者工具的可用性或功能'), true);
 
@@ -174,7 +174,7 @@ check('preload.js 包含 Business 汉化', preloadSource.includes('商业与商�
 
 check('preload.js 包含 设计、创意与媒体工具 描述汉化', preloadSource.includes('设计、创意与媒体工具。'), true);
 check('preload.js 包含 生产力与项目管理 描述汉化', preloadSource.includes('规划工作、跟踪事务、签署文档并管理笔记与文件。'), true);
-check('preload.js 包含 云托管与部署 描述汉化', preloadSource.includes('部署并托管你的应用程序、网站及其后端服务。'), true);
+check('preload.js 包含 云托管与部署 描述汉化', preloadSource.includes('部署并托管您的应用程序、网站及其后端服务。'), true);
 check('preload.js 包含 开发者工具 描述汉化', preloadSource.includes('用于构建、测试、保护和运行应用程序的 API、服务与工具。'), true);
 check('preload.js 包含 商业与商务 描述汉化', preloadSource.includes('支付、CRM、记账、数据、身份识别、客户支持、营销和工作流自动化。'), true);
 
@@ -188,10 +188,10 @@ console.log('\n--- 7. 搜索框 placeholder、第三方隐私声明与自动化�
 check('preload.js 包含 placeholder 属性前置放行翻译机制', preloadSource.includes("['placeholder', 'title', 'aria-label'].forEach(attr =>") && preloadSource.includes('shouldSkipNode(node)'), true);
 check('preload.js 包含 暂无自动化 (No automations yet) 汉化', preloadSource.includes('暂无自动化'), true);
 check('preload.js 包含 自动化空状态描述长句汉化', preloadSource.includes('按计划定时运行提示词，例如每天早晨汇总昨天的更改。运行记录将显示在此处。'), true);
-check('preload.js 包含 第三方免责声明前序句汉化', preloadSource.includes('Google 不控制第三方开发者工具的可用性或功能。连接到你的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅：'), true);
+check('preload.js 包含 第三方免责声明前序句汉化', preloadSource.includes('Google 不控制第三方开发者工具的可用性或功能。连接到您的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅：'), true);
 
 check('app.asar.ready 包含 暂无自动化 汉化', asarSource.includes('暂无自动化'), true);
-check('app.asar.ready 包含 搜索自定义项... 汉化', asarSource.includes('搜索自定义项...'), true);
+check('app.asar.ready 包含 搜索自定义项… 汉化', asarSource.includes('搜索自定义项…'), true);
 check('app.asar.ready 包含 自动化空状态描述 汉化', asarSource.includes('按计划定时运行提示词，例如每天早晨汇总昨天的更改。运行记录将显示在此处。'), true);
 
 

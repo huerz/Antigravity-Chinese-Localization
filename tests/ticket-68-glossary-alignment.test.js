@@ -51,7 +51,7 @@ check('Insufficient AI Credits', translateString('Insufficient AI Credits'), 'AI
 check(
   '模型配额与 AI 点数说明',
   translateString('View your available model quota and AI credits. Model quota refreshes periodically based on your plan. Enable AI Credit Overages to continue using models when your quota is exhausted.'),
-  '查看您的可用模型配额与 AI 点数。模型配额会根据您的订阅计划定期刷新。配额耗尽后，可开启 AI 点数超限使用以继续体验。'
+  '查看您的可用模型配额与 AI 点数。模型配额会根据您的套餐定期刷新。配额耗尽后，可开启 AI 点数超限使用以继续体验。'
 );
 
 // 3. 全角中文标点与无多余空格规范
@@ -113,11 +113,11 @@ check(
   0
 );
 check(
-  '词典省略号写法与英文原词 100% 对齐且无双中文省略号 ……',
+  '中文译文省略号统一为 …，不使用 ASCII ... 或双省略号 ……',
   entries.filter(([k, v]) => {
     if (v.includes('……')) return true;
-    if (k.includes('...') && v.includes('…')) return true;
     if (k.includes('…') && v.includes('...')) return true;
+    if (/[一-龥]/.test(v) && v.includes('...')) return true;
     return false;
   }).length,
   0

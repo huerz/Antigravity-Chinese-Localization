@@ -7,6 +7,7 @@ const { spawn } = require('child_process');
 
 const tests = [
   'ticket-01-translation.test.js',
+  'translation-quality.test.js',
   'ticket-02-dom-skip.test.js',
   'ticket-03-workflow-safety.test.js',
   'ticket-04-slash-commands.test.js',
@@ -28,6 +29,9 @@ const tests = [
   'ticket-20-v2230-features.test.js',
   'ticket-21-v2231-features.test.js',
   'ticket-22-auto-restore-on-update.test.js',
+  'guided-recovery.test.js',
+  'external-dictionary.test.js',
+  'recovery-cli.test.js',
   'macos-auto-restore-launcher.test.js',
   'macos-signed-launch.test.js',
   'ticket-23-v2240-features.test.js',

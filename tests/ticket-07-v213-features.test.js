@@ -73,7 +73,7 @@ check('Cancel questionnaire and stop the agent 汉化', translateString('Cancel 
 // 3. Git Amend 追加提交操作
 console.log('\n--- Git Amend 追加提交测试 ---');
 check('Amend 独立词条汉化', translateString('Amend'), '追加提交');
-check('Amending... 动态操作态汉化', translateString('Amending...'), '正在追加提交...');
+check('Amending... 动态操作态汉化', translateString('Amending...'), '正在追加提交…');
 check('Amend staged changes into the current commit 汉化', translateString('Amend staged changes into the current commit'), '将已暂存改动追加合并至当前提交');
 check('Stage and amend all changes into the current commit 汉化', translateString('Stage and amend all changes into the current commit'), '暂存并将所有改动追加合并至当前提交');
 check('Amend succeeded 汉化', translateString('Amend succeeded'), '追加提交成功');

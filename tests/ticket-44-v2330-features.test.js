@@ -275,7 +275,7 @@ check('快捷键方案: Keybinding Scheme / VS Code Default / Antigravity (AGY) 
 check('快捷键冲突提示: Conflicts with "Toggle Terminal"', translateString('Conflicts with "Toggle Terminal"'), '与“Toggle Terminal”冲突');
 
 // Marketplace Bundles & Source Review
-check('插件市场组合包: Bundles / Loading bundle', [translateString('Bundles'), translateString('Loading bundle')], ['插件组合包', '正在加载插件组合包...']);
+check('插件市场组合包: Bundles / Loading bundle', [translateString('Bundles'), translateString('Loading bundle')], ['插件组合包', '正在加载插件组合包…']);
 check('组合包安装完成通知: Added Cloud Pack and installed 3 plugins.', translateString('Added Cloud Pack and installed 3 plugins.'), '已添加 Cloud Pack 并安装 3 个插件。');
 check('源码安全审查弹窗标题与警示正文', [
   translateString('Review bundle before adding'),
@@ -288,9 +288,9 @@ check('源码安全审查弹窗标题与警示正文', [
 // Step Plan & Setup Routine & Remote SSH & Regression Guards
 check('步骤计划卡片进度: Plan, 2 of 5 steps done', translateString('Plan, 2 of 5 steps done'), '计划：已完成 2 / 5 步');
 check('步骤计划失败摘要: 2/5 steps · 1 failed. Show plan', translateString('2/5 steps · 1 failed. Show plan'), '2/5 步 · 1 失败。显示计划');
-check('Remote SSH 登录归属动态提示', translateString("You're signing in on devbox. Your sign-in stays on that machine."), '你正在 devbox 上登录。登录状态将保存在该机器上。');
-check('顶配 Google AI Ultra 订阅状态说明汉化', translateString('You are subscribed to the best Google AI plan.'), '您已订阅最高等级的 Google AI 计划。');
-check('账户页 Your Plan 动态等级名称汉化', translateString('Your Plan: Google AI Ultra'), '您的计划：Google AI Ultra');
+check('Remote SSH 登录归属动态提示', translateString("You're signing in on devbox. Your sign-in stays on that machine."), '您正在 devbox 上登录。登录状态将保存在该机器上。');
+check('顶配 Google AI Ultra 订阅状态说明汉化', translateString('You are subscribed to the best Google AI plan.'), '您已订阅最高等级的 Google AI 套餐。');
+check('账户页 Your Plan 动态等级名称汉化', translateString('Your Plan: Google AI Ultra'), '当前套餐：Google AI Ultra');
 check('Orchestrator (Carbon) 悬浮说明气泡汉化', translateString('Carbon that may offload routine steps to Hydrogen. Same Carbon-level quality, fewer tokens used.'), '由 Carbon 主导，可将常规步骤分流至 Hydrogen 执行。保持 Carbon 级输出质量，消耗更少 Token。');
 check('Orchestrator (Argon) 悬浮说明气泡汉化', translateString('Argon that may offload routine steps to Hydrogen. Same Argon-level quality, fewer tokens used.'), '由 Argon 主导，可将常规步骤分流至 Hydrogen 执行。保持 Argon 级输出质量，消耗更少 Token。');
 check('Orchestrator 动态模型组合正则兜底', translateString('Oxygen that may offload routine steps to Hydrogen. Same Oxygen-level quality, fewer tokens used.'), '由 Oxygen 主导，可将常规步骤分流至 Hydrogen 执行。保持 Oxygen 级输出质量，消耗更少 Token。');

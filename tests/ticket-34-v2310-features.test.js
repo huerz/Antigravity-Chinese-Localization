@@ -89,7 +89,7 @@ const preloadSource = fs.readFileSync(path.join(distDir, 'preload.js'), 'utf-8')
 check('preload.js 包含 自动置顶 (Auto Pin) 汉化', preloadSource.includes('自动置顶'), true);
 check('preload.js 包含 选择 Antigravity 的声音 汉化', preloadSource.includes('选择 Antigravity 的声音'), true);
 check('preload.js 包含 清晰友好 声音特性描述汉化', preloadSource.includes('清晰友好'), true);
-check('preload.js 包含 搜索快捷键... 汉化', preloadSource.includes('搜索快捷键...'), true);
+check('preload.js 包含 搜索快捷键… 汉化', preloadSource.includes('搜索快捷键…'), true);
 check('preload.js 包含 界面布局 汉化', preloadSource.includes('界面布局'), true);
 check('preload.js 包含 对话布局 汉化', preloadSource.includes('对话布局'), true);
 check('preload.js 包含 铺满 汉化', preloadSource.includes('铺满'), true);
@@ -104,7 +104,7 @@ check('app.asar.ready 包含 连接信息…', asarSource.includes('连接信息
 check('app.asar.ready 包含 自动置顶', asarSource.includes('自动置顶'), true);
 check('app.asar.ready 包含 选择 Antigravity 的声音', asarSource.includes('选择 Antigravity 的声音'), true);
 check('app.asar.ready 包含 清晰友好', asarSource.includes('清晰友好'), true);
-check('app.asar.ready 包含 搜索快捷键...', asarSource.includes('搜索快捷键...'), true);
+check('app.asar.ready 包含 搜索快捷键…', asarSource.includes('搜索快捷键…'), true);
 check('app.asar.ready 包含 界面布局', asarSource.includes('界面布局'), true);
 check('app.asar.ready 包含 对话布局', asarSource.includes('对话布局'), true);
 check('app.asar.ready 包含 铺满', asarSource.includes('铺满'), true);

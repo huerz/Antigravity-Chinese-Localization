@@ -407,6 +407,17 @@ async function executeAutoRestore({
       };
     }
 
+    let originalTargetHash;
+    try {
+      originalTargetHash = await hashFile(asarPath);
+    } catch (err) {
+      return {
+        success: false,
+        code: 'INSTALL_FAILED',
+        message: `无法确认当前 app.asar 指纹，已停止恢复: ${err.message}`
+      };
+    }
+
     let createdBackupPath = null;
     try {
       const backupStat = await assertNotLink(standardBackup, 'app.asar.bak');
@@ -472,8 +483,32 @@ async function executeAutoRestore({
           normalizeVersion(readAsarPackageVersion(asarPath)) !== appNorm) {
         throw new Error('客户端或暂存汉化包版本已变化，已阻止覆盖，请重新检查后重试');
       }
-      // 3. 原子重命名覆盖目标
+      if (typeof isAppRunning === 'function') {
+        let running;
+        try {
+          running = Boolean(await isAppRunning());
+        } catch (err) {
+          const checkError = new Error(`无法确认 Antigravity 进程状态，已安全中止覆盖: ${err.message}`);
+          checkError.recoveryCode = 'PROCESS_CHECK_FAILED';
+          throw checkError;
+        }
+        if (running) {
+          const runningError = new Error('恢复准备期间 Antigravity 已重新启动，已中止覆盖。');
+          runningError.recoveryCode = 'APP_RUNNING';
+          throw runningError;
+        }
+      }
+      // 版本相同不代表字节相同：官方更新器或其它安装器可能在准备期间改写目标。
+      if (await hashFile(asarPath) !== originalTargetHash) {
+        const changedError = new Error('客户端 app.asar 在恢复期间被其他程序修改，已保留当前文件。');
+        changedError.recoveryCode = 'TARGET_CHANGED';
+        throw changedError;
+      }
+      // 3. 原子重命名覆盖目标，并验证提交后的实际字节。
       await fsp.rename(stagePath, asarPath);
+      if (await hashFile(asarPath) !== stageHash) {
+        throw new Error('汉化包提交后的 SHA256 校验失败，请重新检查客户端状态');
+      }
 
       return {
         success: true,
@@ -491,7 +526,7 @@ async function executeAutoRestore({
       } catch (_) {}
       return {
         success: false,
-        code: 'INSTALL_FAILED',
+        code: err.recoveryCode || 'INSTALL_FAILED',
         message: `覆盖汉化补丁失败: ${err.message}`
       };
     }

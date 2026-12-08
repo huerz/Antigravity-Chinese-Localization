@@ -27,8 +27,8 @@ const { translateString } = loadTranslatorSandbox();
 // 1. 权限作用域提示（tag tooltip）：两条固定串 + 项目名插值
 // -----------------------------------------------------------------------------
 console.log('--- 1. 权限作用域提示 ---');
-check('本机作用域', translateString('Your This Computer setting'), '沿用你在「本机」的设置');
-check('远程作用域', translateString('Your Remote setting'), '沿用你在「远程」的设置');
+check('本机作用域', translateString('Your This Computer setting'), '沿用您在「本机」的设置');
+check('远程作用域', translateString('Your Remote setting'), '沿用您在「远程」的设置');
 check('项目作用域（中文项目名）', translateString('清理C盘 setting'), '沿用「清理C盘」的设置');
 check('项目作用域（小写连字符工程名）', translateString('my-app setting'), '沿用「my-app」的设置');
 check('项目作用域（小写多段工程名）', translateString('deepseek-harness setting'), '沿用「deepseek-harness」的设置');

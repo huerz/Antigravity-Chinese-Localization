@@ -117,7 +117,7 @@ const staticChecks = [
   ['Set up or change a remote automation in chat', '在对话中设置或修改远程自动化'],
   [
     'Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.',
-    '描述要运行的任务及时间，智能体会补充询问细节并为你配置计划调度。',
+    '描述要运行的任务及时间，智能体会补充询问细节并为您配置调度。',
   ],
   ['Set up in chat', '在对话中设置'],
 
@@ -125,7 +125,7 @@ const staticChecks = [
   ['People', '成员'],
   ['1 person', '1 人'],
   ['1 other', '其他 1 人'],
-  ['Remove your reaction', '移除你的回应'],
+  ['Remove your reaction', '移除您的回应'],
   ['Thumbs up', '赞'],
   ['Thumbs down', '踩'],
   ['Thread link copied', '已复制线程链接'],
@@ -137,11 +137,11 @@ const staticChecks = [
   ['Sign-in is currently unavailable.', '当前无法使用登录功能。'],
   ['Add & apply', '添加并应用'],
   ['Enable & apply', '启用并应用'],
-  ['Adding...', '正在添加...'],
-  ['Enabling...', '正在启用...'],
+  ['Adding...', '正在添加…'],
+  ['Enabling...', '正在启用…'],
   ['Unnamed Theme', '未命名主题'],
   ["Couldn't load link title", '无法加载链接标题'],
-  ["You don't have access to this link, so its title couldn't be added.", '你没有此链接的访问权限，因此无法添加其标题。'],
+  ["You don't have access to this link, so its title couldn't be added.", '您没有此链接的访问权限，因此无法添加其标题。'],
   ["Timed out fetching the link's title.", '获取链接标题超时。'],
   ["Couldn't fetch the link's title.", '无法获取链接标题。'],
   ['Too many queued sandbox preview requests', '沙盒预览请求排队过多'],
@@ -194,11 +194,11 @@ const dynamicChecks = [
   ["Couldn't load Linear $1 link title", '无法加载 Linear $1 链接标题'],
   [
     "You don't have access to this Google Drive link, so its title couldn't be added.",
-    '你没有此 Google Drive 链接的访问权限，因此无法添加其标题。',
+    '您没有此 Google Drive 链接的访问权限，因此无法添加其标题。',
   ],
   [
     "You don't have access to this Figma $& link, so its title couldn't be added.",
-    '你没有此 Figma $& 链接的访问权限，因此无法添加其标题。',
+    '您没有此 Figma $& 链接的访问权限，因此无法添加其标题。',
   ],
   ["Timed out fetching the Google Drive link's title.", '获取 Google Drive 链接标题超时。'],
   ["Couldn't fetch the Notion link's title.", '无法获取 Notion 链接标题。'],
@@ -211,13 +211,13 @@ const dynamicChecks = [
   ['and 1 other', '以及其他 1 人'],
   ['and 4 others', '以及其他 4 人'],
   ['Alice and 1 other', 'Alice 以及其他 1 人'],
-  ['You and 1 other', '你 以及其他 1 人'],
+  ['You and 1 other', '您 以及其他 1 人'],
   ['Alice, Bob, and 2 others', 'Alice、Bob 以及其他 2 人'],
   ['1 person reacted with 👍', '1 人添加了回应 👍'],
   ['5 people reacted with 👍', '5 人添加了回应 👍'],
   ['Alice and 2 others reacted with 👍', 'Alice 以及其他 2 人添加了回应 👍'],
   ['Alice, Bob, and 3 others reacted with heart', 'Alice、Bob 以及其他 3 人添加了回应 爱心'],
-  ['You and Alice reacted with 👍', '你 和 Alice 添加了回应 👍'],
+  ['You and Alice reacted with 👍', '您 和 Alice 添加了回应 👍'],
   ['Alice Johnson, Bob Williams, and Carol Davis reacted with 👍', 'Alice Johnson、Bob Williams 和 Carol Davis 添加了回应 👍'],
   ['Christopher Alexander and Elizabeth Montgomery reacted with 👍', 'Christopher Alexander 和 Elizabeth Montgomery 添加了回应 👍'],
   ['Alice reacted with 👍', 'Alice 添加了回应 👍'],
@@ -341,7 +341,7 @@ check(
     preloadJs.includes('付费版 Pro') &&
     preloadJs.includes('升级以获取访问权限') &&
     preloadJs.includes('在对话中设置或修改远程自动化') &&
-    preloadJs.includes('移除你的回应') &&
+    preloadJs.includes('移除您的回应') &&
     wizardPreloadJs.includes('付费版 Pro') &&
     wizardPreloadJs.includes('在对话中设置或修改远程自动化'),
   true

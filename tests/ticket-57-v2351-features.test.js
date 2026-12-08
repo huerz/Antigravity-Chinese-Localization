@@ -71,7 +71,7 @@ const staticChecks = [
   ['Ask questions, report issues, and discuss features', '提问交流、反馈问题并讨论功能特性'],
   ['Screenshot must be under 10 MB', '截图文件大小必须小于 10 MB'],
   ['Attaching logs requires an email address', '附加日志需要提供电子邮箱地址'],
-  ['Submitting...', '正在提交...'],
+  ['Submitting...', '正在提交…'],
   // Hooks 与组织白名单
   ['Organization MCP Allowlist (Read-Only)', '组织 MCP 白名单（只读）'],
   ["These MCP allowlist rules are enforced by your organization's administrator.", '这些 MCP 白名单规则由您的组织管理员强制执行。'],
@@ -111,8 +111,8 @@ const staticChecks = [
   ['Open Mermaid diagram preview', '打开 Mermaid 图表预览'],
   ['✓ Target set', '✓ 已设置目标'],
   ['Match Condition (CEL)', '匹配条件 (CEL)'],
-  ['Generating commit message...', '正在生成提交信息...'],
-  ['Committing...', '正在提交...'],
+  ['Generating commit message...', '正在生成提交信息…'],
+  ['Committing...', '正在提交…'],
   ['All changes since the branch point', '自当前分支起点以来的所有更改'],
 ];
 

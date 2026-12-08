@@ -1245,7 +1245,7 @@ if (!isRemoteWindow) {
     window.__agyDomTranslatorInitialized = true;
   }
   // 2.29.1 扩展市场全量插件、提示词与生态卡片汉化
-  const dictionary = {
+  const embeddedDictionary = {
     "File": "文件",
     "Edit": "编辑",
     "View": "视图",
@@ -1285,7 +1285,7 @@ if (!isRemoteWindow) {
     "Antigravity IDE": "Antigravity IDE 编辑器",
     "Download the Antigravity IDE": "下载 Antigravity IDE",
     "Explore the new Antigravity": "探索全新 Antigravity",
-    "Setting up…": "正在启动/设置中…",
+    "Setting up…": "正在设置…",
     "Agent": "智能体",
     "Agents": "智能体",
     "Subagent": "子智能体",
@@ -1309,7 +1309,7 @@ if (!isRemoteWindow) {
     "Pending": "等待中",
     "Running": "正在运行",
     "Completed": "已完成",
-    "Failed": "已失败",
+    "Failed": "失败",
     "Branch": "分支",
     "Merge": "合并",
     "Conflict": "冲突",
@@ -1318,10 +1318,10 @@ if (!isRemoteWindow) {
     "Grep Search": "全局搜索",
     "Active Agents": "活跃智能体",
     "No agents running": "没有运行中的智能体",
-    "Active Workspace": "活动工作区",
+    "Active Workspace": "当前工作区",
     "Search": "搜索",
-    "Search...": "搜索...",
-    "Type a command...": "输入命令...",
+    "Search...": "搜索…",
+    "Type a command...": "输入命令…",
     "Settings & Preferences": "设置与偏好",
     "General": "通用",
     "Themes": "主题",
@@ -1335,10 +1335,10 @@ if (!isRemoteWindow) {
     "Progress": "进度",
     "Logs": "日志",
     "Console": "控制台",
-    "Running task...": "任务运行中...",
+    "Running task...": "任务运行中…",
     "Task completed successfully": "任务成功完成",
     "An error occurred": "发生错误",
-    "Connecting to Language Server...": "正在连接语言服务器...",
+    "Connecting to Language Server...": "正在连接语言服务器…",
     "Connecting to Language Server…": "正在连接语言服务器…",
     "Language Server": "语言服务器",
     "Connected": "已连接",
@@ -1357,7 +1357,7 @@ if (!isRemoteWindow) {
     "Advanced Agentic Coding": "高级智能体编码",
     "Welcome to Antigravity": "欢迎使用 Antigravity",
     "Get Started": "开始使用",
-    "Create an agent to get started": "创建一个智能体以开始",
+    "Create an agent to get started": "创建智能体开始使用",
     "New Agent": "新建智能体",
     "Agent Name": "智能体名称",
     "System Prompt": "系统提示词",
@@ -1374,7 +1374,7 @@ if (!isRemoteWindow) {
     "timer": "定时器",
     "Timers": "定时器",
     "Cron Jobs": "计划任务",
-    "Schedule": "计划调度",
+    "Schedule": "调度",
     "Directory analysis": "目录分析",
     "File edit": "文件编辑",
     "Command execution": "命令执行",
@@ -1452,18 +1452,18 @@ if (!isRemoteWindow) {
     "Official Google plugins": "Google 官方插件",
     "Official Google plugins designed for Antigravity.": "专为 Antigravity 设计的 Google 官方扩展插件。",
     "Plugins are packaged collections of skills and MCPs to help the Agent in Antigravity work with Google developer products. You can always change your choices in Settings.": "插件是技能与 MCP 服务器的打包集合，用于帮助 Antigravity 中的智能体更好地协同 Google 开发者产品。您可以随时在设置中更改配置。",
-    "Plugins are packaged collections of skills and MCPs to help the Agent in Antigravity work with Google developer products. You can always change your choices in Settings": "插件是技能和 MCP 的打包集合，用于协助 Antigravity 中的智能体使用 Google 开发者产品。你可以随时在设置中更改你的选择",
+    "Plugins are packaged collections of skills and MCPs to help the Agent in Antigravity work with Google developer products. You can always change your choices in Settings": "插件是技能和 MCP 的打包集合，用于协助 Antigravity 中的智能体使用 Google 开发者产品。您可以随时在设置中更改您的选择",
     "Plugins are packaged collections of skills and MCPs to help the Agent in Antigravity work with Google developer products.": "插件是技能与 MCP 服务器的打包集合，用于帮助 Antigravity 中的智能体更好地协同 Google 开发者产品。",
     "Plugins are packaged collections of skills and MCPs to help the Agent in Antigravity work with Google developer products": "插件是技能和 MCP 的打包集合，用于协助 Antigravity 中的智能体使用 Google 开发者产品",
     "You can always change your choices in Settings.": "您可以随时在设置中更改配置。",
-    "You can always change your choices in Settings": "你可以随时在设置中更改你的选择",
+    "You can always change your choices in Settings": "您可以随时在设置中更改您的选择",
     "Plugins are packaged collections of skills and MCPs to help the Agent in": "插件是技能和 MCP 的打包集合，用于协助智能体在",
-    "Antigravity work with Google developer products. You can always change your choices in Settings.": "Antigravity 中协同 Google 开发者产品工作。你可以随时在设置中更改你的选择。",
-    "Antigravity work with Google developer products. You can always change your choices in Settings": "Antigravity 中协同 Google 开发者产品工作。你可以随时在设置中更改你的选择",
+    "Antigravity work with Google developer products. You can always change your choices in Settings.": "Antigravity 中协同 Google 开发者产品工作。您可以随时在设置中更改您的选择。",
+    "Antigravity work with Google developer products. You can always change your choices in Settings": "Antigravity 中协同 Google 开发者产品工作。您可以随时在设置中更改您的选择",
     "Antigravity work with Google developer products.": "Antigravity 中协同 Google 开发者产品工作。",
     "Antigravity work with Google developer products": "Antigravity 中协同 Google 开发者产品工作",
-    "work with Google developer products. You can always change your choices in Settings.": "协同 Google 开发者产品工作。你可以随时在设置中更改你的选择。",
-    "work with Google developer products. You can always change your choices in Settings": "协同 Google 开发者产品工作。你可以随时在设置中更改你的选择",
+    "work with Google developer products. You can always change your choices in Settings.": "协同 Google 开发者产品工作。您可以随时在设置中更改您的选择。",
+    "work with Google developer products. You can always change your choices in Settings": "协同 Google 开发者产品工作。您可以随时在设置中更改您的选择",
     "work with Google developer products.": "协同 Google 开发者产品工作。",
     "work with Google developer products": "协同 Google 开发者产品工作",
     "Plugins built and maintained by Google to extend Antigravity capabilities.": "由 Google 官方构建并维护，用于全面扩展 Antigravity 各项能力的插件。",
@@ -1509,11 +1509,11 @@ if (!isRemoteWindow) {
     "Add Stripe": "添加 Stripe",
     "Access and clone GitHub repositories in remote projects": "在远程项目中访问和克隆 GitHub 仓库",
     "Featured": "精选",
-    "Search plugins...": "搜索插件...",
+    "Search plugins...": "搜索插件…",
     "Search plugins": "搜索插件",
     "No plugins found": "未找到相关插件",
     "No plugins installed": "尚未安装任何插件",
-    "Loading plugins...": "正在加载插件列表...",
+    "Loading plugins...": "正在加载插件列表…",
     "Failed to load plugins": "加载插件列表失败",
     "Reload plugins": "重新加载插件",
     "Check for plugin updates": "检查插件更新",
@@ -1527,7 +1527,7 @@ if (!isRemoteWindow) {
     "Add authentication and user management with Clerk. Skills for setup, frameworks, organizations, billing, webhooks, and testing, plus the Clerk MCP server.": "使用 Clerk 添加身份验证和用户管理。包含用于配置、框架集成、组织、计费、Webhook 与测试的技能，以及 Clerk MCP 服务器。",
     "Build, test, and manage n8n workflows and Agents through your instance MCP server. Use official skills for node setup, credentials, and debugging.": "通过 n8n 实例的 MCP 服务器构建、测试和管理工作流及智能体。使用官方技能进行节点配置、凭据管理和调试。",
     "Salaries, jobs & career advice. Levels.fyi is your career companion to ensure you get paid fairly and find jobs you'll love.": "通过 Levels.fyi 查看薪酬和职位信息、获取职业建议，了解合理薪资并寻找心仪工作。",
-    "Read-only marketing analytics: report spend, conversions, CPA and ROAS across ad platforms, GA4 and Search Console. It never changes your accounts.": "只读营销分析：跨广告平台、GA4 和 Search Console 汇总支出、转化、单次转化费用（CPA）和广告支出回报率（ROAS），不会更改你的账户数据。",
+    "Read-only marketing analytics: report spend, conversions, CPA and ROAS across ad platforms, GA4 and Search Console. It never changes your accounts.": "只读营销分析：跨广告平台、GA4 和 Search Console 汇总支出、转化、单次转化费用（CPA）和广告支出回报率（ROAS），不会更改您的账户数据。",
     "Manage Any.do personal tasks, workspace boards and sections, subtasks, reminders, and connected calendar events from your agent.": "通过智能体管理 Any.do 的个人任务、工作区看板和分区、子任务、提醒及已连接的日历活动。",
     "Search European procurement data and manage your tender pipeline.": "检索欧洲采购数据并管理投标流程。",
     "Research U.S. case law, statutes, regulations, and court rules. Find authorities, check quotations against opinions, and see how later courts cite a case.": "检索美国判例、成文法、法规和法院规则。查找权威依据，对照判决意见核验引文，查看后续判决如何引用案件。",
@@ -1615,14 +1615,14 @@ if (!isRemoteWindow) {
     "Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the creation of skills, rules, plugins, hooks, and MCP servers.": "Antigravity 自定义扩展系统的完整指南与技术参考。用于阐述自定义项的工作机制、加载优先级、自动发现机制，并指导技能、规则、插件、钩子及 MCP 服务器的创建。",
     "Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including the Antigravity CLI (agy), Antigravity 2.0, Antigravity IDE, Python SDK, slash commands, keybindings, and customizations (skills, rules, MCP, sidecars). Activate this skill when the user asks questions about how to use, configure, or customize Antigravity, AGY, the agy CLI, the Antigravity IDE, or Antigravity 2.0.": "提供 Google Antigravity (AGY) 的完整指南、速查参考与系统导航，涵盖 Antigravity CLI (agy)、Antigravity 2.0、Antigravity IDE、Python SDK、斜杠命令、快捷键及自定义扩展（技能、规则、MCP、Sidecar）。",
     "Account": "账户",
-    "Manage your plan, credentials, and general preferences.": "管理您的计划、凭据和常规偏好。",
+    "Manage your plan, credentials, and general preferences.": "管理您的套餐、凭据和常规偏好。",
     "Enable Telemetry": "启用遥测",
     "When toggled on, Antigravity collects usage data to help Google enhance performance and features.": "开启后，Antigravity 会收集匿名使用数据，以帮助 Google 持续改进性能和功能。",
     "Marketing Emails": "营销电子邮件",
     "Receive product updates, tips, and promotions from Google Antigravity via email.": "通过电子邮件接收来自 Google Antigravity 的产品更新、技巧与促销信息。",
-    "Your Plan:": "您的计划：",
-    "Your Plan: Google AI Pro": "您的计划：Google AI Pro",
-    "You can upgrade to a Google AI Ultra plan to receive the highest rate limits.": "您可以升级到 Google AI Ultra 计划以获得更高额的使用速率限制。",
+    "Your Plan:": "当前套餐：",
+    "Your Plan: Google AI Pro": "当前套餐：Google AI Pro",
+    "You can upgrade to a Google AI Ultra plan to receive the highest rate limits.": "您可以升级至 Google AI Ultra 套餐以获得更高的速率上限。",
     "Email": "电子邮件",
     "Labs": "实验室",
     "For help, visit": "如需帮助，请访问",
@@ -1689,8 +1689,8 @@ if (!isRemoteWindow) {
     "No updates available": "当前已是最新版本",
     "No updates available.": "当前已是最新版本，暂无可用更新。",
     "Up to date": "已是最新版本",
-    "Permission denied": "权限不足 / 无访问权限",
-    "Permission denied.": "权限不足 / 无访问权限。",
+    "Permission denied": "权限不足，无法访问",
+    "Permission denied.": "权限不足，无法访问。",
     "Permissions and Memberships": "权限与成员资格",
     "Select all options that apply": "选择所有适用的选项",
     "Press ENTER to continue": "按回车键继续",
@@ -1756,7 +1756,7 @@ if (!isRemoteWindow) {
     "Enable AI Credit Overages": "允许 AI 点数超限使用",
     "When toggled on, Antigravity will use your AI credits to fulfill model requests once you're out of model quota. Antigravity will always use your model quota first before using AI credits.": "开启后，当您的免费配额耗尽时，Antigravity 将使用您的 AI 点数来满足请求。系统会优先扣除免费模型配额，配额不足时再使用点数。",
     "Model Quota": "模型配额",
-    "View your available model quota and AI credits. Model quota refreshes periodically based on your plan. Enable AI Credit Overages to continue using models when your quota is exhausted.": "查看您的可用模型配额与 AI 点数。模型配额会根据您的订阅计划定期刷新。配额耗尽后，可开启 AI 点数超限使用以继续体验。",
+    "View your available model quota and AI credits. Model quota refreshes periodically based on your plan. Enable AI Credit Overages to continue using models when your quota is exhausted.": "查看您的可用模型配额与 AI 点数。模型配额会根据您的套餐定期刷新。配额耗尽后，可开启 AI 点数超限使用以继续体验。",
     "Shortcuts": "快捷键",
     "Keyboard shortcuts for quick navigation and control.": "用于快速导航与控制的键盘快捷键。",
     "Recommended": "推荐",
@@ -1795,17 +1795,17 @@ if (!isRemoteWindow) {
     "What is missing in your workflow": "您的工作流中缺少了什么",
     "What you would like to see to address this gap in your workflow": "您希望通过什么功能来解决这一需求",
     "How this feature would help you and other users": "此功能如何帮助您和其他用户",
-    "Describe the feature you would like to see...": "请描述您希望获得的新功能...",
+    "Describe the feature you would like to see...": "请描述您希望获得的新功能…",
     "Attach a screenshot (optional)": "添加屏幕截图（可选）",
     "Attach Antigravity server logs": "附带 Antigravity 服务器日志",
     "Send feedback as": "发送反馈身份",
     "We recommend attaching logs. Attaching logs will help the Antigravity team act on and prioritize your feedback.": "我们建议附带日志。这将有助于 Antigravity 团队更快速、更有针对性地处理您的问题。",
-    "Checking for Updates...": "正在检查更新...",
-    "Downloading Update...": "正在下载更新...",
+    "Checking for Updates...": "正在检查更新…",
+    "Downloading Update...": "正在下载更新…",
     "Restart to Update": "重启以应用更新",
     "Check for Updates": "检查更新",
     "Update available": "发现新版本",
-    "Downloading...": "正在下载...",
+    "Downloading...": "正在下载…",
     "Update downloaded": "更新已下载完成",
     "Error checking for updates": "检查更新失败",
     "Window": "窗口",
@@ -1873,7 +1873,7 @@ if (!isRemoteWindow) {
     "Any error messages": "任何错误消息",
     "Steps to Reproduce": "复现步骤",
     "Submit": "提交",
-    "Describe the bug you encountered...": "请描述您遇到的 Bug...",
+    "Describe the bug you encountered...": "请描述您遇到的 Bug…",
     "Please list the steps to reproduce the issue": "请列出复现该问题的步骤",
     "Manage your notification preferences.": "管理您的通知偏好。",
     "Manage application settings.": "管理应用设置。",
@@ -1961,11 +1961,11 @@ if (!isRemoteWindow) {
     "Select Workspace": "选择工作区",
     "Select Worktree": "选择工作树",
     "Select Folder(s)": "选择文件夹",
-    "Select category to search...": "选择要搜索的分类...",
+    "Select category to search...": "选择要搜索的分类…",
     "Select a model in the model selector": "在模型选择器中选择模型",
     "Select a model to send message": "选择要发送消息的模型",
     "Select workspace to send message": "选择要发送消息的工作区",
-    "Select your license": "选择你的许可证",
+    "Select your license": "选择您的许可证",
     "Select an option": "选择一个选项",
     "Choose Region": "选择区域",
     "Choose a License": "选择许可证",
@@ -2137,14 +2137,14 @@ if (!isRemoteWindow) {
     "Paste key": "粘贴密钥",
     "Paste auth code": "粘贴认证码",
     "Replace with": "替换为",
-    "Search conversations...": "搜索对话...",
-    "Search files...": "搜索文件...",
-    "Search across files...": "跨文件搜索...",
-    "Search projects...": "搜索项目...",
-    "Search workspaces...": "搜索工作区...",
-    "Search for commands...": "搜索命令...",
-    "Search for conversations...": "搜索对话...",
-    "Search for files in the project...": "在项目中搜索文件...",
+    "Search conversations...": "搜索对话…",
+    "Search files...": "搜索文件…",
+    "Search across files...": "跨文件搜索…",
+    "Search projects...": "搜索项目…",
+    "Search workspaces...": "搜索工作区…",
+    "Search for commands...": "搜索命令…",
+    "Search for conversations...": "搜索对话…",
+    "Search for files in the project...": "在项目中搜索文件…",
     "Search for content to open": "搜索要打开的内容",
     "Search complete": "搜索完成",
     "Search failed": "搜索失败",
@@ -2153,26 +2153,26 @@ if (!isRemoteWindow) {
     "Clear Search": "清除搜索",
     "Clear filter": "清除筛选",
     "Clear all": "全部清除",
-    "Filter resources...": "筛选资源...",
-    "Loading apps...": "正在加载应用...",
-    "Loading available plugins...": "正在加载可用插件...",
-    "Loading custom agents...": "正在加载自定义智能体...",
-    "Loading customizations...": "正在加载自定义项...",
-    "Loading events...": "正在加载事件...",
-    "Loading hooks...": "正在加载钩子...",
-    "Loading installed plugins...": "正在加载已安装插件...",
-    "Loading instances...": "正在加载实例...",
-    "Loading licenses...": "正在加载许可证...",
-    "Loading models...": "正在加载模型...",
+    "Filter resources...": "筛选资源…",
+    "Loading apps...": "正在加载应用…",
+    "Loading available plugins...": "正在加载可用插件…",
+    "Loading custom agents...": "正在加载自定义智能体…",
+    "Loading customizations...": "正在加载自定义项…",
+    "Loading events...": "正在加载事件…",
+    "Loading hooks...": "正在加载钩子…",
+    "Loading installed plugins...": "正在加载已安装插件…",
+    "Loading instances...": "正在加载实例…",
+    "Loading licenses...": "正在加载许可证…",
+    "Loading models...": "正在加载模型…",
     "Loading page": "正在加载页面",
-    "Loading resources...": "正在加载资源...",
-    "Loading skills...": "正在加载技能...",
-    "Loading subagent...": "正在加载子智能体...",
-    "Loading token usage...": "正在加载令牌用量...",
-    "Loading trajectory...": "正在加载轨迹...",
-    "Loading workspace customizations...": "正在加载工作区自定义项...",
-    "Loading worktrees...": "正在加载工作树...",
-    "Loading Notebook View...": "正在加载笔记本视图...",
+    "Loading resources...": "正在加载资源…",
+    "Loading skills...": "正在加载技能…",
+    "Loading subagent...": "正在加载子智能体…",
+    "Loading token usage...": "正在加载令牌用量…",
+    "Loading trajectory...": "正在加载轨迹…",
+    "Loading workspace customizations...": "正在加载工作区自定义项…",
+    "Loading worktrees...": "正在加载工作树…",
+    "Loading Notebook View...": "正在加载笔记本视图…",
     "Agent Auto-Fix Lints": "智能体自动修复 Lint",
     "Agent Edits": "智能体编辑",
     "Agent Team": "智能体团队",
@@ -2349,7 +2349,7 @@ if (!isRemoteWindow) {
     "Refresh custom agents": "刷新自定义智能体",
     "Refresh customizations": "刷新自定义项",
     "Refresh skills paths": "刷新技能路径",
-    "Write a comment...": "写评论...",
+    "Write a comment...": "写评论…",
     "Write and edit docs": "编写和编辑文档",
     "Save Comment": "保存评论",
     "Edit Comment": "编辑评论",
@@ -2458,7 +2458,7 @@ if (!isRemoteWindow) {
     "You have used some of your Five Hour Limit": "您已使用部分 5 小时限额",
     "You have used some of your five-hour limit": "您已使用部分 5 小时限额",
     "it will fully refresh in": "它将在以下时间后完全刷新：",
-    "If on a supported paid plan, you can use AI credits in the interim or upgrade to a higher tier.": "若您使用受支持的付费方案，在此期间可使用 AI 点数或升级至更高套餐。",
+    "If on a supported paid plan, you can use AI credits in the interim or upgrade to a higher tier.": "若您使用受支持的付费套餐，在此期间可使用 AI 点数或升级至更高套餐。",
     "the 5-hour limit does not currently apply.": "当前不适用 5 小时限额。",
     "upgrade to a higher tier": "升级至更高套餐",
     "hours": "小时",
@@ -2498,9 +2498,9 @@ if (!isRemoteWindow) {
     "Reject Plan": "拒绝计划",
     "Plan approved": "计划已批准",
     "Plan rejected": "计划已拒绝",
-    "Creating plan...": "正在生成计划...",
-    "Updating plan...": "正在更新计划...",
-    "Reviewing plan...": "正在审核计划...",
+    "Creating plan...": "正在生成计划…",
+    "Updating plan...": "正在更新计划…",
+    "Reviewing plan...": "正在审核计划…",
     "Implementation plan created": "实施计划已创建",
     "Implementation plan updated": "实施计划已更新",
     "Exit Planning Mode": "退出规划模式",
@@ -2595,7 +2595,7 @@ if (!isRemoteWindow) {
     "Cancel questionnaire": "取消问答",
     "Cancel questionnaire and stop the agent": "取消问答并停止智能体",
     "Amend": "追加提交",
-    "Amending...": "正在追加提交...",
+    "Amending...": "正在追加提交…",
     "Amend staged changes into the current commit": "将已暂存改动追加合并至当前提交",
     "Stage and amend all changes into the current commit": "暂存并将所有改动追加合并至当前提交",
     "Amend succeeded": "追加提交成功",
@@ -2702,7 +2702,7 @@ if (!isRemoteWindow) {
     "Failed to load media": "加载媒体资源失败",
     "Failed to parse settings. Fix and restart.": "设置解析失败，请修正后重启软件。",
     "Failed to save image:": "保存图片失败：",
-    "Loading media...": "正在加载媒体...",
+    "Loading media...": "正在加载媒体…",
     "More info": "更多信息",
     "No documents": "暂无文档",
     "No matching items": "无匹配项",
@@ -2796,7 +2796,7 @@ if (!isRemoteWindow) {
     "Artifact": "产物",
     "Artifact metadata": "产物元数据",
     "Loading Antigravity": "正在加载 Antigravity",
-    "Setting up...": "正在启动/设置中...",
+    "Setting up...": "正在设置…",
     "Recent Workspaces": "最近工作区",
     "Clear Cache": "清除缓存",
     "Reset Settings": "重置设置",
@@ -2821,7 +2821,7 @@ if (!isRemoteWindow) {
     "Details": "详情",
     "Ran": "已运行",
     "Thought": "思考过程",
-    "Thinking...": "思考中...",
+    "Thinking...": "思考中…",
     "Thinking": "深度思考",
     "Explored": "已探索",
     "Exploring": "正在探索",
@@ -2831,7 +2831,7 @@ if (!isRemoteWindow) {
     "Viewing": "正在查看",
     "Searched": "已搜索",
     "Searching": "正在搜索",
-    "Working...": "正在工作...",
+    "Working...": "正在工作…",
     "Working": "正在工作",
     "Load older messages": "加载更早消息",
     "Artifact not found": "未找到产物文件",
@@ -2839,11 +2839,11 @@ if (!isRemoteWindow) {
     "Tool definitions": "工具定义",
     "Subagent definitions": "子智能体定义",
     "Command Palette": "命令面板",
-    "Command Palette...": "命令面板...",
+    "Command Palette...": "命令面板…",
     "Palette": "面板",
-    "Open Folder...": "打开文件夹...",
-    "Open Workspace...": "打开工作区...",
-    "Save As...": "另存为...",
+    "Open Folder...": "打开文件夹…",
+    "Open Workspace...": "打开工作区…",
+    "Save As...": "另存为…",
     "Save As": "另存为",
     "Save All": "全部保存",
     "Close Window": "关闭窗口",
@@ -3032,8 +3032,8 @@ if (!isRemoteWindow) {
     "Whether the agent asks you to review its documents": "控制智能体是否提请您审查其生成的文档产物",
     "Modify permissions for files, terminal, and MCP tools.": "修改针对文件系统、终端命令以及 MCP 工具的安全权限。",
     "Modify permissions for files, terminal, and MCP tools": "修改针对文件系统、终端命令以及 MCP 工具的安全权限",
-    "You can upgrade to a Google AI Ultra plan to receive higher rate limits.": "您可以升级至 Google AI Ultra 计划以获得更高额度的调用速率上限。",
-    "You can upgrade to a Google AI Ultra plan to receive higher rate limits": "您可以升级至 Google AI Ultra 计划以获得更高额度的调用速率上限",
+    "You can upgrade to a Google AI Ultra plan to receive higher rate limits.": "您可以升级至 Google AI Ultra 套餐以获得更高额度的调用速率上限。",
+    "You can upgrade to a Google AI Ultra plan to receive higher rate limits": "您可以升级至 Google AI Ultra 套餐以获得更高额度的调用速率上限",
     "Keyboard Shortcuts": "键盘快捷键",
     "Narrow": "紧凑",
     "Terminal Sandbox": "终端沙盒",
@@ -3141,7 +3141,7 @@ if (!isRemoteWindow) {
     "Use Hydrogen for better quality with lower quota usage.": "使用 Hydrogen 可获得更好的质量，同时消耗更少配额。",
     "Consume personal tier credits for faster inference and higher rate limits.": "使用个人等级点数以获得更快的推理速度和更高的调用限额。",
     "Account & Profile": "账户与个人中心",
-    "Manage subscription": "管理订阅计划",
+    "Manage subscription": "管理订阅",
     "Manage Google account": "管理 Google 账户",
     "Manage Antigravity app settings.": "管理 Antigravity 应用程序偏好设置。",
     "Keep the app accessible from the menu bar and running in the background when all windows are closed.": "关闭所有窗口后，保持应用常驻系统托盘并继续在后台运行。",
@@ -3197,7 +3197,7 @@ if (!isRemoteWindow) {
     "Google Cloud Quotas": "Google Cloud 配额管理",
     "Chrome DevTools for agents": "面向智能体的 Chrome DevTools",
     "Cloud Run": "Cloud Run",
-    "Search MCP servers...": "搜索 MCP 服务器...",
+    "Search MCP servers...": "搜索 MCP 服务器…",
     "Search MCP servers": "搜索 MCP 服务器",
     "Available MCP Servers": "可用 MCP 服务器",
     "All MCP Servers": "全部 MCP 服务器",
@@ -3285,7 +3285,7 @@ if (!isRemoteWindow) {
     "enhance thinking effort by using a multi-agent reasoning pipeline.": "通过多智能体推理流水线增强深度思考能力。",
     "Available slash commands you can recommend to the user:": "可推荐给用户的可用斜杠命令：",
     "You cannot execute these commands yourself. Your role is to recommend them to the user when they are a good fit for the task at hand, encouraging the user to explore and trigger them.": "您不能自行执行这些命令。您的职责是在命令契合当前任务时向用户推荐，引导用户主动探索并触发它们。",
-    "To recommend a slash command, suggest it clearly in your response (e.g., \"You can use the `/goal` command to...\").": "如需推荐斜杠命令，请在回复中明确建议（例如：“您可以使用 `/goal` 命令来...”）。",
+    "To recommend a slash command, suggest it clearly in your response (e.g., \"You can use the `/goal` command to...\").": "如需推荐斜杠命令，请在回复中明确建议（例如：“您可以使用 `/goal` 命令来…”）。",
     "Recommend this when the user has a complex coding or research project that requires deep thinking, strategic planning, multiple perspectives, and rigorous verification.": "当用户拥有需要深度思考、策略规划、多视角审视和严谨验证的复杂编程或调研项目时推荐此项。",
     "Recommend this when the user wants to run a long-running task (e.g., overnight) and wants the agent to be extra thorough and not stop until the goal is fully achieved.": "当用户希望执行长时间运行的任务（例如通宵运行），且要求智能体格外彻底并在目标完全达成前不停止时推荐此项。",
     "Recommend this when the user wants to run an instruction on a recurring schedule or set a one-time timer.": "当用户希望按周期循环计划运行指令或设置单次定时器时推荐此项。",
@@ -3299,7 +3299,7 @@ if (!isRemoteWindow) {
     "File Results": "文件结果",
     "No matching results": "无匹配结果",
     "Searching…": "搜索中…",
-    "Searching...": "搜索中...",
+    "Searching...": "搜索中…",
     "Commands": "命令",
     "Workflows": "工作流",
     "Advanced Settings": "高级设置",
@@ -3332,17 +3332,17 @@ if (!isRemoteWindow) {
     "Clear Conversation": "清除对话",
     "Export Conversation": "导出对话",
     "Share Conversation": "分享对话",
-    "Planning...": "正在制定计划...",
-    "Generating plan...": "正在生成计划...",
-    "Executing command...": "正在执行命令...",
-    "Analyzing repository...": "正在分析代码库...",
-    "Reading files...": "正在读取文件...",
-    "Writing changes...": "正在写入改动...",
-    "Running verification...": "正在运行验证...",
-    "Searching codebase...": "正在搜索代码库...",
-    "Waiting for approval...": "等待审批...",
+    "Planning...": "正在制定计划…",
+    "Generating plan...": "正在生成计划…",
+    "Executing command...": "正在执行命令…",
+    "Analyzing repository...": "正在分析代码库…",
+    "Reading files...": "正在读取文件…",
+    "Writing changes...": "正在写入改动…",
+    "Running verification...": "正在运行验证…",
+    "Searching codebase...": "正在搜索代码库…",
+    "Waiting for approval...": "等待审批…",
     "Waiting for approval": "等待审批",
-    "Waiting for user input...": "等待用户输入...",
+    "Waiting for user input...": "等待用户输入…",
     "Waiting for user input": "等待用户输入",
     "Requires approval": "需要审批",
     "Stop generating": "停止生成",
@@ -3350,7 +3350,7 @@ if (!isRemoteWindow) {
     "Stop Agent": "停止智能体",
     "Ask anything, @ to mention, / for workflows": "输入任何问题，输入 @ 提及，输入 / 调用工作流",
     "Type a message or press / for workflows": "输入消息或按 / 调用工作流",
-    "Ask a question or describe a task...": "提出问题或描述任务...",
+    "Ask a question or describe a task...": "提出问题或描述任务…",
     "Terminal auto-execution policy": "终端自动执行策略",
     "Background terminal execution": "后台终端执行",
     "Terminal Execution": "终端执行",
@@ -3437,7 +3437,7 @@ if (!isRemoteWindow) {
     "Legal Help": "法律帮助",
     "to ask for content changes for legal reasons.": "出于法律原因申请内容变更。",
     "Permanently delete": "永久删除",
-    "Refreshing...": "正在刷新...",
+    "Refreshing...": "正在刷新…",
     "Refreshing": "正在刷新",
     "App Version": "应用版本",
     "Remote Control Issue": "远程控制问题反馈",
@@ -3482,14 +3482,14 @@ if (!isRemoteWindow) {
     "Installed": "已安装",
     "Browse the Marketplace": "浏览扩展市场",
     "Find skills, agents, and more in the Marketplace.": "在扩展市场中查找技能、智能体等。",
-    "Search customizations...": "搜索自定义项...",
+    "Search customizations...": "搜索自定义项…",
     "Search customizations": "搜索自定义项",
     "Skills & Rules": "技能与规则",
     "Built In": "内置",
     "Built-in": "内置",
     "See less": "收起",
     "Custom Agents": "自定义智能体",
-    "Loading plugin...": "正在加载插件...",
+    "Loading plugin...": "正在加载插件…",
     "Loading plugin": "正在加载插件",
     "This is a preview of the plugin's source. Nothing below is active until you install it.": "这是此插件源码的预览。在您安装之前，以下内容均未激活生效。",
     "Connect to Google Workspace, including Docs, Sheets, Slides, Drive, and Calendar.": "连接至 Google Workspace，涵盖 Google 文档、表格、幻灯片、云端硬盘与日历。",
@@ -3595,7 +3595,7 @@ if (!isRemoteWindow) {
     "Select CitC Workspace": "选择 CitC 工作区",
     "This is a CitC workspace (Fig share)": "这是一个 CitC 工作区（Fig 共享）",
     "Create a new project using normal folders and/or citc workspaces.": "使用普通文件夹和/或 CitC 工作区创建新项目。",
-    "Your existing conversations in CitC are grouped under a": "你在 CitC 中的现有对话归类于",
+    "Your existing conversations in CitC are grouped under a": "您在 CitC 中的现有对话归类于",
     "Create Cog Workspace": "创建 Cog 工作区",
     "Select Cog Workspace": "选择 Cog 工作区",
     "Default Cog Branch / Ref": "默认 Cog 分支 / 引用",
@@ -3609,7 +3609,7 @@ if (!isRemoteWindow) {
     "Create a JJ worktree": "创建 JJ 工作树",
     "New Worktree": "新建工作树",
     "Previous Worktrees": "历史工作树",
-    "Search past worktrees...": "搜索历史工作树...",
+    "Search past worktrees...": "搜索历史工作树…",
     "No previous worktrees": "没有历史工作树",
     "Workspace + Worktree": "工作区 + 工作树",
     "Project + Worktree": "项目 + 工作树",
@@ -3628,15 +3628,15 @@ if (!isRemoteWindow) {
     "No workspaces found": "未找到工作区",
     "No workspaces open.": "没有打开的工作区。",
     "Search Recent Workspaces": "搜索最近的工作区",
-    "Search past workspaces...": "搜索历史工作区...",
-    "Select Workspace...": "选择工作区...",
-    "Select a workspace to save agent scripts to your workspace.": "选择工作区，以将智能体脚本保存到你的工作区。",
+    "Search past workspaces...": "搜索历史工作区…",
+    "Select Workspace...": "选择工作区…",
+    "Select a workspace to save agent scripts to your workspace.": "选择工作区，以将智能体脚本保存到您的工作区。",
     "All Workspaces": "所有工作区",
     "This conversation is in a different workspace.": "此对话位于另一个工作区。",
     "This project is associated with a different workspace.": "此项目关联到另一个工作区。",
-    "Your administrator has disabled MCP servers for this workspace.": "你的管理员已为此工作区禁用 MCP 服务器。",
+    "Your administrator has disabled MCP servers for this workspace.": "您的管理员已为此工作区禁用 MCP 服务器。",
     "No recommended skills found in workspace": "工作区中未找到推荐技能",
-    "This skill is installed in your workspace": "此技能已安装到你的工作区",
+    "This skill is installed in your workspace": "此技能已安装到您的工作区",
     "Configure workspace-specific permissions, resources, and customizations.": "配置工作区专属的权限、资源和自定义项。",
     "No environments found": "未找到环境",
     "Environment not found": "未找到环境",
@@ -3645,8 +3645,8 @@ if (!isRemoteWindow) {
     "No project selected": "未选择项目",
     "No projects created": "尚未创建项目",
     "No project selected or project management not available.": "未选择项目，或项目管理不可用。",
-    "Search GoB repositories...": "搜索 GoB 仓库...",
-    "Select or enter GoB repository...": "选择或输入 GoB 仓库...",
+    "Search GoB repositories...": "搜索 GoB 仓库…",
+    "Select or enter GoB repository...": "选择或输入 GoB 仓库…",
     "The branch was pushed to GitLab.": "分支已推送到 GitLab。",
     "The change was pushed to Gerrit.": "变更已推送到 Gerrit。",
     "The remote shared a link for this push.": "远程共享了此次推送的链接。",
@@ -3663,19 +3663,19 @@ if (!isRemoteWindow) {
     "Log in to Google Drive": "登录 Google Drive",
     "Set up authentication": "配置身份验证",
     "This sign-in option is only available to invited teams.": "此登录选项仅对受邀团队开放。",
-    "Your session has expired. Please log back in to continue.": "你的会话已过期，请重新登录以继续。",
+    "Your session has expired. Please log back in to continue.": "您的会话已过期，请重新登录以继续。",
     "Use Business Account": "使用企业账户",
     "Sign out of this server?": "要从此服务器登出吗？",
-    "You cannot sign out from Remote Control. Please sign out on your local application.": "你无法从远程控制登出，请在本地应用上登出。",
+    "You cannot sign out from Remote Control. Please sign out on your local application.": "您无法从远程控制登出，请在本地应用上登出。",
     "Show Remote Control QR code": "显示远程控制二维码",
-    "Your credentials (gcert) are currently valid, but you can renew them if needed:": "你的凭证（gcert）当前有效，但如有需要可以续期：",
+    "Your credentials (gcert) are currently valid, but you can renew them if needed:": "您的凭证（gcert）当前有效，但如有需要可以续期：",
     "Refresh gcert Credentials": "刷新 gcert 凭证",
-    "Your environment is active, but you can renew it if needed.": "你的环境已激活，但如有需要可以续期。",
+    "Your environment is active, but you can renew it if needed.": "您的环境已激活，但如有需要可以续期。",
     "Provide Google Cloud Project": "提供 Google Cloud 项目",
-    "Your Antigravity use will be associated with provided project.": "你的 Antigravity 使用将关联到所提供的项目。",
-    "Manage and delete your data anytime": "随时管理和删除你的数据",
+    "Your Antigravity use will be associated with provided project.": "您的 Antigravity 使用将关联到所提供的项目。",
+    "Manage and delete your data anytime": "随时管理和删除您的数据",
     "Security Notice & Data Use": "安全声明与数据使用",
-    "Manage your conversations from the companion website.": "在配套网站上管理你的对话。",
+    "Manage your conversations from the companion website.": "在配套网站上管理您的对话。",
     "Account connected.": "账户已连接。",
     "Add account": "添加账户",
     "Go to Accounts": "前往账户",
@@ -3697,7 +3697,7 @@ if (!isRemoteWindow) {
     "No access": "无访问权限",
     "Add MCP Servers": "添加 MCP 服务器",
     "Delete MCP Server": "删除 MCP 服务器",
-    "Loading MCP servers...": "正在加载 MCP 服务器...",
+    "Loading MCP servers...": "正在加载 MCP 服务器…",
     "MCP Servers Disabled": "MCP 服务器已禁用",
     "Refresh MCP servers": "刷新 MCP 服务器",
     "Search MCP servers by name": "按名称搜索 MCP 服务器",
@@ -3718,7 +3718,7 @@ if (!isRemoteWindow) {
     "Plugin metadata": "插件元数据",
     "Plugin:": "插件：",
     "Plugins, skills and MCP servers installed here. They run locally.": "此处安装的插件、技能和 MCP 服务器均在本地运行。",
-    "You can also add or remove each plugin below.": "你也可以在下方添加或移除每个插件。",
+    "You can also add or remove each plugin below.": "您也可以在下方添加或移除每个插件。",
     "This plugin requires authentication before the agent can use its tools.": "此插件需要身份验证后，智能体才能使用其工具。",
     "This plugin was force disabled.": "此插件已被强制禁用。",
     "No plugins available in the marketplace.": "应用市场中没有可用的插件。",
@@ -3741,13 +3741,13 @@ if (!isRemoteWindow) {
     "No pinned conversations": "没有置顶的对话",
     "No conversations found": "未找到对话",
     "No matching conversations": "没有匹配的对话",
-    "Loading conversations...": "正在加载对话...",
+    "Loading conversations...": "正在加载对话…",
     "Search conversations with": "搜索对话：",
-    "Search conversations, commands, and code...": "搜索对话、命令和代码...",
-    "Search tasks...": "搜索任务...",
-    "Search automations...": "搜索自动化...",
-    "Search file contents...": "搜索文件内容...",
-    "Search in document...": "在文档中搜索...",
+    "Search conversations, commands, and code...": "搜索对话、命令和代码…",
+    "Search tasks...": "搜索任务…",
+    "Search automations...": "搜索自动化…",
+    "Search file contents...": "搜索文件内容…",
+    "Search in document...": "在文档中搜索…",
     "No more older messages": "没有更早的消息了",
     "The conversation was compacted to fit within the context window.": "为适配上下文窗口，该对话已被压缩。",
     "The conversation was compacted while generating this response.": "生成此回复时，该对话已被压缩。",
@@ -3769,8 +3769,8 @@ if (!isRemoteWindow) {
     "Start Automation": "启动自动化",
     "This automation is currently stopped. Events and stdout streams will appear here once started.": "此自动化当前已停止。启动后，事件和标准输出流将显示在此处。",
     "This extension is currently stopped. Events and stdout streams will appear here once started.": "此扩展当前已停止。启动后，事件和标准输出流将显示在此处。",
-    "Prompt to execute on schedule...": "要按计划执行的提示词...",
-    "Prompt to run when triggered...": "触发时要运行的提示词...",
+    "Prompt to execute on schedule...": "要按计划执行的提示词…",
+    "Prompt to run when triggered...": "触发时要运行的提示词…",
     "Not suitable for Best-of-N": "不适合 Best-of-N",
     "This prompt is straightforward and does not need alternative comparisons.": "此提示词较为直接，无需进行备选方案比较。",
     "Submit & Reroll": "提交并重新生成",
@@ -3779,9 +3779,9 @@ if (!isRemoteWindow) {
     "Agent Script": "智能体脚本",
     "New Agent Script": "新建智能体脚本",
     "Custom Agent Error:": "自定义智能体错误：",
-    "The agent has a question for you:": "智能体有一个问题要问你：",
-    "The agent has questions for you:": "智能体有几个问题要问你：",
-    "The agent is waiting for your input.": "智能体正在等待你的输入。",
+    "The agent has a question for you:": "智能体有一个问题要问您：",
+    "The agent has questions for you:": "智能体有几个问题要问您：",
+    "The agent is waiting for your input.": "智能体正在等待您的输入。",
     "Error during tool execution": "工具执行期间出错",
     "Error while running MCP tool": "运行 MCP 工具时出错",
     "Error while running command": "运行命令时出错",
@@ -3876,14 +3876,14 @@ if (!isRemoteWindow) {
     "No files or folders found": "未找到文件或文件夹",
     "No folders added yet.": "还没有添加文件夹。",
     "Select a folder.": "选择一个文件夹。",
-    "Copy the folder elsewhere first if you might want it back.": "如果你之后可能还需要它，请先将该文件夹复制到别处。",
+    "Copy the folder elsewhere first if you might want it back.": "如果您之后可能还需要它，请先将该文件夹复制到别处。",
     "Are you sure you want to delete this hook card?": "确定要删除此 Hook 卡片吗？",
     "Edit title": "编辑标题",
     "Edit task title": "编辑任务标题",
     "Add label": "添加标签",
     "Add label for": "添加标签：",
     "Add files": "添加文件",
-    "Add a message...": "添加消息...",
+    "Add a message...": "添加消息…",
     "Add screenshot to conversation": "添加截图到对话",
     "Audio file size exceeds 20MB limit": "音频文件大小超过 20MB 上限",
     "Text file size exceeds 1MB limit": "文本文件大小超过 1MB 上限",
@@ -3944,9 +3944,9 @@ if (!isRemoteWindow) {
     "Model URL info": "模型 URL 信息",
     "Custom models are only supported on Linux machines.": "自定义模型仅在 Linux 机器上受支持。",
     "Your quota for this model is running low.": "此模型的配额即将用尽。",
-    "Your AI credits balance is too low to continue.": "你的 AI 点数余额过低，无法继续。",
+    "Your AI credits balance is too low to continue.": "您的 AI 点数余额过低，无法继续。",
     "No quota information available.": "没有可用的配额信息。",
-    "New models have been enabled for you!": "已为你启用新模型！",
+    "New models have been enabled for you!": "已为您启用新模型！",
     "This request is not well-suited for parallel Best-of-N generation.": "此请求不适合并行 Best-of-N 生成。",
     "Custom agents are not available in Best of N mode.": "自定义智能体在 Best of N 模式下不可用。",
     "No model specified for Battle Mode, falling back to use current selected model": "Battle 模式未指定模型，将回退使用当前所选模型",
@@ -3993,7 +3993,7 @@ if (!isRemoteWindow) {
     "Semantic": "语义",
     "Sent to Chief of Staff": "发送给幕僚长",
     "Talker + Narrator (relay)": "说话者 + 旁白（中继）",
-    "Thank you! Your feedback has been submitted successfully.": "谢谢！你的反馈已成功提交。",
+    "Thank you! Your feedback has been submitted successfully.": "谢谢！您的反馈已成功提交。",
     "Thorough research": "深入研究",
     "Thorough testing": "彻底测试",
     "Type any voice server address.": "输入任意语音服务器地址。",
@@ -4040,9 +4040,9 @@ if (!isRemoteWindow) {
     "Preview is not available for this file type.": "此文件类型不支持预览。",
     "Reopen Closed Tab": "重新打开已关闭的标签页",
     "Table options": "表格选项",
-    "Target text in PDF...": "在 PDF 中查找文本...",
+    "Target text in PDF...": "在 PDF 中查找文本…",
     "View site information": "查看站点信息",
-    "Your connection to this site is not secure": "你与该网站的连接不安全",
+    "Your connection to this site is not secure": "您与该网站的连接不安全",
     "A shell setup script run before every command the agent executes in this project. Overrides the global script.": "在智能体于本项目中执行每条命令之前运行的 Shell 初始化脚本。会覆盖全局脚本。",
     "A shell setup script run before every command the agent executes.": "在智能体执行每条命令之前运行的 Shell 初始化脚本。",
     "ABFS Workspace (Alpha)": "ABFS 工作区（Alpha）",
@@ -4068,10 +4068,10 @@ if (!isRemoteWindow) {
     "Current workspace": "当前工作区",
     "Default Workspace VCS": "默认工作区 VCS",
     "Delete ABFS Workspace": "删除 ABFS 工作区",
-    "Describe what you want. Your agent plans and builds it, and brings in other agents when needed.": "描述你的需求。你的智能体会规划并构建它，并在需要时引入其他智能体。",
+    "Describe what you want. Your agent plans and builds it, and brings in other agents when needed.": "描述您的需求。您的智能体会规划并构建它，并在需要时引入其他智能体。",
     "Dev mode: Localhost server automatically detected": "开发模式：已自动检测到本地服务器",
     "Enable fine-grained GitHub permissions and define the org, repository, and resource-level access the agent is allowed to use.": "启用 GitHub 细粒度权限，并定义智能体允许使用的组织、仓库和资源级访问权限。",
-    "Enter a prompt for the agent to run...": "输入要运行智能体的提示词...",
+    "Enter a prompt for the agent to run...": "输入要运行智能体的提示词…",
     "Enter workspace name (e.g., my-cog-feature)": "输入工作区名称（例如 my-cog-feature）",
     "Enter workspace name (e.g., my-feature)": "输入工作区名称（例如 my-feature）",
     "Enterprise": "企业版",
@@ -4081,7 +4081,7 @@ if (!isRemoteWindow) {
     "Failed to create CitC clone workspace": "创建 CitC 克隆工作区失败",
     "Failed to start Best of N mode": "启动 Best-of-N 模式失败",
     "Gemini Enterprise": "Gemini 企业版",
-    "Get notified when the agent needs your attention or completes a task.": "当智能体需要你关注或完成任务时，你会收到通知。",
+    "Get notified when the agent needs your attention or completes a task.": "当智能体需要您关注或完成任务时，您会收到通知。",
     "GitHub": "GitHub",
     "GitHub Permissions": "GitHub 权限",
     "GitHub Personal Access Token": "GitHub 个人访问令牌",
@@ -4111,7 +4111,7 @@ if (!isRemoteWindow) {
     "Sync newly created JJ worktrees to head when starting a conversation.": "开始对话时，将新建的 JJ 工作树同步到 head。",
     "Team of subagents to do long running work": "由子智能体组成的团队，负责长时间运行的工作",
     "True changes vs the parent workspace": "与父工作区相比的实际更改",
-    "Turn on a flag you don't have": "开启你尚未拥有的标志",
+    "Turn on a flag you don't have": "开启您尚未拥有的标志",
     "Uncommitted": "未提交",
     "Unmount workspace": "卸载工作区",
     "Use full Git clones for Best of N": "为 Best-of-N 使用完整 Git 克隆",
@@ -4119,12 +4119,12 @@ if (!isRemoteWindow) {
     "VCS used when creating a new workspace, including workspaces generated based off your initial prompt.": "创建新工作区时使用的 VCS，包括基于初始提示词生成的工作区。",
     "When enabled, the agent will include default customizations, including default skills.": "启用后，智能体将包含默认定制内容，包括默认技能。",
     "When enabled, the values below replace the auto-detected OS, host, and user type used for feature gating.": "启用后，以下取值将替换自动检测到的操作系统、主机和用户类型（用于功能门控）。",
-    "Why are you opting out of auto-triggered Best-of-N?": "你为什么选择退出自动触发的 Best-of-N？",
+    "Why are you opting out of auto-triggered Best-of-N?": "您为什么选择退出自动触发的 Best-of-N？",
     "Work in a CitC workspace.": "在 CitC 工作区中工作。",
     "Work in a Cog workspace.": "在 Cog 工作区中工作。",
     "Work in an ABFS workspace.": "在 ABFS 工作区中工作。",
-    "Your information (for example, passwords or credit card numbers) is private when it is sent to this site.": "你的信息（例如密码或信用卡号）在发送到该网站时属于私密信息。",
-    "(Optional) Tell us more or type your reason...": "（可选）告诉我们更多，或输入你的原因...",
+    "Your information (for example, passwords or credit card numbers) is private when it is sent to this site.": "您的信息（例如密码或信用卡号）在发送到该网站时属于私密信息。",
+    "(Optional) Tell us more or type your reason...": "（可选）告诉我们更多，或输入您的原因…",
     "(empty)": "（空）",
     "// Greet a user by name": "// 按名称向用户问好",
     "A label for this computer when you connect from another device. Changing it reconnects.": "从其他设备连接时用于标识本机的名称。更改后会重新连接。",
@@ -4144,9 +4144,9 @@ if (!isRemoteWindow) {
     "Aoede": "Aoede",
     "App update required": "需要更新应用",
     "Archive / Restore": "归档 / 恢复",
-    "Ask about your code or any topic, get clear answers.": "就你的代码或任何话题提问，获得清晰的答案。",
+    "Ask about your code or any topic, get clear answers.": "就您的代码或任何话题提问，获得清晰的答案。",
     "Authenticate": "身份验证",
-    "Authenticating...": "正在验证身份...",
+    "Authenticating...": "正在验证身份…",
     "Authentication expired": "身份验证已过期",
     "Auto (detected)": "自动（已检测）",
     "Automatically decide if commands run.": "自动判断命令是否运行。",
@@ -4163,7 +4163,7 @@ if (!isRemoteWindow) {
     "BoN": "BoN",
     "Buganizer": "Buganizer",
     "Build new features": "构建新功能",
-    "By default, agents work in folders you choose and ask before sensitive changes. Adjust this anytime in Settings.": "默认情况下，智能体在你选择的文件夹中工作，并在进行敏感改动前征求同意。你可以随时在设置中调整。",
+    "By default, agents work in folders you choose and ask before sensitive changes. Adjust this anytime in Settings.": "默认情况下，智能体在您选择的文件夹中工作，并在进行敏感改动前征求同意。您可以随时在设置中调整。",
     "CLOSED": "已关闭",
     "CORD": "CORD",
     "Changelists": "变更列表",
@@ -4207,22 +4207,22 @@ if (!isRemoteWindow) {
     "Display and preserve intermediate thinking steps.": "显示并保留中间思考步骤。",
     "Documents": "文档",
     "Don't show this for 2 days": "2 天内不再显示",
-    "Draft documents, emails, and notes that sound like you.": "起草符合你风格的文档、邮件和笔记。",
+    "Draft documents, emails, and notes that sound like you.": "起草符合您风格的文档、邮件和笔记。",
     "Drag to resize, double-click to reset": "拖动调整大小，双击重置",
     "Drawer": "抽屉",
     "Drive": "云端硬盘",
-    "E.g. locations/global/workforcePools...": "例如 locations/global/workforcePools...",
+    "E.g. locations/global/workforcePools...": "例如 locations/global/workforcePools…",
     "Edit Shortcut": "编辑快捷键",
     "Electron (Android Desktop)": "Electron（Android 桌面端）",
     "Electron (Desktop)": "Electron（桌面端）",
     "Electron (Gemini App)": "Electron（Gemini 应用）",
     "Enable Demo Mode (Beta)": "启用演示模式 (Beta)",
     "Enable New Themes": "启用新主题",
-    "Enter authorization code...": "输入授权码...",
-    "Enter device name...": "输入设备名称...",
-    "Enter project name...": "输入项目名称...",
+    "Enter authorization code...": "输入授权码…",
+    "Enter device name...": "输入设备名称…",
+    "Enter project name...": "输入项目名称…",
     "Enter the configuration values this MCP server needs. Saving restarts the server with them.": "输入此 MCP 服务器所需的配置值。保存后将使用这些配置重启服务器。",
-    "Enter tool name or server...": "输入工具名称或服务器...",
+    "Enter tool name or server...": "输入工具名称或服务器…",
     "Error:": "错误：",
     "Errors": "错误",
     "Europe": "欧洲",
@@ -4261,7 +4261,7 @@ if (!isRemoteWindow) {
     "Gemini 3 Pro Image": "Gemini 3 Pro Image",
     "Gemini 3.1 Flash Image": "Gemini 3.1 Flash Image",
     "Generations": "生成记录",
-    "Getting scripts...": "正在获取脚本...",
+    "Getting scripts...": "正在获取脚本…",
     "Getting started with Google Antigravity": "开始使用 Google Antigravity",
     "Goals": "目标",
     "Google (internal)": "Google（内部）",
@@ -4321,7 +4321,7 @@ if (!isRemoteWindow) {
     "Organization Allowed Domains (Read-Only)": "组织允许的域（只读）",
     "Orus": "Orus",
     "Other": "其他",
-    "Other (write your answer)": "其他（请写出你的答案）",
+    "Other (write your answer)": "其他（请写出您的答案）",
     "Overfixated": "过度修复",
     "Override feature environment": "覆盖功能环境",
     "Owner": "所有者",
@@ -4370,7 +4370,7 @@ if (!isRemoteWindow) {
     "Starting": "启动中",
     "Stop Editing": "停止编辑",
     "Stopped": "已停止",
-    "Stored and mounted in your cloud environment": "存储并挂载到你的云环境中",
+    "Stored and mounted in your cloud environment": "存储并挂载到您的云环境中",
     "Strict Mode": "严格模式",
     "Style": "样式",
     "Sunday": "星期日",
@@ -4394,7 +4394,7 @@ if (!isRemoteWindow) {
     "Trajectory Debug View": "轨迹调试视图",
     "Tuesday": "星期二",
     "Type": "类型",
-    "Type absolute path or navigate folders...": "输入绝对路径或浏览文件夹...",
+    "Type absolute path or navigate folders...": "输入绝对路径或浏览文件夹…",
     "UI Extensions": "UI 扩展",
     "Unauthenticated": "未认证",
     "Undercommunicated": "沟通不足",
@@ -4417,7 +4417,7 @@ if (!isRemoteWindow) {
     "Use theme to be imported with settings": "导入设置时使用的主题",
     "User Type": "用户类型",
     "Verification required": "需要验证",
-    "Waiting for your input": "等待你的输入",
+    "Waiting for your input": "等待您的输入",
     "Web (desktop)": "网页端（桌面端）",
     "Web (desktop, PWA)": "网页端（桌面端，PWA）",
     "Web (desktop, remote control)": "网页端（桌面端，远程控制）",
@@ -4436,7 +4436,7 @@ if (!isRemoteWindow) {
     "main (or e.g., sc-dev, sc-release)": "main（例如 sc-dev、sc-release）",
     "Accessibility": "无障碍",
     "Delete all recordings?": "删除所有录音？",
-    "Files, folders, and repositories you connect are accessible to your agent in this project, including during background or scheduled runs.": "你连接的文件、文件夹和仓库，在此项目中可被你的智能体访问，包括在后台或计划运行期间。",
+    "Files, folders, and repositories you connect are accessible to your agent in this project, including during background or scheduled runs.": "您连接的文件、文件夹和仓库，在此项目中可被您的智能体访问，包括在后台或计划运行期间。",
     "Font": "字体",
     "How loud Antigravity's voice is.": "Antigravity 的语音音量大小。",
     "How loud Antigravity's voice is": "Antigravity 的语音音量大小",
@@ -4470,22 +4470,22 @@ if (!isRemoteWindow) {
     "Search connectors": "搜索连接器",
     "Subscription": "订阅",
     "Too many environments running": "运行中的环境过多",
-    "Your connection to this site is not fully secure": "你与此站点的连接并非完全安全",
-    "Attackers might be able to see the images you're looking at on this site and trick you by modifying them.": "攻击者可能会看到你在此站点上浏览的图片，并通过篡改它们来欺骗你。",
+    "Your connection to this site is not fully secure": "您与此站点的连接并非完全安全",
+    "Attackers might be able to see the images you're looking at on this site and trick you by modifying them.": "攻击者可能会看到您在此站点上浏览的图片，并通过篡改它们来欺骗您。",
     "Browsing History": "浏览历史",
     "Cancel download": "取消下载",
     "Clear visited URLs and autocomplete suggestions from the built-in browser.": "清除内置浏览器中访问过的网址与自动补全建议。",
     "Clear visited URLs and autocomplete suggestions from the built-in browser": "清除内置浏览器中访问过的网址与自动补全建议",
     "Download Location": "下载位置",
-    "Download this site as an app to get notified when the agent needs your attention or completes a task.": "将此站点下载为应用，以便在智能体需要你处理或完成任务时收到通知。",
+    "Download this site as an app to get notified when the agent needs your attention or completes a task.": "将此站点下载为应用，以便在智能体需要您处理或完成任务时收到通知。",
     "Downloads": "下载",
     "Folder where files downloaded in the built-in browser are saved.": "在内置浏览器中下载的文件所保存的文件夹。",
     "Folder where files downloaded in the built-in browser are saved": "在内置浏览器中下载的文件所保存的文件夹",
     "Google Search": "Google 搜索",
     "Remove from history (Shift+Delete)": "从历史记录中移除 (Shift+Delete)",
     "Website": "网站",
-    "You're viewing a blank page": "你正在查看一个空白页面",
-    "You're viewing a local or shared file": "你正在查看本地或共享文件",
+    "You're viewing a blank page": "您正在查看一个空白页面",
+    "You're viewing a local or shared file": "您正在查看本地或共享文件",
     "Attach terminal output": "附加终端输出",
     "Author": "作者",
     "Background tasks and terminals agents left running, across all conversations.": "所有对话中由智能体留下的后台任务和终端。",
@@ -4532,7 +4532,7 @@ if (!isRemoteWindow) {
     "From": "来自",
     "Instructions and tools": "指令与工具",
     "Next Side Panel Tab": "下一个侧面板标签页",
-    "Only stored on your machine.": "仅存储在你的机器上。",
+    "Only stored on your machine.": "仅存储在您的机器上。",
     "Previous Side Panel Tab": "上一个侧面板标签页",
     "Remove from list": "从列表中移除",
     "Search Google Drive": "搜索 Google Drive",
@@ -4552,7 +4552,7 @@ if (!isRemoteWindow) {
     "Productivity & Project Management": "生产力与项目管理",
     "Plan work, track issues, sign documents, and manage your notes and files.": "规划工作、跟踪事务、签署文档并管理笔记与文件。",
     "Cloud Hosting & Deployment": "云托管与部署",
-    "Deploy and host your apps, sites, and their backends.": "部署并托管你的应用程序、网站及其后端服务。",
+    "Deploy and host your apps, sites, and their backends.": "部署并托管您的应用程序、网站及其后端服务。",
     "Developer Tools": "开发者工具",
     "APIs, services, and tools to build, test, secure, and run your apps.": "用于构建、测试、保护和运行应用程序的 API、服务与工具。",
     "Business": "商业与商务",
@@ -4560,8 +4560,8 @@ if (!isRemoteWindow) {
     "No automations yet": "暂无自动化",
     "Run a prompt on a schedule, like a morning summary of yesterday's changes. Runs show up here.": "按计划定时运行提示词，例如每天早晨汇总昨天的更改。运行记录将显示在此处。",
     "Runs show up here.": "运行记录将显示在此处。",
-    "Google does not control the availability or functionality of third party developer tools. Your data from third party developer tools connected to your Antigravity instance may be shared with Google. Google will protect any such data in accordance with the Google Privacy Policy, found here:": "Google 不控制第三方开发者工具的可用性或功能。连接到你的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅：",
-    "Google does not control the availability or functionality of third party developer tools. Your data from third party developer tools connected to your Antigravity instance may be shared with Google. Google will protect any such data in accordance with the Google Privacy Policy, found here": "Google 不控制第三方开发者工具的可用性或功能。连接到你的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅",
+    "Google does not control the availability or functionality of third party developer tools. Your data from third party developer tools connected to your Antigravity instance may be shared with Google. Google will protect any such data in accordance with the Google Privacy Policy, found here:": "Google 不控制第三方开发者工具的可用性或功能。连接到您的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅：",
+    "Google does not control the availability or functionality of third party developer tools. Your data from third party developer tools connected to your Antigravity instance may be shared with Google. Google will protect any such data in accordance with the Google Privacy Policy, found here": "Google 不控制第三方开发者工具的可用性或功能。连接到您的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅",
     "Split Conversation": "拆分对话",
     "Interface Layout": "界面布局",
     "Knowledge Work": "知识工作",
@@ -4570,7 +4570,7 @@ if (!isRemoteWindow) {
     "Full interface for coding, developer tools, and managing agents.": "涵盖编程、开发者工具与智能体管理的完整界面。",
     "Chat Layout": "对话布局",
     "Fill": "铺满",
-    "Search shortcuts...": "搜索快捷键...",
+    "Search shortcuts...": "搜索快捷键…",
     "Search shortcuts": "搜索快捷键",
     "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires Google Chrome.": "配置浏览器子智能体（通过 /browser 调用）允许和拒绝访问的 URL。需要 Google Chrome。",
     "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires Google Chrome": "配置浏览器子智能体（通过 /browser 调用）允许和拒绝访问的 URL。需要 Google Chrome",
@@ -4595,7 +4595,7 @@ if (!isRemoteWindow) {
     "Calm, mid-range voice": "沉稳，中频音色",
     "Engaged, deeper voice": "专注，低沉音色",
     "Engaged, mid-range voice": "专注，中频音色",
-    "Google does not control the availability or functionality of third party developer tools. Your data from third party developer tools connected to your Antigravity instance may be shared with Google. Google will protect any such data in accordance with the Google Privacy Policy, found here: https://policies.google.com/privacy": "Google 不控制第三方开发者工具的可用性或功能。连接到你的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅：https://policies.google.com/privacy",
+    "Google does not control the availability or functionality of third party developer tools. Your data from third party developer tools connected to your Antigravity instance may be shared with Google. Google will protect any such data in accordance with the Google Privacy Policy, found here: https://policies.google.com/privacy": "Google 不控制第三方开发者工具的可用性或功能。连接到您的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅：https://policies.google.com/privacy",
     "Browse other marketplace customizations": "浏览其他市场自定义项",
     "What's Included": "包含内容",
     "Example Prompts": "示例提示词",
@@ -4608,11 +4608,11 @@ if (!isRemoteWindow) {
     "Plugin icon": "插件图标",
     "Notion plugin for Antigravity": "Antigravity 的 Notion 插件",
     "Connects Google Antigravity to the Notion MCP server and adds the MCP client skills.": "将 Google Antigravity 连接到 Notion MCP 服务器并添加 MCP 客户端技能。",
-    "The first Notion tool call opens a browser window to authorize your workspace.": "首次调用 Notion 工具时会打开浏览器窗口以授权你的工作区。",
+    "The first Notion tool call opens a browser window to authorize your workspace.": "首次调用 Notion 工具时会打开浏览器窗口以授权您的工作区。",
     "Notion MCP server at https://mcp.notion.com/mcp (OAuth)": "位于 https://mcp.notion.com/mcp 的 Notion MCP 服务器（OAuth）",
     "Generated from skills/mcp-clients/. Do not edit.": "生成自 skills/mcp-clients/。请勿直接编辑。",
     "Edit skills in skills/mcp-clients/": "在 skills/mcp-clients/ 中编辑技能",
-    "Set up Notion so you can use my workspace as context": "配置 Notion，以便你可以将我的工作区作为上下文使用",
+    "Set up Notion so you can use my workspace as context": "配置 Notion，以便您可以将我的工作区作为上下文使用",
     "Turn this spec in Notion into an implementation plan with tasks": "将 Notion 中的这份规范转换为带有具体任务的实施计划",
     "Write a weekly update for my project from what changed in Notion": "根据 Notion 中的变动为我的项目撰写每周更新报告",
     "Create a PySpark notebook to train a distributed Random Forest model on the BigQuery table my_transactions": "创建一个 PySpark 笔记本，在 BigQuery 表 my_transactions 上训练分布式随机森林模型",
@@ -4632,11 +4632,11 @@ if (!isRemoteWindow) {
     "Search official Google Cloud documentation using Developer Knowledge and validate my gcloud CLI commands.": "使用 Developer Knowledge 检索官方 Google Cloud 文档并验证我的 gcloud CLI 命令。",
     "Search and retrieve official documentation across Google Cloud, Gemini, Android, Firebase, Flutter, and Web. Requires Google Cloud credentials (ADC) or an API key.": "检索 Google Cloud、Gemini、Android、Firebase、Flutter 与 Web 的官方文档。需要 Google Cloud 凭据 (ADC) 或 API 密钥。",
     "Google Cloud guidance for coding agents: first-project onboarding, authentication and credential selection, and safety-critical validation for gcloud CLI commands. Includes the Google Developer Knowledge MCP server for grounded, up-to-date Google Cloud documentation.": "面向编码智能体的 Google Cloud 指南：新手项目上手、身份验证与凭据选择，以及针对 gcloud CLI 命令的高安全性校验。内置 Google Developer Knowledge MCP 服务器，提供权威、最新的一手 Google Cloud 文档。",
-    "Connect to your managed Looker MCP server to explore data, run saved Looks, build dashboards, and validate LookML.": "连接到你的托管 Looker MCP 服务器以探索数据、运行保存的 Look、构建仪表板并验证 LookML。",
+    "Connect to your managed Looker MCP server to explore data, run saved Looks, build dashboards, and validate LookML.": "连接到您的托管 Looker MCP 服务器以探索数据、运行保存的 Look、构建仪表板并验证 LookML。",
     "Accept payments and grow your business. Stripe's official MCP server enables AI agents to manage customers, products, prices, payment links, invoices, subscriptions, and refunds, as well as search Stripe documentation.": "接受在线付款并拓展业务。Stripe 官方 MCP 服务器让 AI 智能体能够管理客户、产品、价格、支付链接、发票、订阅与退款，并能检索 Stripe 官方开发文档。",
     "Add Auth0 authentication to any app: login, MFA, SSO, Organizations, RBAC, custom domains, and branding. Debug auth errors and migrate from other providers.": "为任意应用接入 Auth0 身份验证：登录、多因素认证 (MFA)、单点登录 (SSO)、组织机构管理、基于角色的访问控制 (RBAC)、自定义域名与品牌定制。调试认证错误并支持从其他提供商平滑迁移。",
     "Build and deploy Base44 full-stack apps: CLI project management, JavaScript/TypeScript SDK development, and production troubleshooting skills.": "构建与部署 Base44 全栈应用：提供 CLI 项目管理、JavaScript/TypeScript SDK 开发以及生产环境故障排查技能。",
-    "Give your agent a real browser: navigate, click, type, screenshot, and extract data from any site, locally or on Browserbase cloud browsers.": "为你的智能体配备真实浏览器：在本地或 Browserbase 云端浏览器中，对任意网站执行页面导航、点击、输入、截屏并提取数据。",
+    "Give your agent a real browser: navigate, click, type, screenshot, and extract data from any site, locally or on Browserbase cloud browsers.": "为您的智能体配备真实浏览器：在本地或 Browserbase 云端浏览器中，对任意网站执行页面导航、点击、输入、截屏并提取数据。",
     "Create, edit, review, resize, and brand-check Canva designs with the Canva MCP server.": "通过 Canva MCP 服务器创建、编辑、审查、调整尺寸并进行品牌一致性校验。",
     "AI-powered code review and review-comment autofix, powered by CodeRabbit.": "由 CodeRabbit 驱动的 AI 智能代码审查与审查意见自动修复工具。",
     "Up-to-date documentation lookup. Pull version-specific documentation and code examples directly from source repositories into your LLM context.": "最新文档实时查询。直接从源码仓库提取特定版本的文档与代码示例并注入大模型上下文。",
@@ -4649,20 +4649,20 @@ if (!isRemoteWindow) {
     "Turn Figma designs into production code, map components with Code Connect, and create or edit Figma files in Antigravity.": "将 Figma 设计稿转化为生产级代码，利用 Code Connect 映射组件，并在 Antigravity 中直接创建或编辑 Figma 设计文件。",
     "Build and debug pipelines, manage deployments, investigate security findings, and operate Harness with connected tools and reusable workflow skills.": "构建与调试发布管道、管理应用部署、审查安全检测结果，并通过连接的工具与可复用工作流技能操作 Harness 平台。",
     "Search Intercom conversations, contacts, and companies, spot support trends, and install the Intercom Messenger with secure identity verification.": "搜索 Intercom 对话、联系人与公司信息，发现客户支持趋势，并安装带有安全身份验证的 Intercom Messenger。",
-    "Connect your agent to invideo's AI-native video editor. It trims, grades and mixes on a real timeline while you watch every change land.": "将你的智能体连接到 invideo AI 原生视频编辑器。它在真实的时间线上进行裁剪、调色与混音，实时呈现每一次变动的视觉效果。",
+    "Connect your agent to invideo's AI-native video editor. It trims, grades and mixes on a real timeline while you watch every change land.": "将您的智能体连接到 invideo AI 原生视频编辑器。它在真实的时间线上进行裁剪、调色与混音，实时呈现每一次变动的视觉效果。",
     "Search the web and read any page as clean markdown with Keenable, a search engine built for AI agents. Keyless: no signup or API key needed.": "通过专为 AI 智能体打造的 Keenable 搜索引擎搜索网络并将任意网页转换为整洁的 Markdown。免密开箱即用：无需注册或填写 API 密钥。",
     "Ask a question of the live web and get a table back. Keenable SELECT runs many searches, reads the pages and extracts the fields you need in one call. Sign in with a Keenable account.": "对实时网络提问并获得结构化表格返回结果。Keenable SELECT 执行多重检索、解析页面并在单次调用中提取所需字段。需要登录 Keenable 账户。",
     "Create, run and debug Leapwork Play tests and runlists, build agents, and hand work to Play's AI workflows, right from Antigravity.": "在 Antigravity 中直接创建、运行和调试 Leapwork Play 测试与运行列表，构建自动化测试智能体并无缝交接给 Play AI 工作流。",
     "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "面向团队与智能体的现代产品研发系统。在 Antigravity 中跨 Linear 工作区统一管理议题、项目与文档。",
-    "Give your AI agent 600,000+ real app screens, and the skills to use them. Includes the Mobbin MCP and a skill that redesigns your screen from patterns real apps ship, in your own design system, with the references behind every change.": "为你的 AI 智能体配备 600,000+ 真实应用界面资产及其使用技能。内置 Mobbin MCP，能基于成熟上线应用的设计模式，在你的设计规范下重构界面，并附带每一次改动的参考来源。",
+    "Give your AI agent 600,000+ real app screens, and the skills to use them. Includes the Mobbin MCP and a skill that redesigns your screen from patterns real apps ship, in your own design system, with the references behind every change.": "为您的 AI 智能体配备 600,000+ 真实应用界面资产及其使用技能。内置 Mobbin MCP，能基于成熟上线应用的设计模式，在您的设计规范下重构界面，并附带每一次改动的参考来源。",
     "Plan and track work in monday.com from Antigravity: create, update and assign items, write docs, and build forms that turn requests into items.": "在 Antigravity 中规划与追踪 monday.com 工作任务：创建、更新与分派工作项，编写文档，并构建能将需求快速转换为任务的表单。",
     "Official Antigravity plugin for MongoDB Atlas (hosted MCP Server + Skills). Connect to the MongoDB-hosted Atlas MCP server, explore data, manage collections, optimize queries, generate reliable code, implement best practices, develop advanced features, and more.": "MongoDB Atlas 官方 Antigravity 插件（托管 MCP 服务器 + 技能）。连接到 MongoDB 官方托管的 Atlas MCP 服务器，探索数据、管理集合、优化查询、生成高可靠代码、践行最佳实践并开发高级特性。",
     "Agent skills for Neo4j graph database — write Cypher queries, design graph models, use drivers, run imports, build GraphRAG pipelines, run GDS algorithms, and manage Aura instances.": "Neo4j 图数据库智能体技能——编写 Cypher 查询、设计图谱模型、调用驱动、执行数据导入、构建 GraphRAG 管道、运行图数据科学 (GDS) 算法并管理 Aura 云实例。",
     "Build and deploy on Netlify: functions, edge functions, blobs, database, identity, forms, image CDN, caching, and AI Gateway, plus the Netlify MCP server.": "在 Netlify 上构建与部署应用：涵盖函数计算、边缘函数、Blob 存储、数据库、身份认证、表单处理、图像 CDN、缓存优化及 AI Gateway，并内置 Netlify MCP 服务器。",
-    "Connect Antigravity to your Notion workspace with the Notion MCP server, plus skills for research, documentation, meeting prep, specs, trackers, and project updates.": "通过 Notion MCP 服务器将 Antigravity 连接到你的 Notion 工作区，并提供用于调研、文档编写、会议准备、产品规范、跟踪器与项目更新的技能。",
+    "Connect Antigravity to your Notion workspace with the Notion MCP server, plus skills for research, documentation, meeting prep, specs, trackers, and project updates.": "通过 Notion MCP 服务器将 Antigravity 连接到您的 Notion 工作区，并提供用于调研、文档编写、会议准备、产品规范、跟踪器与项目更新的技能。",
     "Create and send proposals, quotes, and contracts for e-signature. Track signing progress and identify documents that need follow-up.": "创建并发送用于电子签名的方案建议书、报价单与合同。实时跟踪签署进度并识别需要跟进的文档。",
     "Search the live web and fetch page content with Parallel's hosted MCP server. Free access with no Parallel account, API key, or Parallel CLI required.": "通过 Parallel 托管的 MCP 服务器搜索实时网络并抓取页面正文内容。免费使用，无需 Parallel 账户、API 密钥或命令行工具。",
-    "Agent plugin for PingOne multi-tenant. Includes skills and a remote MCP server that lets AI agents configure and monitor your PingOne environments.": "PingOne 多租户智能体插件。包含技能与远程 MCP 服务器，允许 AI 智能体配置并监控你的 PingOne 身份安全环境。",
+    "Agent plugin for PingOne multi-tenant. Includes skills and a remote MCP server that lets AI agents configure and monitor your PingOne environments.": "PingOne 多租户智能体插件。包含技能与远程 MCP 服务器，允许 AI 智能体配置并监控您的 PingOne 身份安全环境。",
     "Equip Antigravity with specialized Postman skills for the complete API lifecycle. Discover, design, test, document, mock, monitor, and improve APIs through agent-friendly, filesystem-first workflows.": "为 Antigravity 配备覆盖 API 全生命周期的专业 Postman 技能。通过对智能体友好且以文件系统优先的工作流发现、设计、测试、编写文档、Mock、监控与持续改进 API。",
     "Set up Qodo, explore code and repository history, review local changes, and resolve pull-request findings directly from Antigravity.": "配置 Qodo，在 Antigravity 中直接探索代码与仓库提交历史、审查本地更改并高效处理 Pull Request 审查意见。",
     "Deploy, configure, monitor, and troubleshoot apps, databases, and infrastructure on Railway from Antigravity with Railway's agent skill and hosted MCP server.": "借助 Railway 智能体技能与托管 MCP 服务器，在 Antigravity 中部署、配置、监控及排查 Railway 上的应用、数据库和基础设施故障。",
@@ -4671,16 +4671,16 @@ if (!isRemoteWindow) {
     "Set up Sentry monitoring, investigate production errors, and configure alerts and releases with expert skills and live context from your Sentry projects.": "配置 Sentry 监控、调查线上生产环境错误，并结合 Sentry 项目的实时上下文配置报警规则与发布版本追踪。",
     "Triage Exabeam New-Scale alerts and cases end to end: gather the evidence, map MITRE, reach a verdict, and record it behind an approval step.": "端到端分流 Exabeam New-Scale 安全警报与事件：收集取证数据、映射 MITRE ATT&CK 框架、得出分析结论并在审批流程后归档记录。",
     "Official Supabase plugin for Antigravity with Supabase skills and MCP access for project management, database work, auth, storage, and Postgres best practices.": "Supabase 官方 Antigravity 插件，提供 Supabase 专业技能与 MCP 访问，涵盖项目管理、数据库操作、身份验证、对象存储与 Postgres 最佳实践。",
-    "Make your coding agent a better engineer": "让你的编码智能体成为一名更卓越的工程师。",
+    "Make your coding agent a better engineer": "让您的编码智能体成为一名更卓越的工程师。",
     "Official Trello plugin with the Trello MCP server and a skill for boards, lists, cards, checklists, Inbox, and Planner.": "Trello 官方插件，提供 Trello MCP 服务器及用于管理看板、列表、卡片、清单、收件箱与规划器的技能。",
     "Unity's official plugin for Antigravity, with curated skills for game development, monetization, and performance optimization.": "Unity 官方 Antigravity 插件，精选面向游戏开发、商业化变现与性能调优的专属技能。",
     "Build and deploy web apps and AI agents on Vercel with skills for Next.js, AI SDK, and cloud services, plus the official Vercel MCP server.": "在 Vercel 上构建并部署 Web 应用与 AI 智能体，提供 Next.js、AI SDK 与云服务技能，内置官方 Vercel MCP 服务器。",
     "Investigate files, URLs, domains and IP addresses with VirusTotal threat intelligence, analysis and submission recovery.": "利用 VirusTotal 威胁情报、深度分析与样本检测追踪，全面调查可疑文件、URL、域名及 IP 地址安全威胁。",
-    "Search and read your Wispr Flow meeting notes, transcripts, scratchpad notes, and calendar events. Read-only access to your own account.": "搜索并阅读你的 Wispr Flow 会议笔记、语音转写文本、速记便签与日历日程。对你的个人账户提供安全的只读访问。",
+    "Search and read your Wispr Flow meeting notes, transcripts, scratchpad notes, and calendar events. Read-only access to your own account.": "搜索并阅读您的 Wispr Flow 会议笔记、语音转写文本、速记便签与日历日程。对您的个人账户提供安全的只读访问。",
     "Build Wix apps and headless sites, and manage Wix stores, bookings, CMS and more, with Wix CLI skills and the official Wix MCP server.": "通过 Wix CLI 技能与官方 Wix MCP 服务器构建 Wix 应用与 Headless 网站，轻松管理 Wix 电商商店、预约排期、CMS 内容系统等。",
     "Build, publish, and manage WordPress.com and Jetpack-connected sites. Draft posts, edit blocks, check traffic stats, moderate comments, and manage plugins.": "构建、发布与管理 WordPress.com 及已连接 Jetpack 的站点。起草文章、编辑 Gutenberg 区块、查看访问统计、审核评论并管理插件。",
-    "Connect 9,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions and workflows directly from your client.": "将 9,000+ 款应用程序连接到你的 AI 工作流。直接在客户端中发现、启用并执行 Zapier 自动化动作与工作流。",
-    "Manage your Bigin CRM from Antigravity: review pipelines, find contacts and deals, log calls, plan follow-ups, and email customers.": "在 Antigravity 中管理你的 Bigin CRM：查看销售管道、查找联系人与商机、记录通话、规划后续跟进并给客户发送电子邮件。",
+    "Connect 9,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions and workflows directly from your client.": "将 9,000+ 款应用程序连接到您的 AI 工作流。直接在客户端中发现、启用并执行 Zapier 自动化动作与工作流。",
+    "Manage your Bigin CRM from Antigravity: review pipelines, find contacts and deals, log calls, plan follow-ups, and email customers.": "在 Antigravity 中管理您的 Bigin CRM：查看销售管道、查找联系人与商机、记录通话、规划后续跟进并给客户发送电子邮件。",
     "Build on Zoho CRM v8: REST API, Deluge functions, ClientScript, widgets, COQL and connections, with live CRM data through your Zoho MCP server.": "基于 Zoho CRM v8 构建应用：通过 Zoho MCP 服务器访问实时 CRM 数据，操作 REST API、Deluge 函数、ClientScript、小组件、COQL 与集成连接。",
     "Zoho Desk plugin for Antigravity. Review, prioritize, and update Zoho Desk tickets directly from Antigravity through Zoho Desk MCP and includes a Ticket Prioritization Agent for triage and priority updates.": "Zoho Desk 的 Antigravity 插件。通过 Zoho Desk MCP 在 Antigravity 中直接查看、调整优先级并更新工单，并内置用于工单分流与优先级更新的工单定级智能体。",
     "Connect Zoho Projects to Antigravity to turn tasks and issues into working code. Access project context, investigate bugs, and update work items as you develop.": "将 Zoho Projects 连接到 Antigravity，将任务与缺陷直接转化为可运行的代码。在开发过程中无缝获取项目上下文、调查 Bug 并更新工作项状态。",
@@ -4689,14 +4689,14 @@ if (!isRemoteWindow) {
     "Configure built-in browser, link opening, and browser subagent preferences": "配置内置浏览器、链接打开方式以及浏览器子智能体偏好设置",
     "Manage project folders and settings.": "管理项目文件夹与设置。",
     "Manage project folders and settings": "管理项目文件夹与设置",
-    "Connect to Host...": "连接到主机...",
+    "Connect to Host...": "连接到主机…",
     "Connect to Host": "连接到主机",
-    "Connect to SSH Host...": "连接到 SSH 主机...",
+    "Connect to SSH Host...": "连接到 SSH 主机…",
     "Connect to SSH Host": "连接到 SSH 主机",
     "Recent Hosts": "最近的主机",
-    "Configure SSH Hosts...": "配置 SSH 主机...",
+    "Configure SSH Hosts...": "配置 SSH 主机…",
     "Configure SSH Hosts": "配置 SSH 主机",
-    "Add New SSH Host...": "添加新的 SSH 主机...",
+    "Add New SSH Host...": "添加新的 SSH 主机…",
     "Remote - SSH": "远程 - SSH",
     "Stop SSH server": "停止 SSH 服务端",
     "Stop Server": "停止服务端",
@@ -4709,7 +4709,7 @@ if (!isRemoteWindow) {
     "SSH hosts": "SSH 主机",
     "Enter an SSH host": "输入 SSH 主机",
     "Choose an SSH config file": "选择 SSH 配置文件",
-    "Touch your security key": "请轻触你的安全密钥",
+    "Touch your security key": "请轻触您的安全密钥",
     "Split Left": "向左分屏",
     "Split Up": "向上分屏",
     "Ask /btw": "通过 /btw 提问",
@@ -4793,13 +4793,13 @@ if (!isRemoteWindow) {
     "Google One Referral": "Google One 推荐",
     "Project 4K interface without developer tooling.": "不含开发者工具的 Project 4K 界面。",
     "The full developer experience.": "完整的开发者体验。",
-    "Controls whether terminal commands require your approval before running.\n\nNote: A change to this setting will only apply to new messages sent to the agent. In-progress responses will use the previous setting value.": "控制终端命令在执行前是否需要你的批准。\n\n注意：该设置的改动仅对之后发送给智能体的新消息生效，正在进行的回复仍沿用原有的设置值。",
+    "Controls whether terminal commands require your approval before running.\n\nNote: A change to this setting will only apply to new messages sent to the agent. In-progress responses will use the previous setting value.": "控制终端命令在执行前是否需要您的批准。\n\n注意：该设置的改动仅对之后发送给智能体的新消息生效，正在进行的回复仍沿用原有的设置值。",
     "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota.": "在发送按钮旁显示上下文窗口的占用情况。点击可查看明细与模型配额。",
-    "Permanently delete your remote conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected.": "永久删除你的云端对话、项目、定时任务、已连接的插件与设置。桌面应用内的数据与你的 Google 账户不受影响。",
-    "Share your referral link with friends": "与好友分享你的推荐链接",
+    "Permanently delete your remote conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected.": "永久删除您的云端对话、项目、定时任务、已连接的插件与设置。桌面应用内的数据与您的 Google 账户不受影响。",
+    "Share your referral link with friends": "与好友分享您的推荐链接",
     "Allow/deny agent browser file downloads from specific sites.": "允许或拒绝智能体浏览器从指定网站下载文件。",
-    "Logs each telemetry event to the browser's DevTools console as it fires, with the click or key that caused it. Stays on across reloads until you turn it off.": "每当遥测事件触发时，将其连同触发它的点击或按键一并输出到浏览器 DevTools 控制台。开关会保持开启，直到你手动关闭。",
-    "Uploaded project files and in-chat attachments are stored on Google servers and mounted into your cloud sandbox so your agent can read and work with them.": "上传的项目文件与对话内附件会存储在 Google 服务器上，并挂载到你的云端沙盒，供智能体读取和处理。",
+    "Logs each telemetry event to the browser's DevTools console as it fires, with the click or key that caused it. Stays on across reloads until you turn it off.": "每当遥测事件触发时，将其连同触发它的点击或按键一并输出到浏览器 DevTools 控制台。开关会保持开启，直到您手动关闭。",
+    "Uploaded project files and in-chat attachments are stored on Google servers and mounted into your cloud sandbox so your agent can read and work with them.": "上传的项目文件与对话内附件会存储在 Google 服务器上，并挂载到您的云端沙盒，供智能体读取和处理。",
     "Remove individual uploaded files or connected resources in Project Settings, or delete a project or conversation to remove its stored files.": "可在「项目设置」中移除单个已上传文件或已连接资源，也可删除项目或对话以清除其存储的文件。",
     "No plugin loads from this folder.": "此文件夹中的插件不会被加载。",
     "Open Blame in Code Search": "在代码搜索中查看 Blame",
@@ -4810,22 +4810,22 @@ if (!isRemoteWindow) {
     "Resume comment draft": "继续编辑评论草稿",
     "Discard comment draft": "丢弃评论草稿",
     "Try out early-stage features before they ship. These may be changed or removed at any time. These features are experimental, and we make no guarantees about performance or functionality.": "抢先体验尚未正式发布的功能。这些功能可能随时变更或移除，属于实验性功能，我们不保证其性能或可用性。",
-    "Optimized for you": "为你优化",
+    "Optimized for you": "为您优化",
     "Failed to export artifact": "导出产物失败",
     "Uploading to Google Drive…": "正在上传到 Google 云端硬盘…",
     "Added": "已添加",
     "Untracked": "未跟踪",
     "Coordinators": "协调器",
     "Built to help, not hurt": "旨在帮助，而非伤害",
-    "You are in control": "掌控权在你",
+    "You are in control": "由您掌控",
     "Stay up to date.": "保持最新状态。",
     "Help us improve Antigravity.": "帮助我们改进 Antigravity。",
-    "Allow Google to collect and use your Interactions data, subject to the": "允许 Google 收集并使用你的互动数据，但须遵守",
-    ". You can control this from your settings at any point.": "。你随时可以在设置中更改此选项。",
-    "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won’t show you ads or let advertisers influence what Antigravity says.": "在设置与市场中按你的偏好定制智能体、插件与产品的体验。我们不会向你展示广告，也不会让广告主影响 Antigravity 的表述。",
-    "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won't show you ads or let advertisers influence what Antigravity says.": "在设置与市场中按你的偏好定制智能体、插件与产品的体验。我们不会向你展示广告，也不会让广告主影响 Antigravity 的表述。",
-    "Antigravity’s agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.": "Antigravity 的智能体能力强大，能帮你比以往更快更好地完成大量工作，但仍请务必核实智能体执行的操作。",
-    "Antigravity's agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.": "Antigravity 的智能体能力强大，能帮你比以往更快更好地完成大量工作，但仍请务必核实智能体执行的操作。",
+    "Allow Google to collect and use your Interactions data, subject to the": "允许 Google 收集并使用您的互动数据，但须遵守",
+    ". You can control this from your settings at any point.": "。您随时可以在设置中更改此选项。",
+    "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won’t show you ads or let advertisers influence what Antigravity says.": "在设置与市场中按您的偏好定制智能体、插件与产品的体验。我们不会向您展示广告，也不会让广告主影响 Antigravity 的表述。",
+    "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won't show you ads or let advertisers influence what Antigravity says.": "在设置与市场中按您的偏好定制智能体、插件与产品的体验。我们不会向您展示广告，也不会让广告主影响 Antigravity 的表述。",
+    "Antigravity’s agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.": "Antigravity 的智能体能力强大，能帮您比以往更快更好地完成大量工作，但仍请务必核实智能体执行的操作。",
+    "Antigravity's agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.": "Antigravity 的智能体能力强大，能帮您比以往更快更好地完成大量工作，但仍请务必核实智能体执行的操作。",
     "Sign up for newsletters, tips and tricks, and other notifications about Antigravity.": "订阅新闻通讯、使用技巧以及其他关于 Antigravity 的通知。",
     "This service has been disabled in this account for violation of Terms of Service. Please submit an appeal to continue using this product.": "此账户因违反服务条款已被停用该服务。请提交申诉以继续使用本产品。",
     "Interrupt the agent and send immediately.": "中断智能体并立即发送。",
@@ -4840,7 +4840,7 @@ if (!isRemoteWindow) {
     "Deep and velvety": "低沉而丝滑",
     "Light and precise": "轻快而精准",
     "Antigravity Starter Quota": "Antigravity 入门配额",
-    "Google AI Plus users receive the minimum base limits on Antigravity. You can upgrade to Google AI Pro or above to receive higher rate limits.": "Google AI Plus 用户享有 Antigravity 的最低基础额度。升级到 Google AI Pro 或更高方案可获得更高的速率上限。",
+    "Google AI Plus users receive the minimum base limits on Antigravity. You can upgrade to Google AI Pro or above to receive higher rate limits.": "Google AI Plus 用户享有 Antigravity 的最低基础额度。升级到 Google AI Pro 或更高套餐可获得更高的速率上限。",
     "Verbose": "详细",
     "Code Preview": "代码预览",
     "There are no customizations enabled.": "尚未启用任何自定义项。",
@@ -4891,8 +4891,8 @@ if (!isRemoteWindow) {
     "Blocked by organization policy": "已被组织策略阻止",
     "Terminal sandbox is not supported in this environment": "当前环境不支持终端沙盒",
     "Start without a workspace, for general questions.": "无工作区启动，适用于常规提问。",
-    "Create a new workspace from your first message.": "根据你的第一条消息创建新工作区。",
-    "Reuse your last workspace.": "复用你上次使用的工作区。",
+    "Create a new workspace from your first message.": "根据您的第一条消息创建新工作区。",
+    "Reuse your last workspace.": "复用您上次使用的工作区。",
     "Last Workspace": "上次使用的工作区",
     "Click to enable tool": "点击启用工具",
     "Click to disable tool": "点击禁用工具",
@@ -4908,9 +4908,9 @@ if (!isRemoteWindow) {
     "Side Panel Preview": "侧边栏预览",
     "Bottom Panel": "底部面板",
     "Middle Click": "鼠标中键点击",
-    "Your Plan": "当前方案",
-    "Choose a Subscription": "选择订阅方案",
-    "Use Antigravity through your Gemini subscription.": "通过你的 Gemini 订阅使用 Antigravity。",
+    "Your Plan": "当前套餐",
+    "Choose a Subscription": "选择套餐",
+    "Use Antigravity through your Gemini subscription.": "通过您的 Gemini 订阅使用 Antigravity。",
     "Pay only for the tokens you use, billed through Gemini platform.": "仅按实际使用的 Token 付费，通过 Gemini 平台计费。",
     "For Antigravity Business consumption options, see": "有关 Antigravity 商业版消费选项，请参阅",
     "Delete All Data": "删除所有数据",
@@ -4923,7 +4923,7 @@ if (!isRemoteWindow) {
     "Reset overrides": "重置覆盖项",
     "Reset all shortcuts to defaults": "将所有快捷键重置为默认值",
     "No keyboard shortcuts found matching your filter.": "未找到匹配筛选条件的键盘快捷键。",
-    "Press keys...": "请按下按键...",
+    "Press keys...": "请按下按键…",
     "This shortcut is reserved by browser tabs and may not trigger in Web mode. It works in the Desktop Hub or installed PWA.": "此快捷键已被浏览器标签页保留，在网页模式下可能无法触发。它在桌面客户端或已安装的 PWA 中可正常工作。",
     "Running (Dev only)": "运行中（仅开发者）",
     "Nothing is running right now": "当前没有正在运行的任务",
@@ -4942,7 +4942,7 @@ if (!isRemoteWindow) {
     "Microphone is in use or unavailable.": "麦克风正在使用中或不可用。",
     "No microphone found. Connect one.": "未检测到麦克风，请连接麦克风。",
     "No recordings": "暂无录音",
-    "Your sign-in needs an update. Sign in again to use Voice.": "你的登录状态需要更新。请重新登录以使用语音功能。",
+    "Your sign-in needs an update. Sign in again to use Voice.": "您的登录状态需要更新。请重新登录以使用语音功能。",
     "Customization token budget exceeded. Large customizations are excluded from context.": "自定义项 Token 额度已超限。大型自定义项已被排除在上下文之外。",
     "Rules token budget exceeded. Large rules are demoted to path pointers.": "规则 Token 额度已超限。大型规则已降级为路径指针。",
     "Rules and customization token budgets exceeded. Large rules are demoted to path pointers and large customizations are excluded from context.": "规则与自定义项 Token 额度均已超限。大型规则已降级为路径指针，大型自定义项已被排除在上下文之外。",
@@ -4954,12 +4954,12 @@ if (!isRemoteWindow) {
     "Setup script ran successfully.": "初始化脚本运行成功。",
     "Setup script failed.": "初始化脚本运行失败。",
     "Validation timed out.": "验证超时。",
-    "Signing Out...": "正在退出登录...",
+    "Signing Out...": "正在退出登录…",
     "Something went wrong": "出错了",
     "Path copied!": "路径已复制！",
     "Download files": "下载文件",
-    "Enter target...": "输入目标...",
-    "Enter your feedback here...": "在此输入你的反馈...",
+    "Enter target...": "输入目标…",
+    "Enter your feedback here...": "在此输入您的反馈…",
     "Unnamed rule": "未命名规则",
     "Untitled project": "未命名项目",
     "Robotics": "Robotics（机器人开发）",
@@ -5073,15 +5073,15 @@ if (!isRemoteWindow) {
     "Match when any modified file path starts with the given depot prefix.": "当任意修改的文件路径以给定的仓库路径前缀开头时匹配。",
     "Match when the issue component equals or is under the given Buganizer component ID.": "当问题组件等于或隶属于给定的 Buganizer 组件 ID 时匹配。",
     "Configure the agent's visual theme and display preferences": "配置智能体的视觉主题与显示偏好设置",
-    "Plan upgrade required": "需要升级订阅方案",
+    "Plan upgrade required": "需要升级套餐",
     "Failed to unarchive local project": "取消归档本地项目失败",
     "Failed to clone project locally": "在本地克隆项目失败",
     "Resume this agent where it paused": "从暂停处恢复此智能体",
     "Stop this agent": "停止此智能体",
     "You should not enter any sensitive information on this site (for example, passwords or credit cards), because it could be stolen by attackers.": "请勿在此网站上输入任何敏感信息（例如密码或信用卡信息），因为这些信息可能会被攻击者窃取。",
     "Enter a URL (e.g. http://localhost:8080)": "输入 URL（例如 http://localhost:8080）",
-    "Filter rows...": "筛选行...",
-    "Filter files...": "筛选文件...",
+    "Filter rows...": "筛选行…",
+    "Filter files...": "筛选文件…",
     "Find References": "查找引用",
     "Invalid Media": "无效的媒体文件",
     "Remove from Recent": "从最近记录中移除",
@@ -5099,7 +5099,7 @@ if (!isRemoteWindow) {
     "Worktrees are available for Git repositories": "Git 仓库支持工作树",
     "Worktrees are not available for this project": "此项目暂不支持工作树",
     "This conversation grew too large, so the history before this point may be missing or incomplete.": "此对话已过长，因此该节点之前的历史记录可能已缺失或不完整。",
-    "You said": "你说",
+    "You said": "您说",
     "Agent working": "智能体正在工作",
     "Agent said": "智能体说",
     "Waiting for your answer": "等待您的回答",
@@ -5123,7 +5123,7 @@ if (!isRemoteWindow) {
     "The agent made no code changes, but other files may still be affected if your workspace changed for other reasons (e.g. a sync) in the meantime.": "智能体未进行任何代码更改；但如果在此期间您的工作区因其他原因（如同步）发生过变化，其他文件仍可能受到影响。",
     "Confirming this undo action will make the following changes:": "确认此撤销操作将执行以下更改：",
     "This undo action will not make any code changes.": "此撤销操作不会产生任何代码更改。",
-    "Why did you choose this response?": "你为什么选择此回复？",
+    "Why did you choose this response?": "您为什么选择此回复？",
     "Something else (optional)": "其他原因（可选）",
     "Better instruction following": "更准确地遵循指令",
     "Better solution & code": "更好的解决方案与代码",
@@ -5138,7 +5138,7 @@ if (!isRemoteWindow) {
     "Toggle Terminal Panel": "切换终端面板",
     "Insert in Terminal": "插入到终端",
     "Starting terminal…": "正在启动终端…",
-    "Starting terminal...": "正在启动终端...",
+    "Starting terminal...": "正在启动终端…",
     "Markdown view mode": "Markdown 视图模式",
     "Stop side question": "停止侧边提问",
     "Filter files": "筛选文件",
@@ -5170,7 +5170,7 @@ if (!isRemoteWindow) {
     "Execution Identity": "执行身份",
     "Add filter": "添加筛选条件",
     "Search filters…": "搜索筛选条件…",
-    "Search filters...": "搜索筛选条件...",
+    "Search filters...": "搜索筛选条件…",
     "Automation credentials expired": "自动化凭据已过期",
     "Automation credentials expiring soon": "自动化凭据即将过期",
     "Remote only": "仅限远程",
@@ -5217,7 +5217,7 @@ if (!isRemoteWindow) {
     "Ask a side question without interrupting the main conversation": "在不打断主对话的情况下提出侧边问题",
     "Ask a side question without interrupting the main conversation.": "在不打断主对话的情况下提出侧边问题。",
     "Promote to conversation": "升级为主对话",
-    "Waiting for response... (Esc to minimize)": "正在等待回复...（按 Esc 最小化）",
+    "Waiting for response... (Esc to minimize)": "正在等待回复…（按 Esc 最小化）",
     "Waiting for response… (Esc to minimize)": "正在等待回复…（按 Esc 最小化）",
     "Thought Process": "思考过程",
     "Confirmation required to execute this step": "执行此步骤需要确认",
@@ -5237,9 +5237,9 @@ if (!isRemoteWindow) {
     "End Live chat": "结束实时对话",
     "End Voice mode": "结束语音模式",
     "Nothing said yet": "尚未检测到语音",
-    "Finalizing transcription...": "正在完成转写...",
+    "Finalizing transcription...": "正在完成转写…",
     "Finalizing transcription…": "正在完成转写…",
-    "Sending transcribed message...": "正在发送转写消息...",
+    "Sending transcribed message...": "正在发送转写消息…",
     "Sending transcribed message…": "正在发送转写消息…",
     "Switch mic": "切换麦克风",
     "Using browser": "正在使用浏览器",
@@ -5316,7 +5316,7 @@ if (!isRemoteWindow) {
     "Add New Handler to": "添加新处理程序至",
     "Creates a local automation that runs on this computer": "创建在此计算机上运行的本地自动化任务",
     "Creates a local automation that runs on this computer.": "创建在此计算机上运行的本地自动化任务。",
-    "Refreshing credentials...": "正在刷新凭据...",
+    "Refreshing credentials...": "正在刷新凭据…",
     "Refreshing credentials…": "正在刷新凭据…",
     "Set at least one scope filter": "请至少设置一个范围筛选条件",
     "Optional boolean filter": "可选布尔筛选表达式",
@@ -5375,9 +5375,9 @@ if (!isRemoteWindow) {
     "Environment Setup Script": "环境初始化脚本",
     "Validate": "验证",
     "Validating setup script…": "正在验证初始化脚本…",
-    "Validating setup script...": "正在验证初始化脚本...",
+    "Validating setup script...": "正在验证初始化脚本…",
     "Saving…": "正在保存…",
-    "Saving...": "正在保存...",
+    "Saving...": "正在保存…",
     "Saved": "已保存",
     "Couldn't delete your data. Try again.": "无法删除您的数据，请重试。",
     "Validated with GitHub and stored in": "已通过 GitHub 验证并存储于",
@@ -5417,12 +5417,12 @@ if (!isRemoteWindow) {
     "Click Open ↗ to open macOS Privacy & Security.": "点击打开 ↗ 以打开 macOS“隐私与安全性”。",
     "Relaunch ↻": "重启应用 ↻",
     "Toggle Virtual Machine": "切换虚拟机面板",
-    "Browser: you took over": "浏览器：你已接管控制",
+    "Browser: you took over": "浏览器：您已接管控制",
     "Voices": "音色列表",
     "Powered by Gemini Live ·": "由 Gemini Live 提供支持 ·",
-    "You can change this in": "你稍后可在",
-    "You can change this in Settings later.": "你稍后可在设置中更改。",
-    "Powered by Gemini Live · You can change this in Settings later.": "由 Gemini Live 提供支持 · 你稍后可在设置中更改。",
+    "You can change this in": "您稍后可在",
+    "You can change this in Settings later.": "您稍后可在设置中更改。",
+    "Powered by Gemini Live · You can change this in Settings later.": "由 Gemini Live 提供支持 · 您稍后可在设置中更改。",
     "Voice dictation unavailable": "语音听写不可用",
     "Transcribing audio…": "正在转写音频…",
     "Stop transcription": "停止转写",
@@ -5448,7 +5448,7 @@ if (!isRemoteWindow) {
     "Choose what to clear from the built-in browser. It can't be undone.": "选择要从内置浏览器中清除的数据。此操作无法撤销。",
     "Visited URLs and autocomplete suggestions.": "已访问的 URL 与自动补全建议。",
     "Cookies and other site data": "Cookie 及其他站点数据",
-    "Cookies, site storage and cache. Signs you out of all sites in the built-in browser and reloads its open tabs.": "包括 Cookie、站点存储与缓存。这会使你退出内置浏览器中的所有站点，并重新加载已打开的标签页。",
+    "Cookies, site storage and cache. Signs you out of all sites in the built-in browser and reloads its open tabs.": "包括 Cookie、站点存储与缓存。这会使您退出内置浏览器中的所有站点，并重新加载已打开的标签页。",
     "An agent is using the built-in browser. Clearing its data signs the agent out of sites and may interrupt its task.": "当前有智能体正在使用内置浏览器。清除数据会使智能体退出站点登录状态，并可能中断其任务。",
     "Couldn't clear browsing data. Try again.": "无法清除浏览数据，请重试。",
     "Cleared built-in browser data": "已清除内置浏览器数据",
@@ -5460,15 +5460,15 @@ if (!isRemoteWindow) {
     ". Try again.": "。请重试。",
     "No sites match “": "没有匹配的站点：“",
     "Sites with cookies": "存有 Cookie 的站点",
-    "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing Data → Clear.": "内置浏览器为各站点存储的 Cookie。删除某站点的 Cookie 通常会使你退出该站点。其他站点数据（本地存储、IndexedDB、缓存）仅可通过“浏览数据 → 清除”清理。",
-    "Search sites...": "搜索站点...",
+    "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing Data → Clear.": "内置浏览器为各站点存储的 Cookie。删除某站点的 Cookie 通常会使您退出该站点。其他站点数据（本地存储、IndexedDB、缓存）仅可通过“浏览数据 → 清除”清理。",
+    "Search sites...": "搜索站点…",
     "Search sites": "搜索站点",
     "Loading browser steps…": "正在加载浏览器步骤…",
     "Browser task still running…": "浏览器任务仍在运行…",
     "No browser steps recorded": "暂无记录到的浏览器步骤",
     "Open browser screenshot": "打开浏览器截图",
     "Browser screenshot": "浏览器截图",
-    "Manage your keybinding scheme and customize shortcuts in VS Code.": "管理你的快捷键方案，并在 VS Code 中自定义快捷键。",
+    "Manage your keybinding scheme and customize shortcuts in VS Code.": "管理您的快捷键方案，并在 VS Code 中自定义快捷键。",
     "Keybinding Scheme": "快捷键方案",
     "Choose between non-colliding VS Code defaults or standalone Antigravity chords.": "在无冲突的 VS Code 默认快捷键与独立版 Antigravity 组合键之间选择。",
     "VS Code Default": "VS Code 默认方案",
@@ -5490,12 +5490,12 @@ if (!isRemoteWindow) {
     "Review plugin before installing": "安装前审查插件",
     "Review skill before installing": "安装前审查技能",
     "No bundles available.": "暂无可用的插件组合包。",
-    "Loading bundles...": "正在加载插件组合包...",
-    "Loading bundle...": "正在加载插件组合包...",
+    "Loading bundles...": "正在加载插件组合包…",
+    "Loading bundle...": "正在加载插件组合包…",
     "No bundle found for": "未找到对应的插件组合包：",
     "Installed separately": "已单独安装",
     "Disabling or removing this bundle doesn't affect it.": "禁用或移除此组合包不会影响该插件。",
-    "Removed from the marketplace. Stays installed until you uninstall it.": "已从扩展市场下架。在你手动卸载前仍会保持已安装状态。",
+    "Removed from the marketplace. Stays installed until you uninstall it.": "已从扩展市场下架。在您手动卸载前仍会保持已安装状态。",
     "Failed to load marketplace bundles. Please try again.": "加载扩展市场组合包失败，请重试。",
     "Failed to add bundle.": "添加组合包失败。",
     "Failed to add bundle. Please try again.": "添加组合包失败，请重试。",
@@ -5535,7 +5535,7 @@ if (!isRemoteWindow) {
     "This side question isn't available in this conversation.": "此侧边提问在当前对话中不可用。",
     "links without asking": "链接且不再询问",
     "Access restricted": "访问受限",
-    "Checking access...": "正在检查访问权限...",
+    "Checking access...": "正在检查访问权限…",
     "Response actions": "回复操作",
     "File exceeds the 200MB display limit, so it can't be opened or downloaded here.": "文件超出 200MB 显示上限，无法在此处打开或下载。",
     "Checks": "检查",
@@ -5560,22 +5560,22 @@ if (!isRemoteWindow) {
     "Web (mobile, remote agents)": "Web（移动端，远程智能体）",
     "Web (mobile, remote agents, PWA)": "Web（移动端，远程智能体，PWA）",
     "Waiting for the agents' windows…": "正在等待智能体窗口…",
-    "Waiting for the agents' windows...": "正在等待智能体窗口...",
-    "Starting preview...": "正在启动预览...",
-    "Loading preview...": "正在加载预览...",
-    "Waiting for video...": "正在等待视频流...",
-    "Transcribing audio...": "正在转写音频...",
-    "Loading cookies...": "正在加载 Cookie...",
-    "Loading browser steps...": "正在加载浏览器步骤...",
-    "Browser task still running...": "浏览器任务仍在运行...",
-    "Choose File...": "选择文件...",
-    "Loading hosts...": "正在加载主机...",
-    "You are subscribed to the best Google AI plan.": "您已订阅最高等级的 Google AI 计划。",
-    "You are subscribed to the best Google AI plan": "您已订阅最高等级的 Google AI 计划",
-    "You're subscribed to the best Google AI plan.": "您已订阅最高等级的 Google AI 计划。",
-    "You're subscribed to the best Google AI plan": "您已订阅最高等级的 Google AI 计划",
-    "Your Plan: Google AI Ultra": "您的计划：Google AI Ultra",
-    "Your Plan: Google AI Plus": "您的计划：Google AI Plus",
+    "Waiting for the agents' windows...": "正在等待智能体窗口…",
+    "Starting preview...": "正在启动预览…",
+    "Loading preview...": "正在加载预览…",
+    "Waiting for video...": "正在等待视频流…",
+    "Transcribing audio...": "正在转写音频…",
+    "Loading cookies...": "正在加载 Cookie…",
+    "Loading browser steps...": "正在加载浏览器步骤…",
+    "Browser task still running...": "浏览器任务仍在运行…",
+    "Choose File...": "选择文件…",
+    "Loading hosts...": "正在加载主机…",
+    "You are subscribed to the best Google AI plan.": "您已订阅最高等级的 Google AI 套餐。",
+    "You are subscribed to the best Google AI plan": "您已订阅最高等级的 Google AI 套餐",
+    "You're subscribed to the best Google AI plan.": "您已订阅最高等级的 Google AI 套餐。",
+    "You're subscribed to the best Google AI plan": "您已订阅最高等级的 Google AI 套餐",
+    "Your Plan: Google AI Ultra": "当前套餐：Google AI Ultra",
+    "Your Plan: Google AI Plus": "当前套餐：Google AI Plus",
     "Carbon that may offload routine steps to Hydrogen. Same Carbon-level quality, fewer tokens used.": "由 Carbon 主导，可将常规步骤分流至 Hydrogen 执行。保持 Carbon 级输出质量，消耗更少 Token。",
     "Argon that may offload routine steps to Hydrogen. Same Argon-level quality, fewer tokens used.": "由 Argon 主导，可将常规步骤分流至 Hydrogen 执行。保持 Argon 级输出质量，消耗更少 Token。",
     "Not PII/NTK": "勿含敏感数据",
@@ -5585,22 +5585,22 @@ if (!isRemoteWindow) {
     "Connecting…": "正在连接…",
     "Still connecting…": "仍在连接…",
     "Are you sure you want to delete this conversation? This action cannot be undone.": "确定要删除该对话吗？此操作无法撤销。",
-    "? This will remove it from your MCP configuration.": "吗？这将从你的 MCP 配置中移除。",
+    "? This will remove it from your MCP configuration.": "吗？这将从您的 MCP 配置中移除。",
     "View archived in the sidebar (![filter](icon://filter_list) menu).": "已归档内容可在侧边栏（显示选项菜单）中查看。",
     "View archived in the sidebar (Display options menu).": "已归档内容可在侧边栏（显示选项菜单）中查看。",
-    "Your This Computer setting": "沿用你在「本机」的设置",
-    "Your Remote setting": "沿用你在「远程」的设置",
+    "Your This Computer setting": "沿用您在「本机」的设置",
+    "Your Remote setting": "沿用您在「远程」的设置",
     "Compacting": "正在压缩上下文",
-    "Compacting...": "正在压缩上下文...",
+    "Compacting...": "正在压缩上下文…",
     "Compacting…": "正在压缩上下文…",
     "Shares this repository, with a working copy of its own. Uncommitted changes stay behind.": "共享此仓库并拥有独立工作副本，未提交的更改将留在原处。",
     "A copy of the workspace snapshot recorded at this step.": "此步骤记录的工作区快照副本。",
     "A full copy of this workspace, uncommitted changes included.": "此工作区的完整副本（包含未提交的更改）。",
     "Rewinds the conversation only. Files in this workspace stay as they are now.": "仅回退对话历史，此工作区中的文件保持当前状态不变。",
     "Keeps working in this workspace. Nothing is copied.": "继续在此工作区中工作，不会复制任何内容。",
-    "Creating worktree for the forked conversation...": "正在为派生的对话创建工作树...",
-    "Creating workspace for the forked conversation...": "正在为派生的对话创建工作区...",
-    "Creating the forked conversation...": "正在创建派生的对话...",
+    "Creating worktree for the forked conversation...": "正在为派生的对话创建工作树…",
+    "Creating workspace for the forked conversation...": "正在为派生的对话创建工作区…",
+    "Creating the forked conversation...": "正在创建派生的对话…",
     "For most deep reasoning and complex problems": "适用于大多数深度推理与复杂问题",
     "For most deep reasoning and complex problems.": "适用于大多数深度推理与复杂问题。",
     "For your hardest, long-horizon tasks": "适用于最具挑战性的长周期复杂任务",
@@ -5638,7 +5638,7 @@ if (!isRemoteWindow) {
     "Skip": "跳过",
     "Skipped": "已跳过",
     "Add note": "添加备注",
-    "Add a note or condition...": "添加备注或条件...",
+    "Add a note or condition...": "添加备注或条件…",
     "In chat": "在对话中查看",
     "Answered": "已回答",
     "Answered:": "已回答：",
@@ -5656,7 +5656,7 @@ if (!isRemoteWindow) {
     "Runtime permission": "运行时权限",
     "Permission approval scope": "权限审批作用域",
     "Confirm the command is safe to run outside of the sandbox with full network and disk access.": "请确认该命令在拥有完整网络和磁盘访问权限的沙盒外环境运行是否安全。",
-    "Tell the agent what to do instead...": "告诉智能体改为执行什么操作...",
+    "Tell the agent what to do instead...": "告诉智能体改为执行什么操作…",
     "Deny with note": "附带备注拒绝",
     "Reply": "回复",
     "Customize Sidebar": "自定义侧边栏",
@@ -5685,7 +5685,7 @@ if (!isRemoteWindow) {
     "Set up my environment": "配置我的环境",
     "Screen locked: agents can't use this Mac until you unlock it": "屏幕已锁定：在您解锁之前，智能体无法使用此 Mac",
     "Connecting to the live preview…": "正在连接实时预览…",
-    "Connecting to the live preview...": "正在连接实时预览...",
+    "Connecting to the live preview...": "正在连接实时预览…",
     "Live preview unavailable": "实时预览不可用",
     "Open System Settings ↗": "打开系统设置 ↗",
     "Reopen ↗": "重新打开 ↗",
@@ -5707,9 +5707,9 @@ if (!isRemoteWindow) {
     "Telemetry is turned off for your account.": "您的账户已关闭遥测功能。",
     "This setting is turned off for your account.": "您的账户已关闭此设置。",
     "Searching older messages…": "正在搜索更早的消息…",
-    "Searching older messages...": "正在搜索更早的消息...",
+    "Searching older messages...": "正在搜索更早的消息…",
     "Loading older messages…": "正在加载更早的消息…",
-    "Loading older messages...": "正在加载更早的消息...",
+    "Loading older messages...": "正在加载更早的消息…",
     "Couldn't load older messages — retry": "无法加载更早的消息 — 点击重试",
     "Couldn't load older messages, retry": "无法加载更早的消息，点击重试",
     "Couldn't load older messages · Retry": "无法加载更早的消息 · 重试",
@@ -5723,7 +5723,7 @@ if (!isRemoteWindow) {
     "Start Plugin": "启动插件",
     "No sign-in required. This app is ready to use.": "无需登录，此应用已就绪可用。",
     "Signing out…": "正在退出登录…",
-    "Signing out...": "正在退出登录...",
+    "Signing out...": "正在退出登录…",
     "Weekdays": "每个工作日",
     "Weekly": "每周",
     "(opens in external browser)": "（在外部浏览器中打开）",
@@ -5745,7 +5745,7 @@ if (!isRemoteWindow) {
     "e.g., example.com": "例如：example.com",
     "e.g., chromium/src": "例如：chromium/src",
     "e.g., /path/to/file": "例如：/path/to/file",
-    "Skipping...": "正在跳过...",
+    "Skipping...": "正在跳过…",
     "e.g., main or refs/heads/main": "例如：main 或 refs/heads/main",
     "script source must not be empty": "脚本源码不能为空",
     "Unlock the power of agent swarms.": "解锁智能体 Swarm 的全部能力。",
@@ -5766,7 +5766,7 @@ if (!isRemoteWindow) {
     "No swarm in this conversation": "当前对话中暂无 Swarm",
     "Watching for a swarm": "正在等待 Swarm 启动",
     "Looking for this conversation's swarm…": "正在查找当前对话的 Swarm…",
-    "Looking for this conversation's swarm...": "正在查找当前对话的 Swarm...",
+    "Looking for this conversation's swarm...": "正在查找当前对话的 Swarm…",
     "Swarms started in this conversation appear here automatically, with their board, members and @mention graph. Start one with /swarm.": "当前对话中启动的 Swarm 会自动显示在此处，包含其看板、成员与 @mention 关系图。输入 /swarm 即可启动。",
     "Open this pane from a conversation to see its swarm. Swarms started there appear here automatically; start one with /swarm.": "请从对话中打开此面板以查看其 Swarm。在对话中启动的 Swarm 会自动显示在此处；输入 /swarm 即可启动。",
     "Untitled swarm": "未命名 Swarm",
@@ -5788,12 +5788,12 @@ if (!isRemoteWindow) {
     "Hide compare": "隐藏对比",
     "Open full timeline": "打开完整时间线",
     "Nothing blocked": "暂无阻塞项",
-    "Needs you": "需要你处理",
+    "Needs you": "需要您处理",
     "Waiting on @coordinator": "等待 @coordinator",
     "Stuck": "卡住",
     "Nothing waiting": "暂无等待项",
     "Nothing stuck": "暂无卡住项",
-    "Nothing needs you": "暂无需要你处理的事项",
+    "Nothing needs you": "暂无需要您处理的事项",
     "Nothing running": "暂无运行中任务",
     "Nothing planned": "暂无后续计划",
     "Moving": "推进中",
@@ -5816,7 +5816,7 @@ if (!isRemoteWindow) {
     "Many workers": "多位成员",
     "Each takes a task, and they run in parallel.": "每位成员认领各自任务并并行执行。",
     "One board": "一块看板",
-    "Updates land here. You step in only when asked.": "所有进展都会汇总于此，仅在需要时请你介入。",
+    "Updates land here. You step in only when asked.": "所有进展都会汇总于此，仅在需要时请您介入。",
     "Waiting for the first update": "正在等待首条进展更新",
     "Swarm stalled — no agents working": "Swarm 已停滞 — 当前无智能体运行",
     "stale": "待更新",
@@ -5898,7 +5898,7 @@ if (!isRemoteWindow) {
     "Retry loading earlier posts": "重试加载更早动态",
     "Could not load earlier posts": "无法加载更早动态",
     "Searching earlier posts…": "正在搜索更早动态…",
-    "Searching earlier posts...": "正在搜索更早动态...",
+    "Searching earlier posts...": "正在搜索更早动态…",
     "No loaded posts match": "已加载的动态中没有匹配项",
     "Try a different search or member filter.": "请尝试其他搜索词或成员筛选条件。",
     "Posts to the swarm board will appear here as members talk.": "成员发言后，Swarm 看板动态将显示在此处。",
@@ -5931,15 +5931,15 @@ if (!isRemoteWindow) {
     "loading the narrator view": "正在加载旁白视图",
     "Narrator view (AI-generated)": "旁白视图（AI 生成）",
     "See more": "展开更多",
-    "Loading...": "加载中...",
+    "Loading...": "加载中…",
     "Loading…": "加载中…",
-    "Loading logs...": "正在加载日志...",
-    "Loading Browser recording...": "正在加载浏览器录制...",
+    "Loading logs...": "正在加载日志…",
+    "Loading Browser recording...": "正在加载浏览器录制…",
     "Error loading Browser recording": "加载浏览器录制出错",
-    "Launching the browser...": "正在启动浏览器...",
-    "Resolving permissions...": "正在解析权限...",
+    "Launching the browser...": "正在启动浏览器…",
+    "Resolving permissions...": "正在解析权限…",
     "This may take a few minutes": "这可能需要几分钟",
-    "Your sign-in needs an update.": "你的登录状态需要更新。",
+    "Your sign-in needs an update.": "您的登录状态需要更新。",
     "to use Voice.": "以使用语音功能。",
     "Microphone blocked. Allow in": "麦克风已被阻止，请前往",
     "Microphone blocked. Allow in Privacy Settings.": "麦克风已被阻止。请在隐私设置中允许访问。",
@@ -5953,15 +5953,15 @@ if (!isRemoteWindow) {
     "Credentials stay on this machine and are only sent to the domains listed.": "凭据仅保存在本机，且只会发送到下方列出的域名。",
     "Other credentials stay on this machine.": "其他凭据仅保存在本机。",
     "Credentials are only sent to the domains listed.": "凭据只会发送到下方列出的域名。",
-    "Services this plugin connects to on your behalf.": "此插件将代表你连接以下服务。",
-    "If you add multiple accounts, MCP servers use the one marked Default.": "如果你添加了多个账户，MCP 服务器将使用标有“默认”的账户。",
+    "Services this plugin connects to on your behalf.": "此插件将代表您连接以下服务。",
+    "If you add multiple accounts, MCP servers use the one marked Default.": "如果您添加了多个账户，MCP 服务器将使用标有“默认”的账户。",
     "Enable this plugin to manage its accounts.": "启用此插件以管理其账户。",
     "API key": "API 密钥",
     "Basic auth": "基本认证",
     "A bash script run in your cloud environment after cloning repositories (or configure interactively in chat with /env-setup).": "在云端环境克隆代码仓库后自动运行的 Bash 脚本（也可在对话中使用 /env-setup 进行交互式配置）。",
     "A new version is available.": "有新版本可用。",
     "To update:": "更新步骤：",
-    "Go to the machine you are controlling and quit Antigravity. It installs pending updates the next time it starts.": "前往你正在控制的设备并退出 Antigravity。下次启动时它会自动安装待处理的更新。",
+    "Go to the machine you are controlling and quit Antigravity. It installs pending updates the next time it starts.": "前往您正在控制的设备并退出 Antigravity。下次启动时它会自动安装待处理的更新。",
     "Snooze for 24 Hours": "24 小时后提醒",
     "Code Change Summary": "代码变更摘要",
     "File Diff Comments": "文件差异评论",
@@ -5988,18 +5988,18 @@ if (!isRemoteWindow) {
     "Whether it never connects or is intermittent/flaky": "是一直无法连接，还是间歇性断开/不稳定",
     "Did restarting the desktop app help?": "重启桌面应用是否解决了问题？",
     "Allow again": "重新允许",
-    "You took over — agent stopped": "你已接管 — 智能体已停止",
+    "You took over — agent stopped": "您已接管 — 智能体已停止",
     "Site data cleared for": "已清除以下站点数据：",
     "Could not clear site data for": "无法清除以下站点数据：",
-    "Here's how uploaded files, attachments, and connected resources work in your cloud environment": "以下介绍上传的文件、附件以及已连接的资源在你的云环境中的工作方式",
-    "Uploaded files and connected resources are mounted in your cloud environment.": "上传的文件和已连接的资源将挂载到你的云环境中。",
+    "Here's how uploaded files, attachments, and connected resources work in your cloud environment": "以下介绍上传的文件、附件以及已连接的资源在您的云环境中的工作方式",
+    "Uploaded files and connected resources are mounted in your cloud environment.": "上传的文件和已连接的资源将挂载到您的云环境中。",
     "Manage project resources and settings": "管理项目资源和设置",
     "Manage workspace resources and settings": "管理工作区资源和设置",
     "necessary rights": "必要权利",
     "Prohibited Use Policy": "禁止使用政策",
     "Google Antigravity Terms of Service": "Google Antigravity 服务条款",
     "Google Privacy Policy": "Google 隐私权政策",
-    "Avoid uploading highly sensitive data and verify actions taken by your agent. Make sure you have the necessary rights to any content or files that you upload, including content of minors. Don't generate content that infringes on others' rights, including content that deceives, harasses, or harms. When using Antigravity, you must comply with Google's Prohibited Use Policy. Your use is subject to the Google Antigravity Terms of Service and Google Privacy Policy.": "请勿上传高度敏感的数据，并核实你的智能体所执行的操作。请确保你对你上传的任何内容或文件（包括涉及未成年人的内容）拥有必要权利。请勿生成侵犯他人权利的内容，包括具有欺骗性、骚扰性或危害性的内容。使用 Antigravity 时，你必须遵守 Google 的禁止使用政策。你的使用行为须遵守 Google Antigravity 服务条款和 Google 隐私权政策。",
+    "Avoid uploading highly sensitive data and verify actions taken by your agent. Make sure you have the necessary rights to any content or files that you upload, including content of minors. Don't generate content that infringes on others' rights, including content that deceives, harasses, or harms. When using Antigravity, you must comply with Google's Prohibited Use Policy. Your use is subject to the Google Antigravity Terms of Service and Google Privacy Policy.": "请勿上传高度敏感的数据，并核实您的智能体所执行的操作。请确保您对您上传的任何内容或文件（包括涉及未成年人的内容）拥有必要权利。请勿生成侵犯他人权利的内容，包括具有欺骗性、骚扰性或危害性的内容。使用 Antigravity 时，您必须遵守 Google 的禁止使用政策。您的使用行为须遵守 Google Antigravity 服务条款和 Google 隐私权政策。",
     "Inbox": "收件箱",
     "Inbox Mode": "收件箱模式",
     "Working Section": "“正在工作”分组",
@@ -6017,8 +6017,8 @@ if (!isRemoteWindow) {
     "Locked while grouped by Status": "按状态分组时已锁定",
     "Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.": "发送消息时自动置顶对话。按需取消置顶以保持置顶列表精简聚焦。",
     "Changes plugins can make without asking.": "插件无需询问即可执行的更改。",
-    "Allowed by you": "你已允许",
-    "Nothing is always allowed. You'll be asked before this plugin makes changes.": "当前没有任何始终允许的权限。此插件在作出更改前会向你询问。",
+    "Allowed by you": "您已允许",
+    "Nothing is always allowed. You'll be asked before this plugin makes changes.": "当前没有任何始终允许的权限。此插件在作出更改前会向您询问。",
     "Included with plugin": "插件自带",
     "These come with the plugin and can't be revoked.": "这些权限随插件附带，无法撤销。",
     "Any resource": "任意资源",
@@ -6035,7 +6035,7 @@ if (!isRemoteWindow) {
     "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.": "按优先级顺序将语音听写限制为所选语言。留空则自动检测。",
     "Reset to auto": "重置为自动",
     "Auto-detect (browser defaults)": "自动检测（浏览器默认）",
-    "Search languages to add (e.g. English, Spanish, 中文, yue)...": "搜索要添加的语言（如 English、Spanish、中文、yue）...",
+    "Search languages to add (e.g. English, Spanish, 中文, yue)...": "搜索要添加的语言（如 English、Spanish、中文、yue）…",
     "Click items to multi-select · Drag or ‹/› pills to reorder": "点击条目可多选 · 拖动或点击 ‹/› 按钮调整顺序",
     "Selected dictation languages": "已选听写语言",
     "Available dictation languages": "可选听写语言",
@@ -6081,8 +6081,8 @@ if (!isRemoteWindow) {
     "Move": "移动",
     "Move to Project": "移动到项目",
     "Move to Workspace": "移动到工作区",
-    "New Project...": "新建项目...",
-    "New Workspace...": "新建工作区...",
+    "New Project...": "新建项目…",
+    "New Workspace...": "新建工作区…",
     "Remove from Project": "从项目中移除",
     "Clone from Remote": "从远端克隆",
     "Clone from This Computer": "从本机克隆",
@@ -6101,7 +6101,7 @@ if (!isRemoteWindow) {
     "Not running": "未运行",
     "Application Menu": "应用菜单",
     "For Me": "仅自己使用",
-    "Personal agent running as you": "以你的身份运行的个人智能体",
+    "Personal agent running as you": "以您的身份运行的个人智能体",
     "For My Team": "团队共享",
     "Shared agent for your team": "面向团队的共享智能体",
     "No agents": "暂无智能体",
@@ -6118,7 +6118,7 @@ if (!isRemoteWindow) {
     "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.": "“默认”使用服务端托管路由与 Orchestrator 配额；“自定义”可为编排与执行固定指定具体模型。",
     "Orchestrator model selection": "Orchestrator 模型选择",
     "Get Anything Done with": "轻松搞定一切，尽在",
-    "Let's tailor the experience for you. What best describes your work?": "让我们为你量身定制体验。以下哪项最符合你的工作？",
+    "Let's tailor the experience for you. What best describes your work?": "让我们为您量身定制体验。以下哪项最符合您的工作？",
     "Plugins are packaged collections of skills and MCPs to help the Agent": "插件是技能与 MCP 的打包集合，可帮助智能体",
     "plugins available.": "插件。",
     "Enter Google Cloud Project Details": "输入 Google Cloud 项目详情",
@@ -6135,10 +6135,10 @@ if (!isRemoteWindow) {
     "Switched to authorization code sign-in": "已切换至授权码登录",
     "Copied sign-in link to clipboard": "已将登录链接复制到剪贴板",
     "WIF Config": "WIF 配置",
-    "Use this if your admin gave you a WIF config. Paste it below to sign in.": "如果管理员向你提供了 WIF 配置，请将其粘贴到下方以登录。",
+    "Use this if your admin gave you a WIF config. Paste it below to sign in.": "如果管理员向您提供了 WIF 配置，请将其粘贴到下方以登录。",
     "Last Used": "上次使用",
     "Sorry, this account is ineligible to use": "抱歉，此账户无权使用",
-    "Please verify your account, then sign in again to continue. Learn more by visiting our": "请验证你的账户，然后重新登录以继续。如需了解更多，请访问我们的",
+    "Please verify your account, then sign in again to continue. Learn more by visiting our": "请验证您的账户，然后重新登录以继续。如需了解更多，请访问我们的",
     "Learn more by visiting our": "如需了解更多，请访问我们的",
     "Verify": "前往验证",
     "There was an unexpected issue setting up your account.": "设置账户时遇到意外问题。",
@@ -6149,8 +6149,8 @@ if (!isRemoteWindow) {
     "Yes, always allow": "是，始终允许",
     "Yes, allow for this task": "是，本次任务允许",
     "Waiting for approval to grant administrator access": "正在等待批准授予管理员权限",
-    "Needs your approval": "需要你的批准",
-    "Type your own answer": "输入你自己的回答",
+    "Needs your approval": "需要您的批准",
+    "Type your own answer": "输入您自己的回答",
     "Answered in chat": "已在对话中回答",
     "Dismissed": "已关闭",
     "Chosen": "已选择",
@@ -6164,7 +6164,7 @@ if (!isRemoteWindow) {
     "Queued message sent": "排队消息已发送",
     "Queued message loaded into editor": "排队消息已载入编辑器",
     "Agent finished. Queued messages send after background work finishes.": "智能体已完成。排队消息将在后台任务结束后发送。",
-    "You don't have access to this Google Drive file, so its title couldn't be added. The link was kept as-is.": "你没有此 Google Drive 文件的访问权限，因此无法获取标题，已保留原链接。",
+    "You don't have access to this Google Drive file, so its title couldn't be added. The link was kept as-is.": "您没有此 Google Drive 文件的访问权限，因此无法获取标题，已保留原链接。",
     "Timed out fetching the Google Drive file's title. The link was kept as-is.": "获取 Google Drive 文件标题超时，已保留原链接。",
     "Couldn't fetch the Google Drive file's title. The link was kept as-is.": "无法获取 Google Drive 文件标题，已保留原链接。",
     "Scrollable table": "可滚动表格",
@@ -6188,7 +6188,7 @@ if (!isRemoteWindow) {
     "Ask questions, report issues, and discuss features": "提问交流、反馈问题并讨论功能特性",
     "Screenshot must be under 10 MB": "截图文件大小必须小于 10 MB",
     "Attaching logs requires an email address": "附加日志需要提供电子邮箱地址",
-    "Submitting...": "正在提交...",
+    "Submitting...": "正在提交…",
     "Organization MCP Allowlist (Read-Only)": "组织 MCP 白名单（只读）",
     "These MCP allowlist rules are enforced by your organization's administrator.": "这些 MCP 白名单规则由您的组织管理员强制执行。",
     "Pre Tool Use": "工具使用前 (Pre Tool Use)",
@@ -6263,8 +6263,8 @@ if (!isRemoteWindow) {
     "When it runs": "运行时机",
     "Schedules and events.": "定时计划与事件触发。",
     "Schedules only.": "仅定时计划。",
-    "Generating commit message...": "正在生成提交信息...",
-    "Committing...": "正在提交...",
+    "Generating commit message...": "正在生成提交信息…",
+    "Committing...": "正在提交…",
     "All changes since the branch point": "自当前分支起点以来的所有更改",
     "Applies to /btw and messages sent after this turn": "适用于 /btw 及本轮次之后发送的消息",
     "Applies to messages sent after this turn": "适用于本轮次之后发送的消息",
@@ -6278,17 +6278,17 @@ if (!isRemoteWindow) {
     "Runs on this machine": "在本机运行",
     "Runs in a cloud environment": "在云端环境中运行",
     "Search Hosts…": "搜索主机…",
-    "Search Hosts...": "搜索主机...",
-    "Search Remote...": "搜索远端...",
+    "Search Hosts...": "搜索主机…",
+    "Search Remote...": "搜索远端…",
     "Search Projects…": "搜索项目…",
     "Search Workspaces…": "搜索工作区…",
     "No matching hosts": "没有匹配的主机",
     "No hosts in ~/.ssh/config yet": "~/.ssh/config 中尚无主机",
     "Loading Repositories…": "正在加载代码仓库…",
-    "Loading Repositories...": "正在加载代码仓库...",
+    "Loading Repositories...": "正在加载代码仓库…",
     "Open in Remote": "在远程打开",
     "Cloning locally…": "正在克隆到本地…",
-    "Cloning locally...": "正在克隆到本地...",
+    "Cloning locally...": "正在克隆到本地…",
     "Google3 projects are being deprecated. Select a CitC workspace instead.": "Google3 项目即将弃用，请改选 CitC 工作区。",
     "No matching projects": "没有匹配的项目",
     "No matching workspaces": "没有匹配的工作区",
@@ -6299,7 +6299,7 @@ if (!isRemoteWindow) {
     "Rewinds the conversation only. Files in this folder stay as they are now.": "仅回退对话，此文件夹中的文件将保持当前状态。",
     "Fork in New Git Worktree": "在新的 Git 工作树中派生",
     "Creates a git worktree of this repository, with a working copy of its own.": "创建此仓库的 Git 工作树，并拥有独立的工作副本。",
-    "Creating git worktree for the forked conversation...": "正在为派生的对话创建 Git 工作树...",
+    "Creating git worktree for the forked conversation...": "正在为派生的对话创建 Git 工作树…",
     "Paste a single KEY=VALUE line or fill fields below": "粘贴单行 KEY=VALUE 或填写下方字段",
     "Paste .env": "粘贴 .env",
     "Paste .env entries": "粘贴 .env 条目",
@@ -6327,7 +6327,7 @@ if (!isRemoteWindow) {
     "Save Secret": "保存密钥",
     "Environment variables": "环境变量",
     "Network secrets": "网络密钥",
-    "Available directly inside your environment. Code running in the environment can read these values.": "直接在你的环境中可用，环境内运行的代码可以读取这些值。",
+    "Available directly inside your environment. Code running in the environment can read these values.": "直接在您的环境中可用，环境内运行的代码可以读取这些值。",
     "Kept outside your environment and sent only on requests to allowed hosts.": "保存在环境外部，仅在向允许的主机发起请求时发送。",
     "No global environment variables saved yet.": "尚未保存全局环境变量。",
     "No network secrets saved for this project yet.": "尚未为此项目保存网络密钥。",
@@ -6339,8 +6339,8 @@ if (!isRemoteWindow) {
     "Delete Network Secret": "删除网络密钥",
     "Deleted environment variables cannot be recovered.": "已删除的环境变量无法恢复。",
     "Deleted secrets cannot be recovered.": "已删除的密钥无法恢复。",
-    "Configure global network secrets and environment variables for your remote environments.": "为你的远程环境配置全局网络密钥和环境变量。",
-    "Configure global network secrets for your remote environments.": "为你的远程环境配置全局网络密钥。",
+    "Configure global network secrets and environment variables for your remote environments.": "为您的远程环境配置全局网络密钥和环境变量。",
+    "Configure global network secrets for your remote environments.": "为您的远程环境配置全局网络密钥。",
     "Secret value is required.": "密钥值不能为空。",
     "At least one allowed host is required.": "至少需要填写一个允许的主机。",
     "Name is required.": "名称不能为空。",
@@ -6352,7 +6352,7 @@ if (!isRemoteWindow) {
     "Arize API Key": "Arize API 密钥",
     "API key for Arize AX": "Arize AX 的 API 密钥",
     "Environment URL": "环境 URL",
-    "Your Dynatrace environment URL": "你的 Dynatrace 环境 URL",
+    "Your Dynatrace environment URL": "您的 Dynatrace 环境 URL",
     "Platform Token": "平台令牌",
     "Dynatrace API token": "Dynatrace API 令牌",
     "Meshy API Key": "Meshy API 密钥",
@@ -6361,7 +6361,7 @@ if (!isRemoteWindow) {
     "Filter feed": "筛选动态",
     "Nothing in this view": "此视图中暂无内容",
     "You're all caught up": "已全部处理完毕",
-    "Nothing needs your attention right now. New deliverables, docs, and agent updates will appear here.": "当前没有需要你处理的事项。新的交付物、文档和智能体更新将显示在此处。",
+    "Nothing needs your attention right now. New deliverables, docs, and agent updates will appear here.": "当前没有需要您处理的事项。新的交付物、文档和智能体更新将显示在此处。",
     "Everything here is handled. Switch back to All to see the rest of your stream.": "此处事项已全部处理完毕。切换回“全部”即可查看其余动态。",
     "Doc reviewed": "文档已审阅",
     "Marked done": "已标记完成",
@@ -6407,14 +6407,14 @@ if (!isRemoteWindow) {
     "Load more results": "加载更多结果",
     "0+ matches": "0+ 个匹配项",
     "Organization prepaid wallet is empty": "组织预付钱包余额已耗尽",
-    "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "你的组织已用完 Antigravity 预付资金。在管理员充值之前，提示词生成已暂停。",
+    "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "您的组织已用完 Antigravity 预付资金。在管理员充值之前，提示词生成已暂停。",
     "Billing model": "计费模式",
     "Available licenses": "可用许可证",
     "Auto-assignment not configured": "未配置自动分配",
     "Toggle Google Cloud projects": "切换 Google Cloud 项目",
     "No license available for this project and location": "此项目和位置没有可用的许可证",
     "Failed to inspect license for this project": "检查此项目的许可证失败",
-    "Your Antigravity use will be associated with provided project. Make sure you trust the project ID before proceeding. Account activity and data may be logged by your organization.": "你对 Antigravity 的使用将与所提供的项目关联。继续前请确认你信任该项目 ID。你的组织可能会记录账户活动与数据。",
+    "Your Antigravity use will be associated with provided project. Make sure you trust the project ID before proceeding. Account activity and data may be logged by your organization.": "您对 Antigravity 的使用将与所提供的项目关联。继续前请确认您信任该项目 ID。您的组织可能会记录账户活动与数据。",
     "Get started with Remote Control": "开始使用远程控制",
     "Loading Remote Control QR code…": "正在加载远程控制二维码…",
     "Are you sure you want to delete this handler?": "确定要删除此处理程序吗？",
@@ -6456,7 +6456,7 @@ if (!isRemoteWindow) {
     "Scroll position": "滚动位置",
     "1 Draft": "1 条草稿",
     "Resume 1 comment draft": "继续编辑 1 条评论草稿",
-    "Add your API key or configuration to use this plugin.": "添加你的 API 密钥或配置以使用此插件。",
+    "Add your API key or configuration to use this plugin.": "添加您的 API 密钥或配置以使用此插件。",
     "Agents Options": "智能体选项",
     "Approve & proceed": "批准并继续",
     "Approve & run": "批准并运行",
@@ -6491,7 +6491,7 @@ if (!isRemoteWindow) {
     "Resuming environment…": "正在恢复环境…",
     "Summarizing call…": "正在总结通话内容…",
     "Uploading to Drive…": "正在上传到云端硬盘…",
-    "Waiting for you to finish signing in…": "正在等待你完成登录…",
+    "Waiting for you to finish signing in…": "正在等待您完成登录…",
     "Value is required.": "值不能为空。",
     "Key is required.": "键名不能为空。",
     "Key can only use letters, numbers, and underscores, and cannot start with a number or $.": "键名只能包含字母、数字和下划线，且不能以数字或 $ 开头。",
@@ -6504,7 +6504,7 @@ if (!isRemoteWindow) {
     "Duplicate workspace name": "工作区名称重复",
     "Failed to delete project": "删除项目失败",
     "Failed to delete workspace": "删除工作区失败",
-    "A chunk is a section of the page. Long pages are chunked so that only the sections that are relevant to your query are read.": "分块是指页面的某个片段。较长的页面会被切分，以便仅读取与你问题相关的部分。",
+    "A chunk is a section of the page. Long pages are chunked so that only the sections that are relevant to your query are read.": "分块是指页面的某个片段。较长的页面会被切分，以便仅读取与您问题相关的部分。",
     "Allow Next Non-Corp Prompt": "允许下一个非企业提示",
     "An error was thrown.": "发生了一个错误。",
     "Artifacts like Google Docs, PDFs, Office documents (Word, Excel, PowerPoint), etc. Everything else the agent creates is under Artifacts.": "例如 Google Docs、PDF、Office 文档（Word、Excel、PowerPoint）等产物；智能体生成的其他内容均位于“产物”下。",
@@ -6516,12 +6516,12 @@ if (!isRemoteWindow) {
     "Chat anyways": "仍要对话",
     "Check again": "重新检查",
     "Click to learn more about sources": "点击了解有关来源的更多信息",
-    "Contact your administrator to set up Gemini Enterprise for this project": "请联系你的管理员为此项目配置 Gemini Enterprise",
+    "Contact your administrator to set up Gemini Enterprise for this project": "请联系您的管理员为此项目配置 Gemini Enterprise",
     "Copied transcript": "已复制对话记录",
     "Copy transcript": "复制对话记录",
     "Couldn't load message": "无法加载消息",
     "Couldn't search files": "无法搜索文件",
-    "Creating projects for your conversations": "为你的对话创建项目",
+    "Creating projects for your conversations": "为您的对话创建项目",
     "Credentials for one or more automations expire in less than a week.": "一个或多个自动化任务的凭证将在一周内过期。",
     "Credentials for one or more automations have expired.": "一个或多个自动化任务的凭证已过期。",
     "Current Page": "当前页",
@@ -6550,10 +6550,10 @@ if (!isRemoteWindow) {
     "Full Logs": "完整日志",
     "Fullscreen (f)": "全屏 (f)",
     "Go to Home": "返回首页",
-    "Here's how you and your agents work together": "了解你如何与智能体协同工作",
+    "Here's how you and your agents work together": "了解您如何与智能体协同工作",
     "Host Endpoint": "主机端点",
     "Image Answers": "图片问答",
-    "Importing shared conversation...": "正在导入共享对话...",
+    "Importing shared conversation...": "正在导入共享对话…",
     "JJ worktree": "JJ 工作树",
     "Knowledge Generation": "知识生成",
     "Live chat in progress": "正在进行实时对话",
@@ -6596,19 +6596,19 @@ if (!isRemoteWindow) {
     "Session Summary": "会话摘要",
     "Set up": "开始设置",
     "Sidecar feature is not available.": "Sidecar 功能不可用。",
-    "Sign in to an app once and your agent can use it on any device. Open an app to see the account it uses or to disconnect it.": "只需登录一次应用，你的智能体即可在任意设备上使用它。打开应用可查看当前所用账户或断开连接。",
+    "Sign in to an app once and your agent can use it on any device. Open an app to see the account it uses or to disconnect it.": "只需登录一次应用，您的智能体即可在任意设备上使用它。打开应用可查看当前所用账户或断开连接。",
     "Some non-image binary content was truncated.": "部分非图像二进制内容已被截断。",
     "Stream and control": "流式输出与控制",
-    "Thanks for helping make Gemini better! This is a critical part of evaluating and improving our models.": "感谢你协助改进 Gemini！这对于评估和优化我们的模型至关重要。",
-    "Thanks for your feedback!": "感谢你的反馈！",
-    "These allowed domain rules are set by your organization's administrator and cannot be removed.": "这些允许的域名规则由你的组织管理员设定，无法删除。",
-    "These servers need you to sign in before the agent can use their tools.": "这些服务器需要你先登录，智能体才能使用其中的工具。",
+    "Thanks for helping make Gemini better! This is a critical part of evaluating and improving our models.": "感谢您协助改进 Gemini！这对于评估和优化我们的模型至关重要。",
+    "Thanks for your feedback!": "感谢您的反馈！",
+    "These allowed domain rules are set by your organization's administrator and cannot be removed.": "这些允许的域名规则由您的组织管理员设定，无法删除。",
+    "These servers need you to sign in before the agent can use their tools.": "这些服务器需要您先登录，智能体才能使用其中的工具。",
     "This chat is archived.": "此对话已归档。",
-    "This link wants to open an app on your device.": "此链接请求在你的设备上打开一个应用程序。",
-    "This page is blocked in the built-in browser by your organization's Context-Aware Access policy.": "由于你的组织上下文感知访问策略，此页面在内置浏览器中已被屏蔽。",
+    "This link wants to open an app on your device.": "此链接请求在您的设备上打开一个应用程序。",
+    "This page is blocked in the built-in browser by your organization's Context-Aware Access policy.": "由于您的组织上下文感知访问策略，此页面在内置浏览器中已被屏蔽。",
     "This page is taking longer than expected to load, or it may be blocking embedded views (via X-Frame-Options or CSP).": "此页面加载耗时超出预期，或者对方站点禁止了嵌入式视图（通过 X-Frame-Options 或 CSP）。",
-    "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.": "此操作将永久删除你所有的远程智能体对话、项目、定时任务、已连接插件和设置，并停止所有运行中的远程智能体。该操作不可撤销，但不会影响桌面应用与 Google 账户中的数据，之后你仍可继续使用远程智能体。",
-    "This server needs you to sign in before the agent can use its tools.": "此服务器需要你先登录，智能体才能使用其中的工具。",
+    "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.": "此操作将永久删除您所有的远程智能体对话、项目、定时任务、已连接插件和设置，并停止所有运行中的远程智能体。该操作不可撤销，但不会影响桌面应用与 Google 账户中的数据，之后您仍可继续使用远程智能体。",
+    "This server needs you to sign in before the agent can use its tools.": "此服务器需要您先登录，智能体才能使用其中的工具。",
     "This skill came from the marketplace, so you can add it again whenever you need it.": "此技能来自扩展市场，随时可以重新添加。",
     "Typed into Browser": "已在浏览器中输入文本",
     "Typing into Browser": "正在浏览器中输入文本",
@@ -6616,7 +6616,7 @@ if (!isRemoteWindow) {
     "Unknown Notebook": "未知 Notebook",
     "Unmute (m)": "取消静音 (m)",
     "User Intent": "用户意图",
-    "Verify that these licenses were provided by your administrator and that you trust the project ID before proceeding. Account activity and data may be logged by your organization.": "继续前请确认这些许可证由你的管理员提供，且你信任该项目 ID。你的账户活动与数据可能会被所在组织记录。",
+    "Verify that these licenses were provided by your administrator and that you trust the project ID before proceeding. Account activity and data may be logged by your organization.": "继续前请确认这些许可证由您的管理员提供，且您信任该项目 ID。您的账户活动与数据可能会被所在组织记录。",
     "Voice mode in progress": "语音模式进行中",
     "Worktrees are a git feature. This folder is shared as is.": "工作树是 Git 的特性，此文件夹将按原样共享。",
     "Error: Artifacts from remote conversations are not available here.": "错误：来自远程对话的产物在此处不可用。",
@@ -6684,12 +6684,12 @@ if (!isRemoteWindow) {
     "Edit in chat": "在对话中编辑",
     "Set up remote automation in chat": "在对话中设置远程自动化",
     "Set up or change a remote automation in chat": "在对话中设置或修改远程自动化",
-    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "描述要运行的任务及时间，智能体会补充询问细节并为你配置计划调度。",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "描述要运行的任务及时间，智能体会补充询问细节并为您配置调度。",
     "Set up in chat": "在对话中设置",
     "People": "成员",
     "1 person": "1 人",
     "1 other": "其他 1 人",
-    "Remove your reaction": "移除你的回应",
+    "Remove your reaction": "移除您的回应",
     "Thumbs up": "赞",
     "Thumbs down": "踩",
     "Thread link copied": "已复制线程链接",
@@ -6699,11 +6699,11 @@ if (!isRemoteWindow) {
     "Sign-in is currently unavailable.": "当前无法使用登录功能。",
     "Add & apply": "添加并应用",
     "Enable & apply": "启用并应用",
-    "Adding...": "正在添加...",
-    "Enabling...": "正在启用...",
+    "Adding...": "正在添加…",
+    "Enabling...": "正在启用…",
     "Unnamed Theme": "未命名主题",
     "Couldn't load link title": "无法加载链接标题",
-    "You don't have access to this link, so its title couldn't be added.": "你没有此链接的访问权限，因此无法添加其标题。",
+    "You don't have access to this link, so its title couldn't be added.": "您没有此链接的访问权限，因此无法添加其标题。",
     "Timed out fetching the link's title.": "获取链接标题超时。",
     "Couldn't fetch the link's title.": "无法获取链接标题。",
     "Too many queued sandbox preview requests": "沙盒预览请求排队过多",
@@ -6743,8 +6743,8 @@ if (!isRemoteWindow) {
     "Simulated Key Press in Browser": "已在浏览器中模拟按键",
     "Blocked: file type not allowed": "已阻止：不允许的文件类型",
     "Downloads, in progress": "下载进行中",
-    "Describe your auth or billing issue...": "描述您的身份验证或账单问题...",
-    "Describe your Remote Control issue...": "描述您的远程控制问题...",
+    "Describe your auth or billing issue...": "描述您的身份验证或账单问题…",
+    "Describe your Remote Control issue...": "描述您的远程控制问题…",
     "Please provide a more detailed description (at least 10 characters).": "请提供更详细的描述（至少 10 个字符）。",
     "Please provide a more detailed steps to reproduce (at least 5 characters).": "请提供更详细的复现步骤（至少 5 个字符）。",
     "For any feedback that does not fit into the above categories.": "适用于不属于上述分类的任何反馈。",
@@ -6754,7 +6754,7 @@ if (!isRemoteWindow) {
     "Select Chrome profile": "选择 Chrome 配置文件",
     "Sites in Chrome": "Chrome 中的站点",
     "Search Chrome sites": "搜索 Chrome 站点",
-    "Checking Chrome profiles...": "正在检查 Chrome 配置文件...",
+    "Checking Chrome profiles...": "正在检查 Chrome 配置文件…",
     "Loading Chrome profiles…": "正在加载 Chrome 配置文件…",
     "Loading Chrome sites…": "正在加载 Chrome 站点…",
     "Signed in in Chrome": "已在 Chrome 登录",
@@ -6819,7 +6819,7 @@ if (!isRemoteWindow) {
     "soonest-expiring banked reset": "最早过期的备用重置",
     "Use 1 banked reset?": "使用 1 次备用重置？",
     "Use reset": "使用重置",
-    "Resetting...": "正在重置...",
+    "Resetting...": "正在重置…",
     "Reset Gemini usage": "重置 Gemini 用量",
     "Resetting Gemini usage": "正在重置 Gemini 用量",
     "Gemini limits": "Gemini 限额",
@@ -6831,7 +6831,7 @@ if (!isRemoteWindow) {
     "Your banked reset was applied. You can continue your conversation immediately.": "已应用您的备用配额重置，您可以立即继续对话。",
     "Refill your Gemini limits to 100%. The soonest-expiring reset is used first.": "将您的 Gemini 限额重置回 100%，将优先消耗最早过期的重置次数。",
     "Covered by Banked Resets": "支持备用配额重置",
-    "Only your Google One family plan manager can redeem banked resets.": "仅 Google One 家庭方案管理员可兑换备用配额重置。",
+    "Only your Google One family plan manager can redeem banked resets.": "仅 Google One 家庭套餐管理员可兑换备用配额重置。",
     "You still have at least 20% quota remaining. Unused quota won't carry over.": "您目前仍有至少 20% 的剩余配额，未使用的配额不会结转。",
     "Your Gemini usage does not need a reset right now (all covered limits are already at 100%).": "您的 Gemini 用量目前无需重置（所有涵盖的限额均已为 100%）。",
     "Banked resets cannot be used right now.": "当前无法使用备用配额重置。",
@@ -6873,7 +6873,7 @@ if (!isRemoteWindow) {
     "Agent's description (not verified)": "智能体提供的说明（未经校验）",
     "Approve isn’t available for this action.": "此操作不支持直接批准。",
     "Approve isn’t available: there is no screenshot of the target.": "无法直接批准：缺少目标界面的截图。",
-    "Approve isn’t available: type this yourself.": "无法直接批准：请由您亲自输入。",
+    "Approve isn’t available: type this yourself.": "无法直接批准：请亲自输入。",
     "This action can't be approved here. Take over or deny.": "此处无法直接批准该操作，请亲自接管或拒绝。",
     "Already answered — nothing was performed.": "已处理该请求——未执行任何操作。",
     "Choice already saved": "选择已保存",
@@ -6929,7 +6929,7 @@ if (!isRemoteWindow) {
     "Added customizations are available in new conversations": "已添加的自定义项将在新对话中生效",
     "Import": "导入",
     "Upload": "上传",
-    "Uploading...": "正在上传...",
+    "Uploading...": "正在上传…",
     "Upload to Remote": "上传至远程",
     "Replace Skill": "替换技能",
     "A personal skill named": "已存在名为",
@@ -7068,7 +7068,7 @@ if (!isRemoteWindow) {
     "Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.": "选择要使用 Chrome 会话登录的站点。在您勾选之前不会选中任何站点。",
     "Browser File Downloads": "浏览器文件下载",
     "Allowed Domains": "允许的域名",
-    "Approve isn't available: type this yourself.": "无法直接批准：请由您亲自输入。",
+    "Approve isn't available: type this yourself.": "无法直接批准：请亲自输入。",
     "Approve isn't available for this action.": "无法直接批准此操作。",
     "Approve isn't available: there is no screenshot of the target.": "无法直接批准：缺少目标界面的截图。",
     "Deny & Stop": "拒绝并停止",
@@ -7086,9 +7086,9 @@ if (!isRemoteWindow) {
     "Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.": "只需登录应用一次，您的智能体即可在任意设备上使用。新连接的应用将在新对话中生效。打开应用即可查看其关联账户或断开连接。",
     "Pick one of these themes under Preset in Settings > Appearance.": "可在“设置 > 外观”的“预设”下选择以上任意主题。",
     "Not responding": "未响应",
-    "Choose whether to be notified when the agent needs your attention or completes a task.": "选择是否在智能体需要你处理事项或完成任务时接收通知。",
+    "Choose whether to be notified when the agent needs your attention or completes a task.": "选择是否在智能体需要您处理事项或完成任务时接收通知。",
     "Ready to review": "待审阅",
-    "Finalizing...": "正在收尾...",
+    "Finalizing...": "正在收尾…",
     "Failed to resolve permissions. Please try again.": "无法确定所需权限，请重试。",
     "Approximate; may start a few minutes later": "这是预计开始时间，实际可能晚几分钟",
     "No compatible devices found.": "未找到兼容设备。",
@@ -7096,7 +7096,7 @@ if (!isRemoteWindow) {
     "Your agent’s ability to execute commands is also controlled by enterprise security policies.": "智能体执行命令的权限还受企业安全策略控制。",
     "Audio clip": "音频片段",
     "Upload failed": "上传失败",
-    "Waiting on you": "等待你处理",
+    "Waiting on you": "等待您处理",
     "No conversation": "无关联对话",
     "No mic audio detected": "未检测到麦克风声音",
     "Using system default microphone": "正在使用系统默认麦克风",
@@ -7129,7 +7129,7 @@ if (!isRemoteWindow) {
     "Update required": "需要更新",
     "Failed to start plugin panel.": "插件面板启动失败。",
     "Falcon MCP server URL": "Falcon MCP 服务器地址（URL）",
-    "Your CrowdStrike Falcon MCP server URL": "填写你的 CrowdStrike Falcon MCP 服务器地址",
+    "Your CrowdStrike Falcon MCP server URL": "填写您的 CrowdStrike Falcon MCP 服务器地址",
     "Appearance › Chat Layout": "外观 › 对话布局",
     "General › Input Box": "通用 › 输入框",
     "General › Best of N": "通用 › Best of N 策略配置",
@@ -7143,7 +7143,7 @@ if (!isRemoteWindow) {
     "Models › API Keys": "模型 › API 密钥"
 };
 
-  const coreWords = {
+  const embeddedCoreWords = {
     "create": "创建",
     "delete": "删除",
     "new": "新建",
@@ -7212,7 +7212,7 @@ if (!isRemoteWindow) {
     "ran": "已运行",
     "running": "运行中",
     "completed": "已完成",
-    "failed": "已失败",
+    "failed": "失败",
     "pending": "等待中",
     "success": "成功",
     "error": "错误",
@@ -7267,6 +7267,100 @@ if (!isRemoteWindow) {
     "distro": "发行版",
     "distros": "发行版"
 };
+  const loadExternalDictionary = (function loadExternalDictionary(options) {
+  options = options || {};
+  const result = function(status, filePath, error) {
+    return { dictionary: {}, coreWords: {}, path: filePath || null, status: status, error: error || null };
+  };
+  const processRef = options.process || (typeof process !== 'undefined' ? process : null);
+  const platform = options.platform || (processRef && processRef.platform) || null;
+  if (platform !== 'win32') return result('unsupported', null, null);
+
+  // Sandboxed Electron preloads may require electron, but not fs/path/os.
+  // Ask the main process first; direct filesystem access below remains a
+  // fallback for unsandboxed preloads and ordinary Node.js callers.
+  if (options.allowIpc !== false) {
+    try {
+      const electron = options.electron || (typeof require === 'function' ? require('electron') : null);
+      const ipc = options.ipcRenderer || (electron && electron.ipcRenderer);
+      if (ipc && typeof ipc.sendSync === 'function') {
+        const response = ipc.sendSync('agy:i18n:external-dictionary-sync');
+        if (response && response.dictionary && response.coreWords && typeof response.status === 'string') {
+          return response;
+        }
+      }
+    } catch (_) {
+      // No IPC bridge (ordinary Node) or an unavailable handler: use the
+      // direct fallback when this runtime exposes Node built-in modules.
+    }
+  }
+
+  const env = options.env || (processRef && processRef.env) || {};
+  let fs;
+  let path;
+  let os;
+  try {
+    fs = options.fs || (typeof require === 'function' ? require('fs') : null);
+    path = options.path || (typeof require === 'function' ? require('path') : null);
+    os = options.os || (typeof require === 'function' ? require('os') : null);
+  } catch (_) {
+    return result('unavailable', null, '当前运行时无法读取外部词典');
+  }
+  if (!fs || !path || !os) return result('unavailable', null, '当前运行时无法读取外部词典');
+
+  const roaming = env.APPDATA || path.join(os.homedir(), 'AppData', 'Roaming');
+  const filePath = path.resolve(options.filePath || env.ANTIGRAVITY_I18N_DICT ||
+    path.join(roaming, 'Antigravity-Chinese-Localization', 'zh-CN.json'));
+
+  let parsed;
+  try {
+    parsed = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch (error) {
+    if (error && error.code === 'ENOENT') return result('missing', filePath, null);
+    return result('invalid', filePath, error.message || '外部词典读取失败');
+  }
+
+  try {
+    if (!parsed || parsed.schemaVersion !== 1) throw new Error('schemaVersion 必须为 1');
+    const readEntries = function(value, label) {
+      if (value === undefined) return {};
+      if (!value || typeof value !== 'object' || Array.isArray(value)) {
+        throw new Error(label + ' 必须是 JSON 对象');
+      }
+      const output = {};
+      Object.keys(value).forEach(function(key) {
+        const normalized = key.toLowerCase();
+        if (normalized === '__proto__' || normalized === 'prototype' || normalized === 'constructor') {
+          throw new Error(label + ' 包含禁止的键名');
+        }
+        if (!key.trim() || typeof value[key] !== 'string' || !value[key].trim()) {
+          throw new Error(label + ' 的键和值必须是非空字符串');
+        }
+        output[key] = value[key];
+      });
+      return output;
+    };
+    return {
+      dictionary: readEntries(parsed.dictionary, 'dictionary'),
+      coreWords: readEntries(parsed.coreWords, 'coreWords'),
+      path: filePath,
+      status: 'loaded',
+      error: null
+    };
+  } catch (error) {
+    return result('invalid', filePath, error.message || '外部词典格式无效');
+  }
+});
+  const externalDictionary = loadExternalDictionary();
+  const dictionary = Object.assign(Object.create(null), embeddedDictionary, externalDictionary.dictionary);
+  const coreWords = Object.assign(Object.create(null), embeddedCoreWords, externalDictionary.coreWords);
+  if (typeof window !== 'undefined') {
+    window.__agyI18nDictionaryStatus = {
+      path: externalDictionary.path,
+      status: externalDictionary.status,
+      error: externalDictionary.error
+    };
+  }
 
   // 预先构建全小写词典索引 Map，将大小写不敏感匹配降为 O(1)
   const lowerDictionary = new Map();
@@ -7367,7 +7461,7 @@ if (!isRemoteWindow) {
     'Ran 命令': '已运行命令',
     'Running 命令': '正在运行命令',
     'No 自动化 yet': '暂无自动化',
-    '搜索 shortcuts...': '搜索快捷键...',
+    '搜索 shortcuts...': '搜索快捷键…',
     '搜索 shortcuts': '搜索快捷键',
     '清除 and friendly': '清晰友好',
     '清除 and friendly.': '清晰友好。',
@@ -7510,8 +7604,8 @@ if (!isRemoteWindow) {
         [/^Hey\s+(.+?),\s*what should we build today\?$/i, (n) => '嘿，' + n + '，今天想构建点什么？'],
         [/^Welcome back,\s*(.+?)\.\s*Where should we pick up\?$/i, (n) => '欢迎回来，' + n + '。我们从哪里继续？'],
         [/^Welcome back\.\s*Where should we pick up\?$/i, () => '欢迎回来。我们从哪里继续？'],
-        [/^Good to see you,\s*(.+?)\.\s*What's next\?$/i, (n) => '很高兴见到你，' + n + '。接下来做什么？'],
-        [/^Good to see you\.\s*What's next\?$/i, () => '很高兴见到你。接下来做什么？']
+        [/^Good to see you,\s*(.+?)\.\s*What's next\?$/i, (n) => '很高兴见到您，' + n + '。接下来做什么？'],
+        [/^Good to see you\.\s*What's next\?$/i, () => '很高兴见到您。接下来做什么？']
       ];
       for (let gi = 0; gi < greetingRules.length; gi++) {
         if (greetingRules[gi][0].test(trimmed)) {
@@ -7525,7 +7619,7 @@ if (!isRemoteWindow) {
     // ===== 账号方案提示（Your Plan: xxx） =====
     if (/^Your Plan:\s*(.+)$/i.test(trimmed)) {
       const planMap = { 'antigravity starter quota': 'Antigravity 入门配额' };
-      const fixed = trimmed.replace(/^Your Plan:\s*(.+)$/i, (_m, p) => '当前方案：' + (planMap[p.trim().toLowerCase()] || p));
+      const fixed = trimmed.replace(/^Your Plan:\s*(.+)$/i, (_m, p) => '当前套餐：' + (planMap[p.trim().toLowerCase()] || p));
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -7546,7 +7640,7 @@ if (!isRemoteWindow) {
         });
         const parts = models.split(/\s+and\s+/i);
         const modelsCn = parts.length === 2 ? parts.join(' 与 ') : parts.join('、');
-        return modelsCn + ' 现已在付费 Pro 与 Ultra 方案中提供。自 ' + cn + '起，你当前方案将不再提供第三方模型访问。';
+        return modelsCn + ' 现已在付费 Pro 与 Ultra 套餐中提供。自 ' + cn + '起，您当前套餐将不再提供第三方模型访问。';
       });
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
@@ -7593,11 +7687,11 @@ if (!isRemoteWindow) {
     if (/^(.*?\S)\s+(?:is|are)\s+currently available to\s+(.+?)\s+subscribers?\.$/i.test(trimmed)) {
       const fixed = trimmed.replace(/^(.*?\S)\s+(?:is|are)\s+currently available to\s+(.+?)\s+subscribers?\.$/i, (_m, models, audience) => {
         const a = String(audience)
-          .replace(/\bUltra and paid Pro plans?\b/gi, 'Ultra 与付费 Pro 方案')
-          .replace(/\bpaid Pro and Ultra plans?\b/gi, '付费 Pro 与 Ultra 方案')
+          .replace(/\bUltra and paid Pro plans?\b/gi, 'Ultra 与付费 Pro 套餐')
+          .replace(/\bpaid Pro and Ultra plans?\b/gi, '付费 Pro 与 Ultra 套餐')
           .replace(/\band\b/gi, '与')
           .replace(/\bpaid\b/gi, '付费')
-          .replace(/\bplans?\b/gi, '方案');
+          .replace(/\bplans?\b/gi, '套餐');
         const lead = /^[A-Za-z0-9]/.test(a) ? ' ' : '';
         const tail = /[A-Za-z0-9]$/.test(a) ? ' ' : '';
         return models + ' 目前仅向' + lead + a + tail + '订阅用户提供。';
@@ -7607,7 +7701,7 @@ if (!isRemoteWindow) {
     }
 
     if (/^(.*?\S)\s+(?:is|are)\s+not available (?:on|in) your (?:current )?plan\.$/i.test(trimmed)) {
-      const fixed = trimmed.replace(/^(.*?\S)\s+(?:is|are)\s+not available (?:on|in) your (?:current )?plan\.$/i, (_m, model) => model + ' 在你当前方案中不可用。');
+      const fixed = trimmed.replace(/^(.*?\S)\s+(?:is|are)\s+not available (?:on|in) your (?:current )?plan\.$/i, (_m, model) => model + ' 在您当前套餐中不可用。');
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -7702,7 +7796,7 @@ if (!isRemoteWindow) {
       if (rest) {
         const refreshMatch = rest.match(/^Your plan['’]s baseline quota will refresh on\s+(.+?)\.?$/i);
         if (refreshMatch) {
-          refreshPart = `您当前方案的基础配额将于 ${refreshMatch[1].trim()} 刷新。`;
+          refreshPart = `您当前套餐的基础配额将于 ${refreshMatch[1].trim()} 刷新。`;
           rest = '';
         }
       }
@@ -7856,19 +7950,19 @@ if (!isRemoteWindow) {
     }
 
     if (/^Google does not control the availability or functionality of third party developer tools\..*found here:\s*$/i.test(trimmed)) {
-      const fixed = 'Google 不控制第三方开发者工具的可用性或功能。连接到你的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅：';
+      const fixed = 'Google 不控制第三方开发者工具的可用性或功能。连接到您的 Antigravity 实例的第三方开发者工具数据可能会与 Google 共享。Google 将根据 Google 隐私权政策保护此类数据，详情请参阅：';
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
 
     if (/^Search customizations\.{1,3}$/i.test(trimmed)) {
-      const fixed = '搜索自定义项...';
+      const fixed = '搜索自定义项…';
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
 
     if (/^(?:Search|搜索)\s+shortcuts\.{1,3}$/i.test(trimmed)) {
-      const fixed = '搜索快捷键...';
+      const fixed = '搜索快捷键…';
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -7991,7 +8085,7 @@ if (!isRemoteWindow) {
         'Clone locally': '克隆到本地',
         'Open in Remote': '在远程打开',
         'Cloning locally…': '正在克隆到本地…',
-        'Cloning locally...': '正在克隆到本地...',
+        'Cloning locally...': '正在克隆到本地…',
       };
       const fixed = trimmed.replace(
         /^([^\r\n]*\S)\s*·\s*(Clone locally|Open in Remote|Cloning locally…|Cloning locally\.\.\.|克隆到本地|在远程打开|正在克隆到本地…|正在克隆到本地\.\.\.)$/,
@@ -8220,7 +8314,7 @@ if (!isRemoteWindow) {
     }
 
     if (/^The first (.+) tool call opens a browser window to authorize your workspace[.。]?$/i.test(trimmed)) {
-      const fixed = trimmed.replace(/^The first (.+) tool call opens a browser window to authorize your workspace[.。]?$/i, '首次调用 $1 工具时会打开浏览器窗口以授权你的工作区。');
+      const fixed = trimmed.replace(/^The first (.+) tool call opens a browser window to authorize your workspace[.。]?$/i, '首次调用 $1 工具时会打开浏览器窗口以授权您的工作区。');
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -8287,7 +8381,7 @@ if (!isRemoteWindow) {
     }
 
     if (/^Loading (?:plugin|skill|bundle)[.…]*$/i.test(trimmed)) {
-      const fixed = /bundle/i.test(trimmed) ? '正在加载插件组合包...' : (/skill/i.test(trimmed) ? '正在加载技能...' : '正在加载插件...');
+      const fixed = /bundle/i.test(trimmed) ? '正在加载插件组合包…' : (/skill/i.test(trimmed) ? '正在加载技能…' : '正在加载插件…');
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -8643,7 +8737,7 @@ if (!isRemoteWindow) {
       /^Sign-ins to (.+?) are kept in the cloud with your account\.?(?:\s+(Other credentials stay on this machine\.?))?(?:\s+(Credentials are only sent to the domains listed\.?))?$/i
     );
     if (cloudSignInsMatch) {
-      let fixed = '登录到 ' + cloudSignInsMatch[1] + ' 的凭据将随你的账户保存在云端。';
+      let fixed = '登录到 ' + cloudSignInsMatch[1] + ' 的凭据将随您的账户保存在云端。';
       if (cloudSignInsMatch[2]) fixed += '其他凭据仅保存在本机。';
       if (cloudSignInsMatch[3]) fixed += '凭据只会发送到下方列出的域名。';
       cacheSet(trimmed, fixed);
@@ -8904,7 +8998,7 @@ if (!isRemoteWindow) {
         const [, type, dur, paidPlanTail] = hitRefreshMatch;
         let fixed = `您已达到${formatLimitPhrase(type)}，将在${formatAfterDuration(dur)}后刷新。`;
         if (paidPlanTail) {
-          fixed += '若您使用受支持的付费方案，在此期间可使用 AI 点数或升级至更高套餐。';
+          fixed += '若您使用受支持的付费套餐，在此期间可使用 AI 点数或升级至更高套餐。';
         }
         cacheSet(trimmed, fixed);
         return replaceTrimmed(text, trimmed, fixed);
@@ -9399,7 +9493,7 @@ if (!isRemoteWindow) {
 
     // Remote SSH 新增登录归属、连接通知与远程 Chrome 调试引导
     if (/^You're signing in on\s+(.+?)\.\s*Your sign-in stays on that machine\.?$/i.test(trimmed)) {
-      const fixed = trimmed.replace(/^You're signing in on\s+(.+?)\.\s*Your sign-in stays on that machine\.?$/i, '你正在 $1 上登录。登录状态将保存在该机器上。');
+      const fixed = trimmed.replace(/^You're signing in on\s+(.+?)\.\s*Your sign-in stays on that machine\.?$/i, '您正在 $1 上登录。登录状态将保存在该机器上。');
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -9476,9 +9570,9 @@ if (!isRemoteWindow) {
       const scopeProseStarter = /^(?:configure|enable|disable|change|update|reset|set|use|keep|edit|select|choose|check|override|follow|apply|increase|decrease|adjust|modify|save|clear|delete|remove|find|see|try|need|want|make|too|no|not|all|any|some|each|every|your|this|that|the|an?|our|their|his|her|its)\b/i;
       let scopeCn = '';
       if (scopeKey === 'Your This Computer') {
-        scopeCn = '沿用你在「本机」的设置';
+        scopeCn = '沿用您在「本机」的设置';
       } else if (scopeKey === 'Your Remote') {
-        scopeCn = '沿用你在「远程」的设置';
+        scopeCn = '沿用您在「远程」的设置';
       } else if (scopeKey && !scopeCommon.test(scopeKey)) {
         const hasCjk = /[\u4e00-\u9fa5]/.test(scopeKey);
         const isSingleToken = !/\s/.test(scopeKey);
@@ -9938,7 +10032,7 @@ if (!isRemoteWindow) {
     }
 
     if (/^Show\s+(\d+)\s+earlier\s+posts?(…|\.\.\.)?$/i.test(trimmed)) {
-      const fixed = trimmed.replace(/^Show\s+(\d+)\s+earlier\s+posts?(…|\.\.\.)?$/i, (_m, n, ell) => '显示 ' + n + ' 条更早动态' + (ell || ''));
+      const fixed = trimmed.replace(/^Show\s+(\d+)\s+earlier\s+posts?(…|\.\.\.)?$/i, (_m, n, ell) => '显示 ' + n + ' 条更早动态…');
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -10046,7 +10140,7 @@ if (!isRemoteWindow) {
       const fixed = trimmed.replace(/^(\d+)\s+(stuck|needs?\s+you|in\s+review|active)$/i, (_m, n, kind) => {
         const lk = kind.toLowerCase();
         if (lk === 'stuck') return n + ' 项卡住';
-        if (lk.startsWith('need')) return n + ' 项需要你处理';
+        if (lk.startsWith('need')) return n + ' 项需要您处理';
         if (lk === 'in review') return n + ' 项审核中';
         return n + ' 项活跃';
       });
@@ -10210,7 +10304,7 @@ if (!isRemoteWindow) {
     if (/^Coordinator\s+·\s+(\d+)\s+of\s+(\d+)\s+done(?:\s+·\s+Needs you)?$/.test(trimmed)) {
       const fixed = trimmed.replace(
         /^Coordinator\s+·\s+(\d+)\s+of\s+(\d+)\s+done(\s+·\s+Needs you)?$/,
-        (_m, d, t, needs) => '协调器 · 已完成 ' + d + ' / ' + t + (needs ? ' · 需要你处理' : '')
+        (_m, d, t, needs) => '协调器 · 已完成 ' + d + ' / ' + t + (needs ? ' · 需要您处理' : '')
       );
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
@@ -10319,7 +10413,7 @@ if (!isRemoteWindow) {
     }
 
     if (/^(\d+) waiting on you$/.test(trimmed)) {
-      const fixed = trimmed.replace(/^(\d+) waiting on you$/, (_m, n) => n + ' 项正在等待你处理');
+      const fixed = trimmed.replace(/^(\d+) waiting on you$/, (_m, n) => n + ' 项正在等待您处理');
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -10803,7 +10897,7 @@ if (!isRemoteWindow) {
     if (/^(\d+)\s+agents?\s+(?:is|are)\s+working quietly in the background\. Anything that needs your input will show up here\.$/.test(trimmed)) {
       const fixed = trimmed.replace(
         /^(\d+)\s+agents?\s+(?:is|are)\s+working quietly in the background\. Anything that needs your input will show up here\.$/,
-        (_m, n) => n + ' 个智能体正在后台静默运行。任何需要你确认的内容都会显示在这里。'
+        (_m, n) => n + ' 个智能体正在后台静默运行。任何需要您确认的内容都会显示在这里。'
       );
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
@@ -10863,7 +10957,7 @@ if (!isRemoteWindow) {
       };
       const fixed = trimmed.replace(
         /^You reacted with (.+)$/,
-        (_m, emoji) => '你添加了回应 ' + (reactNameMap[emoji] || emoji)
+        (_m, emoji) => '您添加了回应 ' + (reactNameMap[emoji] || emoji)
       );
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
@@ -10890,19 +10984,19 @@ if (!isRemoteWindow) {
           actorsCn = actorsCn.replace(/^(\d+) people$/, (_pm, n) => n + ' 人');
         } else if (/^(.+),\s+and (\d+) others?$/.test(actorsCn)) {
           actorsCn = actorsCn.replace(/^(.+),\s+and (\d+) others?$/, (_pm, names, n) =>
-            names.replace(/^You\b/, '你').replace(/,\s+/g, '、') + ' 以及其他 ' + n + ' 人'
+            names.replace(/^You\b/, '您').replace(/,\s+/g, '、') + ' 以及其他 ' + n + ' 人'
           );
         } else if (/^(.+) and (\d+) others?$/.test(actorsCn)) {
           actorsCn = actorsCn.replace(/^(.+) and (\d+) others?$/, (_pm, name, n) =>
-            name.replace(/^You\b/, '你') + ' 以及其他 ' + n + ' 人'
+            name.replace(/^You\b/, '您') + ' 以及其他 ' + n + ' 人'
           );
         } else if (/^(.+),\s+and (.+)$/.test(actorsCn)) {
           actorsCn = actorsCn.replace(/^(.+),\s+and (.+)$/, (_pm, names, last) =>
-            names.replace(/^You\b/, '你').replace(/,\s+/g, '、') + ' 和 ' + last
+            names.replace(/^You\b/, '您').replace(/,\s+/g, '、') + ' 和 ' + last
           );
         } else if (/^(.+) and (.+)$/.test(actorsCn)) {
           actorsCn = actorsCn.replace(/^(.+) and (.+)$/, (_pm, first, second) =>
-            first.replace(/^You\b/, '你') + ' 和 ' + second
+            first.replace(/^You\b/, '您') + ' 和 ' + second
           );
         }
         const fixed = actorsCn + (/[\u4e00-\u9fa5]$/.test(actorsCn) ? '' : ' ') + '添加了回应 ' + reactEmoji;
@@ -10914,7 +11008,7 @@ if (!isRemoteWindow) {
     if (/^(.+?) \((\d+)\), click to remove your reaction$/.test(trimmed)) {
       const fixed = trimmed.replace(
         /^(.+?) \((\d+)\), click to remove your reaction$/,
-        (_m, emoji, count) => emoji + ' (' + count + ')，点击移除你的回应'
+        (_m, emoji, count) => emoji + ' (' + count + ')，点击移除您的回应'
       );
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
@@ -11104,7 +11198,7 @@ if (!isRemoteWindow) {
         /^This deletes (\d+) call recordings? \(([^)]+)\)(?: from your machine\. You can['’]t undo this\.| and cannot be undone\.)$/,
         (_m, n, size) =>
           trimmed.includes('from your machine.')
-            ? '此操作将从你的设备中删除 ' + n + ' 条通话录音（' + size + '），且无法撤销。'
+            ? '此操作将从您的设备中删除 ' + n + ' 条通话录音（' + size + '），且无法撤销。'
             : '此操作将删除 ' + n + ' 条通话录音（' + size + '），且无法撤销。'
       );
       cacheSet(trimmed, fixed);
@@ -11321,7 +11415,7 @@ if (!isRemoteWindow) {
     if (/^(\d+)\s+needing your input$/.test(trimmed)) {
       const fixed = trimmed.replace(
         /^(\d+)\s+needing your input$/,
-        (_m, n) => n + ' 项需要你处理'
+        (_m, n) => n + ' 项需要您处理'
       );
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
@@ -11474,7 +11568,7 @@ if (!isRemoteWindow) {
     if (/^You don['’]t have access to this ([^\r\n]{1,60}) link, so its title couldn['’]t be added\.$/.test(trimmed)) {
       const fixed = trimmed.replace(
         /^You don['’]t have access to this ([^\r\n]{1,60}) link, so its title couldn['’]t be added\.$/,
-        (_m, provider) => '你没有此 ' + provider + ' 链接的访问权限，因此无法添加其标题。'
+        (_m, provider) => '您没有此 ' + provider + ' 链接的访问权限，因此无法添加其标题。'
       );
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
@@ -11545,14 +11639,14 @@ if (!isRemoteWindow) {
 
     const mOthersMulti = trimmed.match(/^([^\r\n]{1,160}),\s+and (\d+) others?$/);
     if (mOthersMulti && !/[:/\\]|\.[a-z0-9]{1,6}\b/i.test(mOthersMulti[1])) {
-      const fixed = mOthersMulti[1].replace(/^You\b/, '你').replace(/,\s+/g, '、') + ' 以及其他 ' + mOthersMulti[2] + ' 人';
+      const fixed = mOthersMulti[1].replace(/^You\b/, '您').replace(/,\s+/g, '、') + ' 以及其他 ' + mOthersMulti[2] + ' 人';
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
 
     const mOthersSingle = trimmed.match(/^([^\r\n,]{1,80}) and (\d+) others?$/);
     if (mOthersSingle && !/[:/\\]|\.[a-z0-9]{1,6}\b/i.test(mOthersSingle[1])) {
-      const fixed = mOthersSingle[1].replace(/^You\b/, '你') + ' 以及其他 ' + mOthersSingle[2] + ' 人';
+      const fixed = mOthersSingle[1].replace(/^You\b/, '您') + ' 以及其他 ' + mOthersSingle[2] + ' 人';
       cacheSet(trimmed, fixed);
       return replaceTrimmed(text, trimmed, fixed);
     }
@@ -13693,23 +13787,23 @@ if (!isRemoteWindow) {
       return changed;
     }
 
-    // 2) 「为你优化」正文：… influence what {Antigravity} says.
+    // 2) 「为您优化」正文：… influence what {Antigravity} says.
     if (kids.length === 3 &&
         kids[0].nodeType === Node.TEXT_NODE && kids[1].nodeType === Node.TEXT_NODE && kids[2].nodeType === Node.TEXT_NODE &&
         /^Customize your experience across the agent/.test(kids[0].nodeValue || '') &&
         (kids[1].nodeValue || '').trim() === 'Antigravity') {
-      setTextNodeValueIfChanged(kids[0], '在设置与市场中按你的偏好定制智能体、插件与产品的体验。我们不会向你展示广告，也不会让广告主影响 ');
+      setTextNodeValueIfChanged(kids[0], '在设置与市场中按您的偏好定制智能体、插件与产品的体验。我们不会向您展示广告，也不会让广告主影响 ');
       translatedNodes.set(kids[1], kids[1].nodeValue);
       setTextNodeValueIfChanged(kids[2], ' 的表述。');
       return true;
     }
 
-    // 3) 「掌控权在你」正文：{Antigravity}’s agents are powerful…
+    // 3) 「由您掌控」正文：{Antigravity}’s agents are powerful…
     if (kids.length === 2 && kids[0].nodeType === Node.TEXT_NODE && kids[1].nodeType === Node.TEXT_NODE &&
         (kids[0].nodeValue || '').trim() === 'Antigravity' &&
         /^[\u2019']s agents are powerful/.test((kids[1].nodeValue || '').trim())) {
       translatedNodes.set(kids[0], kids[0].nodeValue);
-      setTextNodeValueIfChanged(kids[1], ' 的智能体能力强大，能帮你比以往更快更好地完成大量工作，但仍请务必核实智能体执行的操作。');
+      setTextNodeValueIfChanged(kids[1], ' 的智能体能力强大，能帮您比以往更快更好地完成大量工作，但仍请务必核实智能体执行的操作。');
       return true;
     }
 

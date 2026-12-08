@@ -131,7 +131,7 @@ const SAMPLES = [
   ['Search connectors', '搜索连接器'],
   ['Cancel download', '取消下载'],
   ['Browsing History', '浏览历史'],
-  ['Your connection to this site is not fully secure', '你与此站点的连接并非完全安全'],
+  ['Your connection to this site is not fully secure', '您与此站点的连接并非完全安全'],
   ['Terminal Placement', '终端布局'],
   ['Toggle Maximize Side Panel', '切换最大化侧面板'],
   ['Close Tabs to the Left', '关闭左侧标签页'],

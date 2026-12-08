@@ -131,8 +131,8 @@ const staticChecks = [
   ['Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.', '发送消息时自动置顶对话。按需取消置顶以保持置顶列表精简聚焦。'],
   // 插件权限与扩展市场
   ['Changes plugins can make without asking.', '插件无需询问即可执行的更改。'],
-  ['Allowed by you', '你已允许'],
-  ["Nothing is always allowed. You'll be asked before this plugin makes changes.", '当前没有任何始终允许的权限。此插件在作出更改前会向你询问。'],
+  ['Allowed by you', '您已允许'],
+  ["Nothing is always allowed. You'll be asked before this plugin makes changes.", '当前没有任何始终允许的权限。此插件在作出更改前会向您询问。'],
   ['Included with plugin', '插件自带'],
   ["These come with the plugin and can't be revoked.", '这些权限随插件附带，无法撤销。'],
   ['Any resource', '任意资源'],
@@ -150,7 +150,7 @@ const staticChecks = [
   ['Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.', '按优先级顺序将语音听写限制为所选语言。留空则自动检测。'],
   ['Reset to auto', '重置为自动'],
   ['Auto-detect (browser defaults)', '自动检测（浏览器默认）'],
-  ['Search languages to add (e.g. English, Spanish, 中文, yue)...', '搜索要添加的语言（如 English、Spanish、中文、yue）...'],
+  ['Search languages to add (e.g. English, Spanish, 中文, yue)...', '搜索要添加的语言（如 English、Spanish、中文、yue）…'],
   ['Click items to multi-select · Drag or ‹/› pills to reorder', '点击条目可多选 · 拖动或点击 ‹/› 按钮调整顺序'],
   ['#1 Primary', '#1 首选'],
   ['Chinese (Mandarin)', '汉语（普通话）'],
@@ -187,7 +187,7 @@ const staticChecks = [
   ['Application Menu', '应用菜单'],
   // 远程智能体与 Orchestrator
   ['For Me', '仅自己使用'],
-  ['Personal agent running as you', '以你的身份运行的个人智能体'],
+  ['Personal agent running as you', '以您的身份运行的个人智能体'],
   ['For My Team', '团队共享'],
   ['Shared agent for your team', '面向团队的共享智能体'],
   ['No agents', '暂无智能体'],
@@ -204,7 +204,7 @@ const staticChecks = [
   ['Orchestrator model selection', 'Orchestrator 模型选择'],
   // Onboarding 引导、授权码与 WIF SSO
   ['Get Anything Done with', '轻松搞定一切，尽在'],
-  ["Let's tailor the experience for you. What best describes your work?", '让我们为你量身定制体验。以下哪项最符合你的工作？'],
+  ["Let's tailor the experience for you. What best describes your work?", '让我们为您量身定制体验。以下哪项最符合您的工作？'],
   ['Enter Google Cloud Project Details', '输入 Google Cloud 项目详情'],
   ['Google Cloud Project ID', 'Google Cloud 项目 ID'],
   ['Use Google Cloud project instead', '改用 Google Cloud 项目'],
@@ -217,7 +217,7 @@ const staticChecks = [
   ['Switched to authorization code sign-in', '已切换至授权码登录'],
   ['Copied sign-in link to clipboard', '已将登录链接复制到剪贴板'],
   ['WIF Config', 'WIF 配置'],
-  ['Use this if your admin gave you a WIF config. Paste it below to sign in.', '如果管理员向你提供了 WIF 配置，请将其粘贴到下方以登录。'],
+  ['Use this if your admin gave you a WIF config. Paste it below to sign in.', '如果管理员向您提供了 WIF 配置，请将其粘贴到下方以登录。'],
   ['Last Used', '上次使用'],
   ['Sorry, this account is ineligible to use', '抱歉，此账户无权使用'],
   ['Verify', '前往验证'],
@@ -230,8 +230,8 @@ const staticChecks = [
   ['Yes, always allow', '是，始终允许'],
   ['Yes, allow for this task', '是，本次任务允许'],
   ['Waiting for approval to grant administrator access', '正在等待批准授予管理员权限'],
-  ['Needs your approval', '需要你的批准'],
-  ['Type your own answer', '输入你自己的回答'],
+  ['Needs your approval', '需要您的批准'],
+  ['Type your own answer', '输入您自己的回答'],
   ['Answered in chat', '已在对话中回答'],
   ['Dismissed', '已关闭'],
   ['Chosen', '已选择'],
@@ -245,7 +245,7 @@ const staticChecks = [
   ['Queued message sent', '排队消息已发送'],
   ['Queued message loaded into editor', '排队消息已载入编辑器'],
   ['Agent finished. Queued messages send after background work finishes.', '智能体已完成。排队消息将在后台任务结束后发送。'],
-  ["You don't have access to this Google Drive file, so its title couldn't be added. The link was kept as-is.", '你没有此 Google Drive 文件的访问权限，因此无法获取标题，已保留原链接。'],
+  ["You don't have access to this Google Drive file, so its title couldn't be added. The link was kept as-is.", '您没有此 Google Drive 文件的访问权限，因此无法获取标题，已保留原链接。'],
   ["Timed out fetching the Google Drive file's title. The link was kept as-is.", '获取 Google Drive 文件标题超时，已保留原链接。'],
   ["Couldn't fetch the Google Drive file's title. The link was kept as-is.", '无法获取 Google Drive 文件标题，已保留原链接。'],
   ['Scrollable table', '可滚动表格'],
@@ -281,7 +281,7 @@ const dynamicChecks = [
   ['Remove this conversation from its workspace?', '确定将此对话从所属工作区中移除吗？'],
   ['Text viewer (Not running)', '文本查看器（未运行）'],
   ['Notebook viewer (Sidecar disabled)', 'Notebook 查看器（Sidecar 已禁用）'],
-  ['3 waiting on you', '3 项正在等待你处理'],
+  ['3 waiting on you', '3 项正在等待您处理'],
   ['Sorry, this account is ineligible to use Antigravity', '抱歉，此账户无权使用 Antigravity'],
   ['Further action is required to use Antigravity', '需要完成进一步操作才能使用 Antigravity'],
   ['Waiting for approval to write: /tmp/foo', '正在等待批准写入：/tmp/foo'],
@@ -316,7 +316,7 @@ const dynamicChecks = [
   // PR #77 及其官方完整 AI 点数 / 配额用尽 / 超额使用多变体家族
   [
     "You need at least 10 AI Credits to send messages. To continue using Gemini 3.1 Pro now, purchase more AI Credits. Your plan's baseline quota will refresh on 2026/11/25 12:00:00.",
-    '发送消息至少需要 10 个 AI 点数。若要立即继续使用 Gemini 3.1 Pro，请购买更多 AI 点数。您当前方案的基础配额将于 2026/11/25 12:00:00 刷新。',
+    '发送消息至少需要 10 个 AI 点数。若要立即继续使用 Gemini 3.1 Pro，请购买更多 AI 点数。您当前套餐的基础配额将于 2026/11/25 12:00:00 刷新。',
   ],
   [
     'You need more AI Credits to send messages. To continue using this model now, purchase more AI Credits.',
@@ -324,11 +324,11 @@ const dynamicChecks = [
   ],
   [
     "You need at least 5 AI Credits to send messages. To continue using Claude 4.5 Sonnet now, purchase more AI Credits. Your plan's baseline quota will refresh on Nov. 25, 2026, 2:30 p.m.. To continue using this model now, enable AI Credit overages.",
-    '发送消息至少需要 5 个 AI 点数。若要立即继续使用 Claude 4.5 Sonnet，请购买更多 AI 点数。您当前方案的基础配额将于 Nov. 25, 2026, 2:30 p.m. 刷新。若要立即继续使用此模型，请开启 AI 点数超限使用。',
+    '发送消息至少需要 5 个 AI 点数。若要立即继续使用 Claude 4.5 Sonnet，请购买更多 AI 点数。您当前套餐的基础配额将于 Nov. 25, 2026, 2:30 p.m. 刷新。若要立即继续使用此模型，请开启 AI 点数超限使用。',
   ],
   [
     "Your plan's baseline quota will refresh on 11/25/2026, 8:00:00 AM. To continue using this model now, enable AI Credit overages.",
-    '您当前方案的基础配额将于 11/25/2026, 8:00:00 AM 刷新。若要立即继续使用此模型，请开启 AI 点数超限使用。',
+    '您当前套餐的基础配额将于 11/25/2026, 8:00:00 AM 刷新。若要立即继续使用此模型，请开启 AI 点数超限使用。',
   ],
   [
     'To continue using this model now, enable AI Credit overages.',
@@ -369,7 +369,7 @@ const dynamicChecks = [
   ],
   [
     "You need at least 1,000 AI Credits to send messages. To continue using Gemini 3.1 Pro now, purchase more AI Credits. Your plan’s baseline quota will refresh on 2026/11/25 12:00:00.",
-    '发送消息至少需要 1,000 个 AI 点数。若要立即继续使用 Gemini 3.1 Pro，请购买更多 AI 点数。您当前方案的基础配额将于 2026/11/25 12:00:00 刷新。',
+    '发送消息至少需要 1,000 个 AI 点数。若要立即继续使用 Gemini 3.1 Pro，请购买更多 AI 点数。您当前套餐的基础配额将于 2026/11/25 12:00:00 刷新。',
   ],
   [
     'Your quota for Gemini 3.1 Pro will reset on Nov. 25, 2026, 2:30 p.m.. Switch to another available model to continue.',

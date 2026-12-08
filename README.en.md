@@ -108,7 +108,7 @@ node localize.js --now # Or deploy directly via headless CLI
 | **Physical Sandbox Guard** | Leaf `TextNode` React Safety | Shields Monaco Editor, Diff views, `INPUT`/`TEXTAREA`, user prompts, and AI Markdown bodies (`[data-markdown-root]`) + inline code; preserves native English for model names (Gemini 4 / Orchestrator / Claude), relative timestamps, and thinking chains. |
 | **High-Throughput Engine** | `1.68M QPS` | Modularized `src/dictionary.js` & `src/dom-translator.js` with `O(1)` Map lookups, ASCII bypass, DOM ancestor pruning, `queueMicrotask` batching, and 100%-hit `coreWords` anti-Chinglish guards. |
 | **Loopback & Slim Spec** | `~8.56 MiB` official parity | Strictly binds dashboard to `127.0.0.1` with per-process CSRF auth; dual-track backup & version gates; `--unpack-dir` matches official distribution size. |
-| **TDD Automated Gate** | `84/84` Suites + 3-OS CI | Regressions across long-conversation zero-reflow, AI Markdown isolation, combined sentences & accessibility, main-process sandboxes, AST syntax, pure corpus export, and zero-Node offline Windows batch bridge. |
+| **TDD Automated Gate** | `89/89` Suites + 3-OS CI | Regressions across long-conversation zero-reflow, AI Markdown isolation, combined sentences & accessibility, main-process sandboxes, AST syntax, pure corpus export, and zero-Node offline Windows batch bridge. |
 
 ---
 
@@ -128,9 +128,31 @@ node localize.js --check-status
 
 # Inject translations into an already-extracted extracted/ folder only (developer debugging)
 node localize.js --apply-only
+
+# Call after account data is written and before the client restarts; unknown English installs are left unchanged
+node localize.js --post-account-switch --json
+
+# Windows: one-shot startup check, recovery when required, then launch and exit without a watcher
+node localize.js --launch-localized
 ```
 
-> **Argument whitelist**: `localize.js` accepts the flags above and macOS-only `--launch-signed`. Any other argument — including `--restore`, `--extract-only` and `--pack-only`, which older docs listed but were never implemented — now fails immediately with exit code `1` instead of silently starting the web dashboard.
+Windows users can also double-click `启动汉化版.bat`. Account switchers should invoke `--post-account-switch` after writing account data and before restarting the client; otherwise, use the launcher. Explicitly restoring the official English client disables automatic re-localization through the recovery journal.
+
+### External Custom Dictionary (Windows)
+
+The main process reads `%APPDATA%\Antigravity-Chinese-Localization\zh-CN.json` on demand and sandboxed preloads retrieve it through IPC; `ANTIGRAVITY_I18N_DICT` can select another file. Press `Ctrl+R` or restart after editing; no ASAR rebuild or file watcher is required:
+
+```json
+{
+  "schemaVersion": 1,
+  "dictionary": { "File": "文件" },
+  "coreWords": { "Run": "运行" }
+}
+```
+
+External entries override built-ins. Missing or invalid files fall back to the embedded dictionary. Only non-empty strings are accepted; `__proto__`, `prototype`, and `constructor` keys are rejected, and external scripts are never executed.
+
+> **Argument whitelist**: `localize.js` accepts the flags above and macOS-only `--launch-signed`; `--json` is an output modifier for the account-switch hook. Any other argument — including `--restore`, `--extract-only` and `--pack-only`, which older docs listed but were never implemented — now fails immediately with exit code `1` instead of silently starting the web dashboard.
 
 ---
 

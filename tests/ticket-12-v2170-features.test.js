@@ -101,7 +101,7 @@ check('updater.js 包含 确定 按钮', updaterSource.includes("buttons: ['确�
 // 8. 启动遮罩 loadingOverlay 校验
 console.log('\n--- 启动遮罩 loadingOverlay 校验 ---');
 const loadingSource = fs.readFileSync(path.join(distDir, 'loadingOverlay.js'), 'utf-8');
-check('loadingOverlay.js 包含 加载文本或 SVG 图标', loadingSource.includes('<div class="text">正在加载 Antigravity...</div>') || loadingSource.includes('class="logo"'), true);
+check('loadingOverlay.js 包含 加载文本或 SVG 图标', loadingSource.includes('<div class="text">正在加载 Antigravity…</div>') || loadingSource.includes('class="logo"'), true);
 
 // 9. Web UI 字典与动态正则校验
 console.log('\n--- Web UI 字典与动态正则校验 ---');

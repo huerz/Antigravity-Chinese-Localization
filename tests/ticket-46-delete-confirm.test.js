@@ -43,7 +43,7 @@ check('后缀片段', translateString('? This action cannot be undone.'), '吗�
 check(
   'MCP 服务器删除确认后缀片段',
   translateString('? This will remove it from your MCP configuration.'),
-  '吗？这将从你的 MCP 配置中移除。'
+  '吗？这将从您的 MCP 配置中移除。'
 );
 
 // -----------------------------------------------------------------------------

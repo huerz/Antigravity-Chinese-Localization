@@ -6,7 +6,12 @@ const os = require('os');
 const fs = require('fs');
 const path = require('path');
 const { execFileSync, spawn } = require('child_process');
-const { DOM_TRANSLATOR_INJECTION } = require('./src/build-injection');
+const {
+  DOM_TRANSLATOR_INJECTION,
+  EXTERNAL_DICTIONARY_IPC_INJECTION,
+  EXTERNAL_DICTIONARY_IPC_START_MARKER,
+  EXTERNAL_DICTIONARY_IPC_END_MARKER
+} = require('./src/build-injection');
 const { createReleaseManager } = require('./release-manager');
 const { createPackageInstaller } = require('./package-installer');
 const { isAppRunningStrict, stopAntigravityProcesses } = require('./process-check');
@@ -23,9 +28,11 @@ const {
 const {
   isLocalizedAsar,
   checkClientStatus,
-  executeAutoRestore,
   findAvailablePatch,
+  hashFile,
 } = require('./auto-restore');
+const { createRecoveryStateStore } = require('./src/recovery-state');
+const { runGuidedRecovery } = require('./src/guided-recovery');
 
 const CURRENT_VERSION = '2.38.0';
 const RELEASE_VERSION = '2.38.0.1'; // 补丁发版追踪号；CURRENT_VERSION 保持与目标客户端及 app.asar.ready 一致
@@ -62,6 +69,7 @@ const CSRF_TOKEN = crypto.randomBytes(24).toString('hex');
 const MAX_LOGS = 500;
 const ASAR_PACKAGE_SPEC = '@electron/asar@3.2.18';
 const writeLock = createAsyncWriteLock();
+const recoveryState = createRecoveryStateStore();
 
 const releaseManager = createReleaseManager({
   workspaceDir: WORKSPACE_DIR,
@@ -77,6 +85,7 @@ const packageInstaller = createPackageInstaller({
   stopProcesses: killApp,
   securityToken: CSRF_TOKEN,
   writeLock,
+  stateStore: recoveryState,
 });
 
 let logs = [];
@@ -520,8 +529,8 @@ const menuTranslationMap = {
   'Docs': '使用文档',
   'Toggle Developer Tools': '开发者工具',
   'Check for Updates': '检查更新',
-  'Checking for Updates...': '正在检查更新...',
-  'Downloading Update...': '正在下载更新...',
+  'Checking for Updates...': '正在检查更新…',
+  'Downloading Update...': '正在下载更新…',
   'Restart to Update': '重启以应用更新',
   'Undo': '撤销',
   'Redo': '重做',
@@ -662,7 +671,7 @@ const menuTranslationMap = {
   'Stop SSH Server…': '停止 SSH 服务端…',
   'Restart SSH Server': '重启 SSH 服务端',
   'SSH Host…': 'SSH 主机…',
-  'SSH Host...': 'SSH 主机...',
+  'SSH Host...': 'SSH 主机…',
   'Connect to SSH Host': '连接到 SSH 主机',
   'Connect to SSH Host…': '连接到 SSH 主机…',
   'Side Question Selection': '针对所选内容发起侧边提问',
@@ -702,8 +711,8 @@ const menuTranslationMap = {
   'Subtitle': '副标题',
   'Move to Project': '移动到项目',
   'Move to Workspace': '移动到工作区',
-  'New Project...': '新建项目...',
-  'New Workspace...': '新建工作区...',
+  'New Project...': '新建项目…',
+  'New Workspace...': '新建工作区…',
   'Remove from Project': '从项目中移除',
   'Remove from Workspace': '从工作区中移除',
   'Continue as a New Conversation': '作为新对话继续',
@@ -799,7 +808,7 @@ function translateMenu(menuItem) {
       replaceInFile(
         loadingOverlayPath,
         '<div class="text">Loading Antigravity</div>',
-        '<div class="text">正在加载 Antigravity...</div>'
+        '<div class="text">正在加载 Antigravity…</div>'
       );
     }
     if (overlayContent.includes("minimize: 'Minimize'")) {
@@ -1014,7 +1023,7 @@ const contextMenuTranslationMap = {
   'Stop SSH Server…': '停止 SSH 服务端…',
   'Restart SSH Server': '重启 SSH 服务端',
   'SSH Host…': 'SSH 主机…',
-  'SSH Host...': 'SSH 主机...',
+  'SSH Host...': 'SSH 主机…',
   'Connect to SSH Host': '连接到 SSH 主机',
   'Connect to SSH Host…': '连接到 SSH 主机…',
   'Side Question Selection': '针对所选内容发起侧边提问',
@@ -1053,8 +1062,8 @@ const contextMenuTranslationMap = {
   'Subtitle': '副标题',
   'Move to Project': '移动到项目',
   'Move to Workspace': '移动到工作区',
-  'New Project...': '新建项目...',
-  'New Workspace...': '新建工作区...',
+  'New Project...': '新建项目…',
+  'New Workspace...': '新建工作区…',
   'Remove from Project': '从项目中移除',
   'Remove from Workspace': '从工作区中移除',
   'Continue as a New Conversation': '作为新对话继续',
@@ -1105,6 +1114,13 @@ function translateContextLabel(lbl) {
 }
 `;
     injectOrUpdate(ipcPath, contextMenuInject, 'const contextMenuTranslationMap = {', '原生上下文菜单翻译映射');
+    injectOrUpdate(
+      ipcPath,
+      EXTERNAL_DICTIONARY_IPC_INJECTION,
+      EXTERNAL_DICTIONARY_IPC_START_MARKER,
+      '外置词典主进程 IPC',
+      EXTERNAL_DICTIONARY_IPC_END_MARKER
+    );
     replaceInFile(ipcPath, "label: item.label ?? '',", "label: (typeof translateContextLabel === 'function' ? translateContextLabel(item.label) : item.label) ?? '',");
   }
 
@@ -1178,12 +1194,15 @@ function translateContextLabel(lbl) {
   if (fs.existsSync(cableV2Path)) {
     replaceInFile(cableV2Path, '<title>Passkeys</title>', '<title>通行密钥</title>');
     replaceInFile(cableV2Path, '<h1 class="sheet-title">Passkeys</h1>', '<h1 class="sheet-title">通行密钥</h1>');
-    replaceInFile(cableV2Path, '<p class="mechanism-header">Use your phone or tablet</p>', '<p class="mechanism-header">使用你的手机或平板</p>');
+    replaceInFile(cableV2Path, '<p class="mechanism-header">Use your phone or tablet</p>', '<p class="mechanism-header">使用您的手机或平板</p>');
+    replaceInFile(cableV2Path, '使用你的手机或平板', '使用您的手机或平板');
     replaceInFile(cableV2Path, '<p id="status" class="mechanism-desc">Scan this QR code with the camera on the device that has your passkey for ${safeRpId}</p>', '<p id="status" class="mechanism-desc">用存有 ${safeRpId} 通行密钥的设备相机扫描此二维码</p>');
     replaceInFile(cableV2Path, '<button type="button" class="cancel-btn" onclick="window.close()">Cancel</button>', '<button type="button" class="cancel-btn" onclick="window.close()">取消</button>');
     replaceInFile(cableV2Path, "title: 'Passkeys',", "title: '通行密钥',");
-    replaceInFile(cableV2Path, "modal?.updateStatus('Connecting to your device…');", "modal?.updateStatus('正在连接你的设备…');");
-    replaceInFile(cableV2Path, "modal?.updateStatus('Verify on your device to continue…');", "modal?.updateStatus('请在你的设备上验证以继续…');");
+    replaceInFile(cableV2Path, "modal?.updateStatus('Connecting to your device…');", "modal?.updateStatus('正在连接您的设备…');");
+    replaceInFile(cableV2Path, "modal?.updateStatus('正在连接你的设备…');", "modal?.updateStatus('正在连接您的设备…');");
+    replaceInFile(cableV2Path, "modal?.updateStatus('Verify on your device to continue…');", "modal?.updateStatus('请在您的设备上验证以继续…');");
+    replaceInFile(cableV2Path, "modal?.updateStatus('请在你的设备上验证以继续…');", "modal?.updateStatus('请在您的设备上验证以继续…');");
   }
 
   // 10. Localize dist/updater.js (Update Notifications, Dialogs & macOS Menu State Machine)
@@ -1204,17 +1223,17 @@ function translateContextLabel(lbl) {
 };`,
         `const MENU_UPDATE_STEP_LABELS = {
     [MenuUpdateStep.CheckForUpdates]: '检查更新',
-    [MenuUpdateStep.CheckingForUpdates]: '正在检查更新...',
-    [MenuUpdateStep.DownloadingUpdate]: '正在下载更新...',
+    [MenuUpdateStep.CheckingForUpdates]: '正在检查更新…',
+    [MenuUpdateStep.DownloadingUpdate]: '正在下载更新…',
     [MenuUpdateStep.RestartToUpdate]: '重启以应用更新',
 };
 exports.updateActions = {
     [MenuUpdateStep.CheckForUpdates]: () => checkForUpdates(true),
     '检查更新': () => checkForUpdates(true),
     [MenuUpdateStep.CheckingForUpdates]: undefined,
-    '正在检查更新...': undefined,
+    '正在检查更新…': undefined,
     [MenuUpdateStep.DownloadingUpdate]: undefined,
-    '正在下载更新...': undefined,
+    '正在下载更新…': undefined,
     [MenuUpdateStep.RestartToUpdate]: () => void quitAndInstall(),
     '重启以应用更新': () => void quitAndInstall(),
 };`
@@ -1230,17 +1249,17 @@ exports.updateActions = {
 };`,
         `const MENU_UPDATE_STEP_LABELS = {
     [MenuUpdateStep.CheckForUpdates]: '检查更新',
-    [MenuUpdateStep.CheckingForUpdates]: '正在检查更新...',
-    [MenuUpdateStep.DownloadingUpdate]: '正在下载更新...',
+    [MenuUpdateStep.CheckingForUpdates]: '正在检查更新…',
+    [MenuUpdateStep.DownloadingUpdate]: '正在下载更新…',
     [MenuUpdateStep.RestartToUpdate]: '重启以应用更新',
 };
 exports.updateActions = {
     [MenuUpdateStep.CheckForUpdates]: () => checkForUpdates(true),
     '检查更新': () => checkForUpdates(true),
     [MenuUpdateStep.CheckingForUpdates]: undefined,
-    '正在检查更新...': undefined,
+    '正在检查更新…': undefined,
     [MenuUpdateStep.DownloadingUpdate]: undefined,
-    '正在下载更新...': undefined,
+    '正在下载更新…': undefined,
     [MenuUpdateStep.RestartToUpdate]: () => quitAndInstall(),
     '重启以应用更新': () => quitAndInstall(),
 };`
@@ -1399,7 +1418,8 @@ exports.updateActions = {
   // 15. Localize dist/remote/sshPrompts.js (Remote SSH 凭据、主机指纹与安全密钥弹窗)
   const sshPromptsPath = path.join(targetExtractDir, 'dist', 'remote', 'sshPrompts.js');
   if (fs.existsSync(sshPromptsPath)) {
-    replaceInFile(sshPromptsPath, "const TOUCH_TITLE = 'Touch your security key';", "const TOUCH_TITLE = '请轻触你的安全密钥';");
+    replaceInFile(sshPromptsPath, "const TOUCH_TITLE = 'Touch your security key';", "const TOUCH_TITLE = '请轻触您的安全密钥';");
+    replaceInFile(sshPromptsPath, "const TOUCH_TITLE = '请轻触你的安全密钥';", "const TOUCH_TITLE = '请轻触您的安全密钥';");
     replaceInFile(sshPromptsPath, "(who) => (isAccount(who) ? ['Password', who] : undefined),", "(who) => (isAccount(who) ? ['密码', who] : undefined),");
     replaceInFile(sshPromptsPath, "(who) => (isAccount(who) ? ['Current password', who] : undefined),", "(who) => (isAccount(who) ? ['当前密码', who] : undefined),");
     replaceInFile(sshPromptsPath, "(who) => (isAccount(who) ? ['New password', who] : undefined),", "(who) => (isAccount(who) ? ['新密码', who] : undefined),");
@@ -2236,8 +2256,8 @@ function describeSshConfigProblem(file, { what, why, fix }) {
 }
 
 // Full workflow runner (protected by shared writeLock, temp isolation, symlink guard & shell-free ASAR CLI)
-async function runLocalizationWorkflow(appDir) {
-  return writeLock.tryRun(async () => {
+async function runLocalizationWorkflow(appDir, { stateStore = null } = {}) {
+  const run = () => writeLock.tryRun(async () => {
     const resourcesDir = getResourcesDir(appDir);
     const asarPath = path.join(resourcesDir, 'app.asar');
     const backupPath = path.join(resourcesDir, 'app.asar.bak');
@@ -2347,11 +2367,36 @@ async function runLocalizationWorkflow(appDir) {
     log('Antigravity 2.0 一键汉化成功完成！现在您可以安全启动程序了。');
     log('=================== 汉化流程结束 ===================');
   }, { owner: 'localize', conflictMessage: '当前已有安装、下载或汉化任务正在进行，请稍候重试' });
+
+  const targetAsarPath = path.join(getResourcesDir(appDir), 'app.asar');
+  if (!stateStore || !fs.existsSync(targetAsarPath)) return run();
+  const locked = await stateStore.withTargetLock(targetAsarPath, async () => {
+    await stateStore.setDesiredState({
+      asarPath: targetAsarPath,
+      desiredState: 'localized',
+      appVersion: readAsarPackageVersion(targetAsarPath)
+    });
+    const result = await run();
+    try {
+      await stateStore.recordSuccess({
+        asarPath: targetAsarPath,
+        desiredState: 'localized',
+        appVersion: readAsarPackageVersion(targetAsarPath),
+        fileHash: await hashFile(targetAsarPath)
+      });
+    } catch (error) {
+      log(`警告：汉化文件已完成，但状态账本暂未写入：${error.message}`);
+    }
+    return result;
+  });
+  if (!locked.acquired) throw httpError('同一客户端已有恢复操作正在进行，请稍后重试', 409);
+  if (locked.warning) log(locked.warning);
+  return locked.result;
 }
 
 // Restore workflow (unified backup discovery + strict version guard + atomic replace)
-async function runRestoreWorkflow(appDir) {
-  return writeLock.tryRun(async () => {
+async function runRestoreWorkflow(appDir, { stateStore = null } = {}) {
+  const run = () => writeLock.tryRun(async () => {
     const resourcesDir = getResourcesDir(appDir);
     const asarPath = path.join(resourcesDir, 'app.asar');
     const legacyBackupPath = path.join(resourcesDir, 'app.asar.bak');
@@ -2420,6 +2465,31 @@ async function runRestoreWorkflow(appDir) {
     }
     log('=================== 还原流程结束 ===================');
   }, { owner: 'restore', conflictMessage: '当前已有安装、还原或汉化任务正在进行，请稍候重试' });
+
+  const targetAsarPath = path.join(getResourcesDir(appDir), 'app.asar');
+  if (!stateStore || !fs.existsSync(targetAsarPath)) return run();
+  const locked = await stateStore.withTargetLock(targetAsarPath, async () => {
+    await stateStore.setDesiredState({
+      asarPath: targetAsarPath,
+      desiredState: 'official',
+      appVersion: readAsarPackageVersion(targetAsarPath)
+    });
+    const result = await run();
+    try {
+      await stateStore.recordSuccess({
+        asarPath: targetAsarPath,
+        desiredState: 'official',
+        appVersion: readAsarPackageVersion(targetAsarPath),
+        fileHash: await hashFile(targetAsarPath)
+      });
+    } catch (error) {
+      log(`警告：官方文件已恢复，但状态账本暂未写入：${error.message}`);
+    }
+    return result;
+  });
+  if (!locked.acquired) throw httpError('同一客户端已有恢复操作正在进行，请稍后重试', 409);
+  if (locked.warning) log(locked.warning);
+  return locked.result;
 }
 
 function sendJson(res, statusCode, payload) {
@@ -2553,11 +2623,13 @@ const server = http.createServer(async (req, res) => {
       const params = await readJsonBody(req);
       const appDir = getAppDir(params.username, params.useDefault, params.customPath);
       const result = await writeLock.tryRun(
-        () => executeAutoRestore({
+        () => runGuidedRecovery({
           appDir,
           getResourcesDir,
           workspaceDir: WORKSPACE_DIR,
           releaseManager,
+          stateStore: recoveryState,
+          intent: 'localized',
           isAppRunning: isAppRunningStrict,
           stopProcesses: killApp,
           forceStop: params.forceStop !== false,
@@ -2578,7 +2650,7 @@ const server = http.createServer(async (req, res) => {
       const params = await readJsonBody(req);
       const appDir = getAppDir(params.username, params.useDefault, params.customPath);
       try {
-        await runLocalizationWorkflow(appDir);
+        await runLocalizationWorkflow(appDir, { stateStore: recoveryState });
         sendJson(res, 200, { success: true, logs });
       } catch (err) {
         log(`汉化流程失败: ${err.message}`);
@@ -2591,7 +2663,7 @@ const server = http.createServer(async (req, res) => {
       const params = await readJsonBody(req);
       const appDir = getAppDir(params.username, params.useDefault, params.customPath);
       try {
-        await runRestoreWorkflow(appDir);
+        await runRestoreWorkflow(appDir, { stateStore: recoveryState });
         sendJson(res, 200, { success: true, logs });
       } catch (err) {
         log(`恢复流程失败: ${err.message}`);
@@ -2723,7 +2795,10 @@ function probeExistingLocalizerService(port) {
 }
 
 // 命令行参数白名单校验（issue #40，仅直接 CLI 执行时校验，避免 require('./localize') 被宿主参数中断）
-const KNOWN_CLI_FLAGS = ['--apply-only', '--auto-restore', '--check-status', '--now', '--launch-signed'];
+const KNOWN_CLI_FLAGS = [
+  '--apply-only', '--auto-restore', '--check-status', '--now', '--launch-signed',
+  '--post-account-switch', '--launch-localized', '--json'
+];
 
 if (require.main === module) {
   const unknownCliFlags = process.argv
@@ -2733,6 +2808,12 @@ if (require.main === module) {
     console.error(`[参数错误] 未识别的命令行参数: ${unknownCliFlags.join(', ')}`);
     console.error(`可用参数: ${KNOWN_CLI_FLAGS.join(' | ')}`);
     console.error('如需启动 Web 管理面板，请不带任何参数运行: node localize.js');
+    process.exit(1);
+  }
+  if (process.argv.includes('--json') &&
+      !process.argv.includes('--post-account-switch') &&
+      !process.argv.includes('--launch-localized')) {
+    console.error('[参数错误] --json 仅是 --post-account-switch 或 --launch-localized 的输出修饰参数。');
     process.exit(1);
   }
   if (process.argv.includes('--launch-signed')) {
@@ -2750,6 +2831,58 @@ if (require.main === module) {
         process.exitCode = 1;
       });
     }
+  } else if (process.argv.includes('--post-account-switch') || process.argv.includes('--launch-localized')) {
+    (async () => {
+      const launchLocalized = process.argv.includes('--launch-localized');
+      if (launchLocalized && process.argv.includes('--post-account-switch')) {
+        throw new Error('--post-account-switch 与 --launch-localized 不能同时使用');
+      }
+      if (launchLocalized && process.platform !== 'win32') {
+        throw new Error('--launch-localized 当前仅支持 Windows');
+      }
+      const defaultAppDir = getAppDir(getHostUsername(), true, '');
+      const result = await runGuidedRecovery({
+        appDir: defaultAppDir,
+        getResourcesDir,
+        workspaceDir: WORKSPACE_DIR,
+        releaseManager,
+        stateStore: recoveryState,
+        intent: null,
+        isAppRunning: isAppRunningStrict,
+        stopProcesses: killApp,
+        forceStop: false
+      });
+      let launched = false;
+      if (launchLocalized && result.success) {
+        const appPath = path.join(defaultAppDir, 'Antigravity.exe');
+        if (!fs.existsSync(appPath)) throw new Error(`未找到 Antigravity 可执行程序: ${appPath}`);
+        const child = spawn(appPath, [], { detached: true, stdio: 'ignore' });
+        await new Promise((resolve, reject) => {
+          child.once('error', reject);
+          child.once('spawn', resolve);
+        });
+        child.on('error', () => {});
+        child.unref();
+        launched = true;
+      }
+      const payload = { ...result, launched };
+      if (process.argv.includes('--json')) {
+        console.log(JSON.stringify(payload, null, 2));
+      } else {
+        console.log(result.message);
+        if (result.stateWarning) console.warn(`[状态警告] ${result.stateWarning}`);
+        if (result.lockWarning) console.warn(`[锁警告] ${result.lockWarning}`);
+        if (launched) console.log('[成功] Antigravity 已启动，汉化启动器即将退出。');
+      }
+      process.exit(result.success ? 0 : (result.code === 'VERSION_MISMATCH' ? 2 : 1));
+    })().catch((err) => {
+      if (process.argv.includes('--json')) {
+        console.log(JSON.stringify({ success: false, code: 'UNEXPECTED_ERROR', message: err.message }, null, 2));
+      } else {
+        console.error('[异常]', err.message);
+      }
+      process.exit(1);
+    });
   } else if (process.argv.includes('--apply-only')) {
     try {
       applyTranslations();
@@ -2765,11 +2898,13 @@ if (require.main === module) {
       console.log('  Antigravity 2.0 汉化自动恢复程序 (官方更新后自动检查)');
       console.log('=======================================================\n');
       const defaultAppDir = getAppDir(getHostUsername(), true, '');
-      const result = await executeAutoRestore({
+      const result = await runGuidedRecovery({
         appDir: defaultAppDir,
         getResourcesDir,
         workspaceDir: WORKSPACE_DIR,
         releaseManager,
+        stateStore: recoveryState,
+        intent: 'localized',
         isAppRunning: isAppRunningStrict,
         stopProcesses: killApp,
         forceStop: true,
@@ -2806,7 +2941,7 @@ if (require.main === module) {
     });
   } else if (process.argv.includes('--now')) {
     const defaultAppDir = getAppDir(getHostUsername(), true, '');
-    runLocalizationWorkflow(defaultAppDir)
+    runLocalizationWorkflow(defaultAppDir, { stateStore: recoveryState })
       .then(() => {
         console.log('[成功] 汉化打包部署成功！');
         process.exit(0);

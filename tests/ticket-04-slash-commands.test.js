@@ -239,7 +239,7 @@ const menuUiCases = [
   { en: 'File Results', expected: '文件结果' },
   { en: 'No matching results', expected: '无匹配结果' },
   { en: 'Searching…', expected: '搜索中…' },
-  { en: 'Searching...', expected: '搜索中...' }
+  { en: 'Searching...', expected: '搜索中…' }
 ];
 
 for (const m of menuUiCases) {

@@ -46,7 +46,7 @@ check('Google DeepMind 保持品牌原名', translateString('Google DeepMind'), 
 check(
   '斜杠命令推荐示例改用中文弯引号',
   translateString('To recommend a slash command, suggest it clearly in your response (e.g., "You can use the `/goal` command to...").'),
-  '如需推荐斜杠命令，请在回复中明确建议（例如：“您可以使用 `/goal` 命令来...”）。'
+  '如需推荐斜杠命令，请在回复中明确建议（例如：“您可以使用 `/goal` 命令来…”）。'
 );
 
 // 2. Artifacts 统一为“产物”

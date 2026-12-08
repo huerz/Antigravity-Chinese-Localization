@@ -275,7 +275,7 @@ assert.equal(toolbarGoodTip.firstChild.nodeValue, '好评回复');
 assert.equal(toolbarBadTip.firstChild.nodeValue, '差评回复');
 
 // Side Question / Preview / Automation
-assert.equal(sideQuestionThinkingText.nodeValue, '思考中...');
+assert.equal(sideQuestionThinkingText.nodeValue, '思考中…');
 assert.equal(sideQuestionReplyLog.nodeValue, 'log');
 assert.equal(sideQuestionReplySettings.nodeValue, 'Settings');
 assert.equal(codePreviewText.nodeValue, 'Settings');

@@ -28,7 +28,7 @@ const testCases = [
   { name: 'Models & Usage 标题汉化', input: 'Models & Usage', expected: '模型配额与用量' },
   { name: 'Manage your model quota and credits. 汉化', input: 'Manage your model quota and credits.', expected: '管理您的模型配额与个人 AI 点数。' },
   { name: 'Plan 汉化为 计划', input: 'Plan', expected: '计划' },
-  { name: 'Google AI Ultra 升级文案汉化', input: 'You can upgrade to a Google AI Ultra plan to receive higher rate limits.', expected: '您可以升级至 Google AI Ultra 计划以获得更高额度的调用速率上限。' },
+  { name: 'Google AI Ultra 升级文案汉化', input: 'You can upgrade to a Google AI Ultra plan to receive higher rate limits.', expected: '您可以升级至 Google AI Ultra 套餐以获得更高额度的调用速率上限。' },
   { name: 'Gemini Models 汉化为 Gemini 模型', input: 'Gemini Models', expected: 'Gemini 模型' },
   { name: 'Weekly Limit Remaining 汉化为 每周剩余限额', input: 'Weekly Limit Remaining', expected: '每周限额剩余' },
   { name: 'Five Hour Limit Remaining 汉化为 5 小时剩余限额', input: 'Five Hour Limit Remaining', expected: '5 小时限额剩余' },

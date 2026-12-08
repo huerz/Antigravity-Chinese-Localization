@@ -89,11 +89,11 @@ for (const [en, zh] of sendTooltipCases) {
 const cloudModalStaticCases = [
   [
     "Here's how uploaded files, attachments, and connected resources work in your cloud environment",
-    '以下介绍上传的文件、附件以及已连接的资源在你的云环境中的工作方式',
+    '以下介绍上传的文件、附件以及已连接的资源在您的云环境中的工作方式',
   ],
   [
     'Uploaded files and connected resources are mounted in your cloud environment.',
-    '上传的文件和已连接的资源将挂载到你的云环境中。',
+    '上传的文件和已连接的资源将挂载到您的云环境中。',
   ],
   ['Manage project resources and settings', '管理项目资源和设置'],
   ['Manage project resources and settings.', '管理项目资源和设置。'],
@@ -148,7 +148,7 @@ const termsPara = makeEl('p', [
 
 translateNode(termsPara);
 const expectedTermsText =
-  '请勿上传高度敏感的数据，并核实你的智能体所执行的操作。请确保你对你上传的任何内容或文件（包括涉及未成年人的内容）拥有必要权利。请勿生成侵犯他人权利的内容，包括具有欺骗性、骚扰性或危害性的内容。使用 Antigravity 时，你必须遵守 Google 的禁止使用政策。你的使用行为须遵守 Google Antigravity 服务条款和 Google 隐私权政策。';
+  '请勿上传高度敏感的数据，并核实您的智能体所执行的操作。请确保您对您上传的任何内容或文件（包括涉及未成年人的内容）拥有必要权利。请勿生成侵犯他人权利的内容，包括具有欺骗性、骚扰性或危害性的内容。使用 Antigravity 时，您必须遵守 Google 的禁止使用政策。您的使用行为须遵守 Google Antigravity 服务条款和 Google 隐私权政策。';
 assert.equal(termsPara.textContent, expectedTermsText, '底部 4 链接免责声明应完整流畅译出');
 assert.equal(aRights.textContent, '必要权利', '超链接 1 文本应原位汉化且不破坏 <a> 节点');
 assert.equal(aProhibited.textContent, '禁止使用政策', '超链接 2 文本应原位汉化且不破坏 <a> 节点');

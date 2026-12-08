@@ -251,17 +251,17 @@ check('词典: Share Conversation', translateString('Share Conversation'), '分�
 
 // 14. 智能体运行态胶囊与状态提示测试
 console.log('\n--- 智能体运行态胶囊与状态提示测试 ---');
-check('词典: Planning...', translateString('Planning...'), '正在制定计划...');
-check('词典: Generating plan...', translateString('Generating plan...'), '正在生成计划...');
-check('词典: Executing command...', translateString('Executing command...'), '正在执行命令...');
-check('词典: Analyzing repository...', translateString('Analyzing repository...'), '正在分析代码库...');
-check('词典: Reading files...', translateString('Reading files...'), '正在读取文件...');
-check('词典: Writing changes...', translateString('Writing changes...'), '正在写入改动...');
-check('词典: Running verification...', translateString('Running verification...'), '正在运行验证...');
-check('词典: Searching codebase...', translateString('Searching codebase...'), '正在搜索代码库...');
-check('词典: Waiting for approval...', translateString('Waiting for approval...'), '等待审批...');
+check('词典: Planning...', translateString('Planning...'), '正在制定计划…');
+check('词典: Generating plan...', translateString('Generating plan...'), '正在生成计划…');
+check('词典: Executing command...', translateString('Executing command...'), '正在执行命令…');
+check('词典: Analyzing repository...', translateString('Analyzing repository...'), '正在分析代码库…');
+check('词典: Reading files...', translateString('Reading files...'), '正在读取文件…');
+check('词典: Writing changes...', translateString('Writing changes...'), '正在写入改动…');
+check('词典: Running verification...', translateString('Running verification...'), '正在运行验证…');
+check('词典: Searching codebase...', translateString('Searching codebase...'), '正在搜索代码库…');
+check('词典: Waiting for approval...', translateString('Waiting for approval...'), '等待审批…');
 check('词典: Waiting for approval', translateString('Waiting for approval'), '等待审批');
-check('词典: Waiting for user input...', translateString('Waiting for user input...'), '等待用户输入...');
+check('词典: Waiting for user input...', translateString('Waiting for user input...'), '等待用户输入…');
 check('词典: Waiting for user input', translateString('Waiting for user input'), '等待用户输入');
 check('词典: Requires approval', translateString('Requires approval'), '需要审批');
 check('词典: Stop generating', translateString('Stop generating'), '停止生成');
@@ -275,7 +275,7 @@ check('词典: Type a message or press / for workflows',
   '输入消息或按 / 调用工作流');
 check('词典: Ask a question or describe a task...', 
   translateString('Ask a question or describe a task...'), 
-  '提出问题或描述任务...');
+  '提出问题或描述任务…');
 
 // 15. 设置中心、权限沙箱与模型参数测试
 console.log('\n--- 设置中心、权限沙箱与模型参数测试 ---');

@@ -84,7 +84,7 @@ assert.strictEqual(
 assert.strictEqual(translate('Legal Help'), '法律帮助');
 assert.strictEqual(translate('to ask for content changes for legal reasons.'), '出于法律原因申请内容变更。');
 assert.strictEqual(translate('Permanently delete'), '永久删除');
-assert.strictEqual(translate('Refreshing...'), '正在刷新...');
+assert.strictEqual(translate('Refreshing...'), '正在刷新…');
 
 // 2.4 Chat cards and interactive elements
 assert.strictEqual(translate('Project options'), '项目选项');
@@ -130,7 +130,7 @@ assert.strictEqual(translate('Run Automation'), '运行自动化');
 
 // 2.7 Customizations dashboard and marketplace
 assert.strictEqual(translate('Installed'), '已安装');
-assert.strictEqual(translate('Search customizations...'), '搜索自定义项...');
+assert.strictEqual(translate('Search customizations...'), '搜索自定义项…');
 assert.strictEqual(translate('See 4 more'), '查看其余 4 项');
 assert.strictEqual(translate('See 10 more'), '查看其余 10 项');
 assert.strictEqual(translate('See less'), '收起');

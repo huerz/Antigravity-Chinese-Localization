@@ -48,30 +48,30 @@ const textOf = (node) => {
   return out;
 };
 
-// 1. 「为你优化」正文：3 个纯文本节点，品牌名单独成节点
+// 1. 「为您优化」正文：3 个纯文本节点，品牌名单独成节点
 const paraOptimize = mkEl('SPAN', [
   mkText('Customize your experience across the agent, plugins, and product from the settings and marketplace. We won’t show you ads or let advertisers influence what '),
   mkText('Antigravity'),
   mkText(' says.'),
 ]);
-check('「为你优化」正文命中并改写', tryOnboardingCopyTranslation(paraOptimize), true);
+check('「为您优化」正文命中并改写', tryOnboardingCopyTranslation(paraOptimize), true);
 check(
-  '「为你优化」正文译文（品牌名保留）',
+  '「为您优化」正文译文（品牌名保留）',
   textOf(paraOptimize),
-  '在设置与市场中按你的偏好定制智能体、插件与产品的体验。我们不会向你展示广告，也不会让广告主影响 Antigravity 的表述。'
+  '在设置与市场中按您的偏好定制智能体、插件与产品的体验。我们不会向您展示广告，也不会让广告主影响 Antigravity 的表述。'
 );
-check('「为你优化」正文幂等（二次调用不再改写）', tryOnboardingCopyTranslation(paraOptimize), false);
+check('「为您优化」正文幂等（二次调用不再改写）', tryOnboardingCopyTranslation(paraOptimize), false);
 
-// 2. 「掌控权在你」正文：品牌名 + 撇号开头的整句
+// 2. 「由您掌控」正文：品牌名 + 撇号开头的整句
 const paraControl = mkEl('SPAN', [
   mkText('Antigravity'),
   mkText('’s agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.'),
 ]);
-check('「掌控权在你」正文命中并改写', tryOnboardingCopyTranslation(paraControl), true);
+check('「由您掌控」正文命中并改写', tryOnboardingCopyTranslation(paraControl), true);
 check(
-  '「掌控权在你」正文译文',
+  '「由您掌控」正文译文',
   textOf(paraControl),
-  'Antigravity 的智能体能力强大，能帮你比以往更快更好地完成大量工作，但仍请务必核实智能体执行的操作。'
+  'Antigravity 的智能体能力强大，能帮您比以往更快更好地完成大量工作，但仍请务必核实智能体执行的操作。'
 );
 
 // 3. 复选框：两个 <a>（各含 3 段文本）夹一个独立的 and 文本节点
@@ -133,12 +133,12 @@ check(
 check(
   '复选框数据段词条',
   translateString('Allow Google to collect and use your Interactions data, subject to the'),
-  '允许 Google 收集并使用你的互动数据，但须遵守'
+  '允许 Google 收集并使用您的互动数据，但须遵守'
 );
 check(
   '复选框尾段词条（含前导句点）',
   translateString('. You can control this from your settings at any point.'),
-  '。你随时可以在设置中更改此选项。'
+  '。您随时可以在设置中更改此选项。'
 );
 check(
   '订阅说明整句词条',
@@ -180,14 +180,14 @@ const alreadyZhAnd = mkText('and');
 const checkboxAlreadyZh = mkEl('SPAN', [
   mkEl('SPAN', [mkText('帮助我们改进 Antigravity。')]),
   mkText(' '),
-  mkText('允许 Google 收集并使用你的互动数据，但须遵守'),
+  mkText('允许 Google 收集并使用您的互动数据，但须遵守'),
   mkText(' '),
   mkEl('A', [mkText('Google Antigravity 服务条款')]),
   mkText(' '),
   alreadyZhAnd,
   mkText(' '),
   mkEl('A', [mkText('Google 隐私权政策')]),
-  mkText('。你随时可以在设置中更改此选项。'),
+  mkText('。您随时可以在设置中更改此选项。'),
 ]);
 translateNode(checkboxAlreadyZh);
 check('兄弟文本已译为中文时仍可补译独立的 and', alreadyZhAnd.nodeValue, ' 和 ');
@@ -226,8 +226,8 @@ notifyObserver([
   { type: 'characterData', target: batchControl },
 ]);
 check('characterData 批处理下复选框连接词 and 正常汉化', batchAnd.nodeValue, ' 和 ');
-check('characterData 批处理下复选框兄弟数据段不被跳过', batchAllow.nodeValue, '允许 Google 收集并使用你的互动数据，但须遵守');
-check('characterData 批处理下复选框兄弟尾段不被跳过', batchControl.nodeValue, '。你随时可以在设置中更改此选项。');
+check('characterData 批处理下复选框兄弟数据段不被跳过', batchAllow.nodeValue, '允许 Google 收集并使用您的互动数据，但须遵守');
+check('characterData 批处理下复选框兄弟尾段不被跳过', batchControl.nodeValue, '。您随时可以在设置中更改此选项。');
 
 console.log(`\n=== Ticket-71 测试总结: ${passed}/${total} 通过 ===\n`);
 if (passed !== total) {
