@@ -134,7 +134,7 @@ check('user-message-content 内的用户文本严格跳过保护', shouldSkipNod
 console.log('\n--- 6. RELEASE_VERSION 与 app.asar.ready 二进制产物验证 ---');
 const releaseVerMatch = localizeSource.match(/const RELEASE_VERSION = ['"]([^'"]+)['"];/);
 const releaseVer = releaseVerMatch ? releaseVerMatch[1] : '';
-check('localize.js RELEASE_VERSION >= 2.32.2.1', require('./helpers/translator-loader').compareSemver(releaseVer, '2.32.2.1') >= 0, true);
+check('localize.js RELEASE_VERSION 为 1.0.0', releaseVer === '1.0.0', true);
 
 const asarBuf = fs.readFileSync(readyAsarPath);
 const asarSource = asarBuf.toString('utf-8', 0, Math.min(asarBuf.length, 30000000));

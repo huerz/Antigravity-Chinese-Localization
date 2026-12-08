@@ -35,7 +35,7 @@ const { createRecoveryStateStore } = require('./src/recovery-state');
 const { runGuidedRecovery } = require('./src/guided-recovery');
 
 const CURRENT_VERSION = '2.39.0';
-const RELEASE_VERSION = '2.39.0.1'; // 客户端兼容补丁号；自研 fork 发版号见 package.json 与 Git 标签
+const RELEASE_VERSION = '1.0.0'; // 自研 fork 发版号；CURRENT_VERSION 保持客户端适配基线
 
 function compareVersions(v1, v2) {
   const parse = (v) => {

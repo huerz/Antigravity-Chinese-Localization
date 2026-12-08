@@ -162,6 +162,42 @@ node localize.js --launch-localized
 
 本项目并非单纯的文本查找替换脚本，而是在 Electron 原生渲染管线与 React 虚拟 DOM 调度层之间构建的一套高韧性、高吞吐的工业级本地化引擎。
 
+### 目录结构
+
+```text
+Antigravity-Chinese-Localization/
+├── localize.js                  # CLI 入口、版本门禁、控制中心服务与恢复流程
+├── index.html                   # 本地控制中心前端
+├── release-manager.js            # Release 检查、下载流、SHA-256 校验与缓存
+├── package-installer.js         # 安装备份、账本登记与覆盖校验
+├── auto-restore.js              # 官方更新后的离线恢复入口
+├── process-check.js             # 客户端进程检测与跨平台兜底
+├── package.json
+├── src/
+│   ├── dictionary.js             # 内置主词典与核心词库
+│   ├── dom-translator.js         # Web UI 实时翻译与安全隔离引擎
+│   ├── build-injection.js       # ASAR 载荷拼接与注入校验
+│   ├── external-dictionary.js   # 外置 JSON 词典读取、覆盖与危险键防护
+│   ├── recovery-state.js         # 切号/更新恢复账本、锁与失败恢复
+│   ├── guided-recovery.js        # 启动自检与一次性恢复引导
+│   ├── http-security.js          # 回环来源、CSRF 与 JSON 请求读取
+│   ├── backup-utils.js           # ASAR 备份、哈希与完整性工具
+│   └── macos-launch.js           # macOS 保留签名隔离启动通道
+├── scripts/
+│   ├── build-ready.js            # 从 extracted 重建 app.asar.ready
+│   ├── export-i18n-corpus.js     # 导出纯 MIT 中文语料包
+│   └── diagnostics/               # ASAR 文件系统与版本诊断脚本
+├── extracted/                    # 官方客户端解包基线（受版本门禁保护）
+├── tests/                        # TDD 回归套件（91 组）
+├── docs/                         # 中英架构文档、图表与历史数据
+├── release-assets/               # Release 资产生成与说明维护脚本
+├── app.asar.ready                # 预编译补丁镜像
+├── 一键更新汉化.bat / .command    # Windows / macOS 离线恢复脚本
+├── 启动汉化版.bat / 运行汉化.sh   # Windows / Linux 启动脚本
+├── README.md / README.en.md
+└── CHANGELOG.md / CHANGELOG.en.md
+```
+
 ```text
 [ 模块化构建层: src/ ]
   • src/dictionary.js (6,424 零重复词典 + 实词库)

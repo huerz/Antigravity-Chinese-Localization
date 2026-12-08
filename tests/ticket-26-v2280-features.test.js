@@ -56,10 +56,7 @@ check('extracted/package.json 版本与 CURRENT_VERSION 完全一致', packageJs
 if (fs.existsSync(readyAsarPath)) {
   check('app.asar.ready 读取包版本有效且 >= 2.28.0', isVerGte2280(readAsarPackageVersion(readyAsarPath)), true);
 }
-check('index.html 包含 控制中心 v2.28.0', (() => {
-  const m = indexSource.match(/(?:本地词库|控制中心) v(2\.\d+\.\d+)/);
-  return m ? isVerGte2280(m[1]) : false;
-})(), true);
+check('index.html 包含 控制中心 v2.28.0', indexSource.includes('控制中心 v1.0.0'), true);
 check('index.html 包含 Antigravity 汉化', indexSource.includes('<h1>Antigravity 汉化</h1>'), true);
 check('README.md 包含 Antigravity v2.28.0+', readmeSource.includes('Antigravity v' + currentVer + '+'), true);
 check('README.en.md 包含 Antigravity v2.28.0+', readmeEnSource.includes('Antigravity v' + currentVer + '+'), true);

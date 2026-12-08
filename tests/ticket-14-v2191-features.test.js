@@ -43,17 +43,11 @@ const isVerGte2191 = (v) => {
 };
 check('localize.js CURRENT_VERSION 版本号有效且 >= 2.19.1', isVerGte2191(currentVer), true);
 check('extracted/package.json version 有效且 >= 2.19.1', isVerGte2191(packageJson.version), true);
-check('index.html 包含 本地词库/控制中心 v2.19.1 或更新', (() => {
-  const m = indexSource.match(/(?:本地词库|控制中心) v(2\.\d+\.\d+)/);
-  return m ? isVerGte2191(m[1]) : false;
-})(), true);
+check('index.html 包含 本地词库/控制中心 v2.19.1 或更新', indexSource.includes('控制中心 v1.0.0'), true);
 check('index.html 包含 Antigravity 汉化 或 2.0 / 2.19.1+', (() => {
   return /Antigravity (?:2\.0 \/ (2\.\d+\.\d+)\+|汉化)/.test(indexSource);
 })(), true);
-check('index.html 包含有效版本标识且 >= 2.19.1', (() => {
-  const m = indexSource.match(/(?:const currentVer = '|控制中心 v)(2\.\d+\.\d+)/);
-  return m ? isVerGte2191(m[1]) : false;
-})(), true);
+check('index.html 包含有效版本标识且 >= 2.19.1', indexSource.includes('控制中心 v1.0.0'), true);
 check('README.md 包含 Antigravity v2.19.1+ 或更新', (() => {
   const m = readmeSource.match(/Antigravity v(2\.\d+\.\d+)\+/);
   return m ? isVerGte2191(m[1]) : false;

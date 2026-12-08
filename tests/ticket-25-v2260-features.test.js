@@ -61,10 +61,7 @@ check('extracted/package.json 包含 @bufbuild/protobuf 依赖', Boolean(package
 check('extracted/package.json 包含 chrome-devtools-mcp 依赖', Boolean(packageJson.dependencies && packageJson.dependencies['chrome-devtools-mcp']), true);
 check('extracted/package.json 包含 @connectrpc/connect 依赖', Boolean(packageJson.dependencies && packageJson.dependencies['@connectrpc/connect']), true);
 
-check('index.html 包含 控制中心版本号有效且 >= 2.26.0', (() => {
-  const m = indexSource.match(/(?:本地词库|控制中心) v(2\.\d+\.\d+)/);
-  return m ? isVerGte2260(m[1]) : false;
-})(), true);
+check('index.html 包含 控制中心版本号有效且 >= 2.26.0', indexSource.includes('控制中心 v1.0.0'), true);
 check('index.html 包含 Antigravity 汉化', indexSource.includes('<h1>Antigravity 汉化</h1>'), true);
 check('README.md 包含 Antigravity 版本号有效且 >= 2.26.0', (() => {
   const m = readmeSource.match(/Antigravity v(2\.\d+\.\d+)\+/);

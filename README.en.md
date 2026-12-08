@@ -160,6 +160,42 @@ External entries override built-ins. Missing or invalid files fall back to the e
 
 This project is not a simple string replacement script, but an industrial-grade localization engine operating between Electron's native rendering pipeline and React's virtual DOM reconciliation loop.
 
+### Repository Layout
+
+```text
+Antigravity-Chinese-Localization/
+├── localize.js                  # CLI entry, version guard, dashboard service, recovery flow
+├── index.html                   # Local dashboard frontend
+├── release-manager.js           # Release checks, download stream, SHA-256 verification, cache
+├── package-installer.js         # Backup, recovery journal registration, overwrite validation
+├── auto-restore.js              # Offline recovery entry after official updates
+├── process-check.js             # Client process detection and cross-platform fallback
+├── package.json
+├── src/
+│   ├── dictionary.js             # Built-in main dictionary and core-word list
+│   ├── dom-translator.js         # Live Web UI translator and safety isolation engine
+│   ├── build-injection.js       # ASAR payload assembly and injection validation
+│   ├── external-dictionary.js   # External JSON dictionary override and dangerous-key guard
+│   ├── recovery-state.js         # Account-switch/update recovery journal, lock, failure recovery
+│   ├── guided-recovery.js       # Launch self-check and one-time recovery guidance
+│   ├── http-security.js          # Loopback origin, CSRF, and JSON request parsing
+│   ├── backup-utils.js           # ASAR backup, hash, and integrity helpers
+│   └── macos-launch.js           # macOS signed-launch isolated channel
+├── scripts/
+│   ├── build-ready.js            # Rebuild app.asar.ready from extracted/
+│   ├── export-i18n-corpus.js     # Export pure MIT Chinese corpus
+│   └── diagnostics/              # ASAR filesystem and version diagnostics
+├── extracted/                    # Official client unpacked baseline (version-guarded)
+├── tests/                        # TDD regression suites (91 groups)
+├── docs/                         # Bilingual architecture docs, charts, and history data
+├── release-assets/               # Release asset generation and note maintenance scripts
+├── app.asar.ready                # Prebuilt patch image
+├── 一键更新汉化.bat / .command    # Windows / macOS offline recovery scripts
+├── 启动汉化版.bat / 运行汉化.sh   # Windows / Linux launcher scripts
+├── README.md / README.en.md
+└── CHANGELOG.md / CHANGELOG.en.md
+```
+
 ```text
 [ Modular Build Layer: src/ ]
   • src/dictionary.js (6,424 zero-duplicate entries + coreWords)
