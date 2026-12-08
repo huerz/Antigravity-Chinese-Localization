@@ -54,7 +54,7 @@ test('Chinese dictionary values do not end with an ASCII ellipsis', () => {
 });
 
 test('translation cleanup preserves dictionary size and technical names', () => {
-  assert.equal(Object.keys(dictionary).length, 5895);
+  assert.equal(Object.keys(dictionary).length, 6424);
   assert.equal(dictionary.Antigravity, 'Antigravity');
   assert.equal(dictionary['Google DeepMind'], 'Google DeepMind');
   assert.equal(dictionary.MCP, 'MCP');
