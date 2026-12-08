@@ -428,7 +428,7 @@ function mockEl(tag, children = [], attrs = {}, classes = []) {
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({
           id: 1, tag_name: 'v2.37.0', draft: false,
-          assets: [{ name: 'app.asar.ready', size: 1000, digest: 'sha256:' + 'a'.repeat(64), browser_download_url: 'https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization/releases/download/v2.37.0/app.asar.ready' }]
+          assets: [{ name: 'app.asar.ready', size: 1000, digest: 'sha256:' + 'a'.repeat(64), browser_download_url: 'https://github.com/huerz/Antigravity-Chinese-Localization/releases/download/v2.37.0/app.asar.ready' }]
         }));
         return;
       }

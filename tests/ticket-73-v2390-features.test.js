@@ -130,7 +130,7 @@ const archEn = fs.readFileSync(path.join(ROOT, 'docs', 'architecture.en.md'), 'u
 
 check('localize.js CURRENT_VERSION >= 2.39.0', compareSemver(curVer, '2.39.0') >= 0, true);
 check('localize.js RELEASE_VERSION >= 2.39.0', compareSemver(relVer, '2.39.0') >= 0, true);
-check('package.json version >= 2.39.0', compareSemver(rootPkg.version, '2.39.0') >= 0, true);
+check('package.json 自研 fork 版本为 1.0.0', rootPkg.version === '1.0.0', true);
 check('extracted/package.json version >= 2.39.0', compareSemver(extPkg.version, '2.39.0') >= 0, true);
 check('app.asar.ready version >= 2.39.0', compareSemver(readyAsarVer, '2.39.0') >= 0, true);
 check('index.html 控制中心版本号 >= 2.39.0', Boolean(indexVer) && compareSemver(indexVer, '2.39.0') >= 0, true);

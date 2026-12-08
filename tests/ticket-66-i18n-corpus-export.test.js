@@ -150,7 +150,7 @@ try {
   const manifest = JSON.parse(manifestRaw);
   check('manifest.json targetVersion 与 package.json 一致', manifest.targetVersion, pkg.version);
   check('manifest.json license 为 MIT', manifest.license, 'MIT');
-  check('manifest.json repository 归属正确', manifest.repository, 'antigravity-cn-community/Antigravity-Chinese-Localization');
+  check('manifest.json repository 归属正确', manifest.repository, 'huerz/Antigravity-Chinese-Localization');
   check('manifest.json dictionaryEntries 精确匹配', manifest.counts.dictionaryEntries, dictKeys.length);
   check('manifest.json icuTemplates 精确匹配', manifest.counts.icuTemplates, icuObj.count);
   check('manifest.json checksums["zh-CN.json"] SHA-256 匹配', manifest.checksums['zh-CN.json'], sha256File(path.join(outDir1, 'zh-CN.json')));

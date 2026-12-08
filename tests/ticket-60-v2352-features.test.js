@@ -46,7 +46,7 @@ const curVerMatch = localizeSource.match(/const CURRENT_VERSION = ['"]([^'"]+)['
 const relVerMatch = localizeSource.match(/const RELEASE_VERSION = ['"]([^'"]+)['"];/);
 check('localize.js CURRENT_VERSION >= 2.35.2', Boolean(curVerMatch && compareSemver(curVerMatch[1], '2.35.2') >= 0), true);
 check('localize.js RELEASE_VERSION >= 2.35.2', Boolean(relVerMatch && compareSemver(relVerMatch[1], '2.35.2') >= 0), true);
-check('package.json version >= 2.35.2', compareSemver(rootPkg.version, '2.35.2') >= 0, true);
+check('package.json 自研 fork 版本为 1.0.0', rootPkg.version === '1.0.0', true);
 check('extracted/package.json version >= 2.35.2', compareSemver(extractedPkg.version, '2.35.2') >= 0, true);
 check('app.asar.ready package.json version >= 2.35.2', compareSemver(readAsarPackageVersion(readyAsarPath), '2.35.2') >= 0, true);
 check('index.html 控制中心显示 v2.35.2+', /控制中心 v2\.(35\.[2-9]|3[6-9]\.|[4-9]\d\.)/.test(indexSource), true);

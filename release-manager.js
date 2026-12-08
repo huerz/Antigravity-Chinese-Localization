@@ -12,7 +12,7 @@ const { promisify } = require('util');
 const { verifySameOriginAndToken, readJsonBody } = require('./src/http-security');
 const pipeline = promisify(streamPipeline);
 
-const REPOSITORY = 'antigravity-cn-community/Antigravity-Chinese-Localization';
+const REPOSITORY = 'huerz/Antigravity-Chinese-Localization';
 const REPO_LOWER = REPOSITORY.toLowerCase();
 const API_ROOT = `https://api.github.com/repos/${REPOSITORY}`;
 const WEB_ROOT = `https://github.com/${REPOSITORY}`;

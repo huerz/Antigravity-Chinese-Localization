@@ -91,7 +91,7 @@ const relVer = (localizeSrc.match(/const RELEASE_VERSION = ['"]([^'"]+)['"]/) ||
 const indexVer = (indexSrc.match(/控制中心 v(\d+\.\d+\.\d+(?:\.\d+)?)/) || [])[1];
 check('localize.js CURRENT_VERSION >= 2.38.0 (semver)', compareSemver(curVer, '2.38.0') >= 0, true);
 check('localize.js RELEASE_VERSION >= 2.38.0 (semver)', compareSemver(relVer, '2.38.0') >= 0, true);
-check('package.json version >= 2.38.0 (semver)', compareSemver(rootPkg.version, '2.38.0') >= 0, true);
+check('package.json 自研 fork 版本为 1.0.0', rootPkg.version === '1.0.0', true);
 check('extracted/package.json version >= 2.38.0 (semver)', compareSemver(extPkg.version, '2.38.0') >= 0, true);
 check('app.asar.ready package.json version >= 2.38.0 (semver)', compareSemver(readyAsarVer, '2.38.0') >= 0, true);
 check('index.html 控制中心版本号 >= 2.38.0 (semver)', Boolean(indexVer) && compareSemver(indexVer, '2.38.0') >= 0, true);

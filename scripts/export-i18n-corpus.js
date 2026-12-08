@@ -19,7 +19,7 @@ const crypto = require('crypto');
 const REPO_ROOT = path.resolve(__dirname, '..');
 const DEFAULT_OUT_DIR = path.join(REPO_ROOT, 'dist', 'i18n-corpus');
 const SCHEMA_VERSION = '1.0.0';
-const REPOSITORY_SLUG = 'antigravity-cn-community/Antigravity-Chinese-Localization';
+const REPOSITORY_SLUG = 'huerz/Antigravity-Chinese-Localization';
 
 const FALLBACK_MIT_LICENSE = `MIT License
 

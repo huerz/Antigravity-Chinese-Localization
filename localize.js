@@ -35,7 +35,7 @@ const { createRecoveryStateStore } = require('./src/recovery-state');
 const { runGuidedRecovery } = require('./src/guided-recovery');
 
 const CURRENT_VERSION = '2.39.0';
-const RELEASE_VERSION = '2.39.0'; // 补丁发版追踪号；CURRENT_VERSION 保持与目标客户端及 app.asar.ready 一致
+const RELEASE_VERSION = '2.39.0.1'; // 客户端兼容补丁号；自研 fork 发版号见 package.json 与 Git 标签
 
 function compareVersions(v1, v2) {
   const parse = (v) => {
