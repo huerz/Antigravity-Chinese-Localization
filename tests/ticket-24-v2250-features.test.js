@@ -56,7 +56,7 @@ if (fs.existsSync(readyAsarPath)) {
 check('extracted/package.json 包含 @bufbuild/protobuf 依赖', Boolean(packageJson.dependencies && packageJson.dependencies['@bufbuild/protobuf']), true);
 check('extracted/package.json 包含 chrome-devtools-mcp 依赖', Boolean(packageJson.dependencies && packageJson.dependencies['chrome-devtools-mcp']), true);
 check('extracted/package.json 包含 @connectrpc/connect 依赖', Boolean(packageJson.dependencies && packageJson.dependencies['@connectrpc/connect']), true);
-check('index.html 包含 控制中心版本号有效且 >= 2.25.0', indexSource.includes('控制中心 v1.0.0'), true);
+check('index.html 包含 控制中心版本号有效且 >= 2.25.0', indexSource.includes('控制中心 v1.0.1'), true);
 check('index.html 包含 Antigravity 汉化', indexSource.includes('<h1>Antigravity 汉化</h1>'), true);
 check('README.md 包含 Antigravity 版本号有效且 >= 2.25.0', Boolean(readmeSource.match(/Antigravity v2\.\d+\.\d+\+/)), true);
 check('README.en.md 包含 Antigravity 版本号有效且 >= 2.25.0', Boolean(readmeEnSource.match(/Antigravity v2\.\d+\.\d+\+/)), true);

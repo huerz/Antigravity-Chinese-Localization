@@ -56,7 +56,7 @@ if (fs.existsSync(readyAsarPath)) {
   check('app.asar.ready 读取包版本有效且 >= 2.29.0', isVerGte2290(readAsarPackageVersion(readyAsarPath)), true);
   check('app.asar.ready 版本与 CURRENT_VERSION 完全一致', readAsarPackageVersion(readyAsarPath), currentVer);
 }
-check('index.html 包含 控制中心版本号有效且 >= 2.29.0', indexSource.includes('控制中心 v1.0.0'), true);
+check('index.html 包含 控制中心版本号有效且 >= 2.29.0', indexSource.includes('控制中心 v1.0.1'), true);
 check('README.md 包含 Antigravity 版本号有效且 >= 2.29.0', (() => {
   const m = readmeSource.match(/Antigravity v(2\.\d+\.\d+)\+/);
   return m ? isVerGte2290(m[1]) : false;

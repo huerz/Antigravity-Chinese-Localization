@@ -90,11 +90,11 @@ const curVer = (localizeSrc.match(/const CURRENT_VERSION = ['"]([^'"]+)['"]/) ||
 const relVer = (localizeSrc.match(/const RELEASE_VERSION = ['"]([^'"]+)['"]/) || [])[1];
 const indexVer = (indexSrc.match(/控制中心 v(\d+\.\d+\.\d+(?:\.\d+)?)/) || [])[1];
 check('localize.js CURRENT_VERSION >= 2.38.0 (semver)', compareSemver(curVer, '2.38.0') >= 0, true);
-check('localize.js RELEASE_VERSION 为 1.0.0', relVer === '1.0.0', true);
-check('package.json 自研 fork 版本为 1.0.0', rootPkg.version === '1.0.0', true);
+check('localize.js RELEASE_VERSION 为 1.0.1', relVer === '1.0.1', true);
+check('package.json 自研 fork 版本为 1.0.1', rootPkg.version === '1.0.1', true);
 check('extracted/package.json version >= 2.38.0 (semver)', compareSemver(extPkg.version, '2.38.0') >= 0, true);
 check('app.asar.ready package.json version >= 2.38.0 (semver)', compareSemver(readyAsarVer, '2.38.0') >= 0, true);
-check('index.html 控制中心版本号为 v1.0.0', indexVer === '1.0.0', true);
+check('index.html 控制中心版本号为 v1.0.0', indexVer === '1.0.1', true);
 check('README.md 与 README.en.md 同步 v2.38.0', readmeZh.includes('v2.38.0') && readmeEn.includes('v2.38.0'), true);
 check('docs/architecture.md 与 architecture.en.md 同步 v2.38.0', archZh.includes('v2.38.0') && archEn.includes('v2.38.0'), true);
 check(

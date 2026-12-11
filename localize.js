@@ -36,7 +36,7 @@ const { runGuidedRecovery } = require('./src/guided-recovery');
 const { shouldRebuildFromInstalled, healLocalization } = require('./src/self-heal');
 
 const CURRENT_VERSION = '2.39.0';
-const RELEASE_VERSION = '1.0.0'; // 自研 fork 发版号；CURRENT_VERSION 保持客户端适配基线
+const RELEASE_VERSION = '1.0.1'; // 自研 fork 发版号；CURRENT_VERSION 保持客户端适配基线
 
 function compareVersions(v1, v2) {
   const parse = (v) => {

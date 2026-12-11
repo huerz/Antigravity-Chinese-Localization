@@ -129,11 +129,11 @@ const archZh = fs.readFileSync(path.join(ROOT, 'docs', 'architecture.md'), 'utf8
 const archEn = fs.readFileSync(path.join(ROOT, 'docs', 'architecture.en.md'), 'utf8');
 
 check('localize.js CURRENT_VERSION >= 2.39.0', compareSemver(curVer, '2.39.0') >= 0, true);
-check('localize.js RELEASE_VERSION 为 1.0.0', relVer === '1.0.0', true);
-check('package.json 自研 fork 版本为 1.0.0', rootPkg.version === '1.0.0', true);
+check('localize.js RELEASE_VERSION 为 1.0.1', relVer === '1.0.1', true);
+check('package.json 自研 fork 版本为 1.0.1', rootPkg.version === '1.0.1', true);
 check('extracted/package.json version >= 2.39.0', compareSemver(extPkg.version, '2.39.0') >= 0, true);
 check('app.asar.ready version >= 2.39.0', compareSemver(readyAsarVer, '2.39.0') >= 0, true);
-check('index.html 控制中心版本号为 v1.0.0', indexVer === '1.0.0', true);
+check('index.html 控制中心版本号为 v1.0.0', indexVer === '1.0.1', true);
 check('README.md 与 README.en.md 同步 v2.39.0+', readmeZh.includes('v2.39.0+') && readmeEn.includes('v2.39.0+'), true);
 check('docs/architecture.md 与 architecture.en.md 同步 v2.39.0', archZh.includes('v2.39.0') && archEn.includes('v2.39.0'), true);
 check('extractChangelogSection 精确提取 2.39.0 发布说明', extractChangelogSection(changelogZh, '2.39.0').matchedExact && extractChangelogSection(changelogEn, '2.39.0').matchedExact, true);

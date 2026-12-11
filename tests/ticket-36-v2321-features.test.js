@@ -50,7 +50,7 @@ function isVerGte2321(v) {
 const currentVerMatch = localizeSource.match(/const CURRENT_VERSION = ['"]([^'"]+)['"];/);
 check('localize.js CURRENT_VERSION >= 2.32.1', isVerGte2321(currentVerMatch ? currentVerMatch[1] : ''), true);
 check('extracted/package.json version >= 2.32.1', isVerGte2321(packageJson.version), true);
-check('index.html 控制中心显示 v1.0.0', indexSource.includes('控制中心 v1.0.0'), true);
+check('index.html 控制中心显示 v1.0.0', indexSource.includes('控制中心 v1.0.1'), true);
 check('README.md 包含 v2.32.1+ 或更高', /Antigravity v2\.(3[2-9]|[4-9]\d)\./.test(readmeSource), true);
 check('README.en.md 包含 v2.32.1+ 或更高', /Antigravity v2\.(3[2-9]|[4-9]\d)\./.test(readmeEnSource), true);
 check('CHANGELOG.md 包含 v2.32.1 章节', changelogSource.includes('## v2.32.1 (2026-11-14)'), true);

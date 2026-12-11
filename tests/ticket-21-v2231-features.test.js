@@ -50,7 +50,7 @@ check('localize.js CURRENT_VERSION 版本号有效且 >= 2.23.1', isVerGte2231(c
 check('extracted/package.json version 版本号有效且 >= 2.23.1', isVerGte2231(packageJson.version), true);
 check('extracted/package.json 包含 @bufbuild/protobuf 依赖', Boolean(packageJson.dependencies && packageJson.dependencies['@bufbuild/protobuf']), true);
 check('extracted/package.json 包含 chrome-devtools-mcp 依赖', Boolean(packageJson.dependencies && packageJson.dependencies['chrome-devtools-mcp']), true);
-check('index.html 包含 本地词库/控制中心版本号有效且 >= 2.23.1', indexSource.includes('控制中心 v1.0.0'), true);
+check('index.html 包含 本地词库/控制中心版本号有效且 >= 2.23.1', indexSource.includes('控制中心 v1.0.1'), true);
 check('index.html 包含 Antigravity 汉化', (() => {
   return /<h1>Antigravity (?:2\.0 \/ 2\.\d+\.\d+\+|汉化)<\/h1>/.test(indexSource);
 })(), true);

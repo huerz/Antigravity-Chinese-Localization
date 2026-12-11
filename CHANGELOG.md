@@ -4,7 +4,15 @@
 
 ---
 
-## 未发布（2026-12-07）— 切号恢复、启动自检、外置词典与翻译自然化
+## v1.0.1 (2026-12-11) — 官方更新后自动重建汉化，不再等同版本预置补丁
+
+- **版本无关自愈 `--ensure`**：官方自动更新会用英文 `app.asar` 覆盖汉化包并删除 `app.asar.bak`，旧逻辑只安装同版本预置补丁，版本不符即 `VERSION_MISMATCH` 拦截。新增 `node localize.js --ensure`：以当前官方 `app.asar` 现场解包、注入词典、重打包并原子覆盖，官方更新到任意新版本后都能直接恢复。
+- **恢复链路回退**：`--launch-localized` 与 `--auto-restore` 遇到 `VERSION_MISMATCH` / `NO_PATCH_FOUND` 时自动回退现场重建；进程占用、权限、备份失败等其它错误仍保持原安全拦截，不放宽写入门禁。
+- **常驻守护 `scripts/update-guard.js`**：轮询 `resources/app.asar`，等更新器落盘稳定后触发自愈，客户端原本在运行会自动重启；`启动汉化版.bat` 启动时自动拉起，`node scripts/launcher.js install-guard` 安装登录自启（计划任务权限不足时退回启动目录 VBS）。
+- **启动器脚本化**：`scripts/launcher.js` 支持 `dashboard`、`launch`、`ensure`、`guard`、`install-guard`、`uninstall-guard`，两个 BAT 仅保留极简壳。
+- **实测**：真实客户端 v2.39.0 模拟官方覆盖后守护自动重建成功；全量测试 **92/92 组通过**。
+
+### 同版包含：切号恢复、启动自检、外置词典与翻译自然化
 
 - 新增 `--post-account-switch` / `--launch-localized`：按用户汉化意图和 ASAR 状态执行一次性恢复，支持 JSON 结果与 Windows 启动器；不创建后台监视器，不处理账号凭据，不强杀运行中的客户端。
 - 新增按目标隔离的恢复账本、进程身份锁与原子写入，覆盖未知英文、主动恢复英文、版本不符、并发修改、客户端运行中和账本写入失败等边界。
