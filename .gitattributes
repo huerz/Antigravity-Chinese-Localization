@@ -29,3 +29,7 @@
 *.jpg binary
 *.jpeg binary
 *.webp binary
+
+# Third-party dependencies and IDE metadata do not count toward project language stats.
+extracted/node_modules/** linguist-vendored
+.idea/** linguist-vendored

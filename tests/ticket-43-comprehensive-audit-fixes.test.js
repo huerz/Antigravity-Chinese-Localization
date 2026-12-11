@@ -390,8 +390,8 @@ function buildMinimalAsar(pkgObj, preloadContent = '"use strict";\n') {
   check('.gitattributes 声明 *.command text eol=lf', gitattrs.includes('*.command text eol=lf'), true);
   check('一键更新汉化.command 为纯 LF 无 CR 字节', !fs.readFileSync(path.join(ROOT, '一键更新汉化.command')).includes(0x0d), true);
   check('运行汉化.sh 为纯 LF 无 CR 字节', !fs.readFileSync(path.join(ROOT, '运行汉化.sh')).includes(0x0d), true);
-  check('generate-release-assets ITEMS_TO_ZIP 包含 app.asar.ready 与 src 且排除 extracted',
-    ITEMS_TO_ZIP.includes('app.asar.ready') && ITEMS_TO_ZIP.includes('src') && !ITEMS_TO_ZIP.includes('extracted'),
+  check('generate-release-assets ITEMS_TO_ZIP 包含 app.asar.ready、src、启动入口且排除 extracted',
+    ITEMS_TO_ZIP.includes('app.asar.ready') && ITEMS_TO_ZIP.includes('src') && ITEMS_TO_ZIP.includes('scripts') && ITEMS_TO_ZIP.includes('启动汉化版.bat') && ITEMS_TO_ZIP.includes('打开汉化控制中心.bat') && !ITEMS_TO_ZIP.includes('extracted'),
     true
   );
   check('extractChangelogSection 动态提取 v2.32.2.1 更新日志章节',

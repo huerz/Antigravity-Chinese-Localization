@@ -27,6 +27,7 @@ const ITEMS_TO_ZIP = [
   '一键更新汉化.bat',
   '一键更新汉化.command',
   '打开汉化控制中心.bat',
+  '启动汉化版.bat',
   '运行汉化.sh',
   'README.md',
   'README.en.md',

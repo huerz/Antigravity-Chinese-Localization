@@ -70,11 +70,16 @@ test('--json is rejected as a standalone flag instead of starting the dashboard'
   assert.doesNotMatch(result.stdout, /汉化服务已在后台运行/);
 });
 
-test('Windows localized launcher delegates to the one-shot CLI and never installs a watcher', async () => {
-  const launcher = await fsp.readFile(path.join(ROOT, '启动汉化版.bat'), 'utf8');
-  assert.match(launcher, /--launch-localized/);
-  assert.match(launcher, /where node/i);
-  assert.doesNotMatch(launcher, /schtasks|Register-WmiEvent|setInterval|while\s*\(/i);
+test('Windows localized launcher delegates to the one-shot CLI and starts the self-heal guard', async () => {
+  const launcherBat = await fsp.readFile(path.join(ROOT, '启动汉化版.bat'), 'utf8');
+  assert.match(launcherBat, /scripts[\\/]launcher\.js/);
+  assert.match(launcherBat, /where node/i);
+  // 批处理本身必须保持极简，不得内联轮询或计划任务
+  assert.doesNotMatch(launcherBat, /schtasks|Register-WmiEvent|setInterval|while\s*\(/i);
+  const launcherSource = await fsp.readFile(path.join(ROOT, 'scripts', 'launcher.js'), 'utf8');
+  assert.match(launcherSource, /--launch-localized/);
+  // 官方更新覆盖后要能自动重建，因此启动器需要拉起自愈守护
+  assert.match(launcherSource, /update-guard\.js/);
   const cliSource = await fsp.readFile(path.join(ROOT, 'localize.js'), 'utf8');
   assert.match(cliSource, /--post-account-switch/);
   assert.match(cliSource, /--launch-localized/);
@@ -82,5 +87,10 @@ test('Windows localized launcher delegates to the one-shot CLI and never install
     cliSource.indexOf("process.argv.includes('--post-account-switch') || process.argv.includes('--launch-localized')"),
     cliSource.indexOf("process.argv.includes('--apply-only')")
   );
-  assert.match(entrypoint, /intent:\s*null/, '启动自检必须保留官方英文意图，不得强制改写为 localized');
+  // 启动“汉化版”即代表本地化意图；账号切换钩子仍保持 null，不能强改
+  assert.match(
+    entrypoint,
+    /intent:\s*launchLocalized\s*\?\s*'localized'\s*:\s*null/,
+    '启动“汉化版”必须声明 localized 意图，账号切换钩子仍保持不强制'
+  );
 });

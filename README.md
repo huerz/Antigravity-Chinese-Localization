@@ -122,8 +122,14 @@ node localize.js --now # 或无头命令行直接部署
 # 立即执行汉化并静默退出（不启动 Web 界面）
 node localize.js --now
 
-# 官方更新后自动检查并恢复汉化（版本不兼容时自动拦截，退出码 2）
+# 官方更新后自动检查并恢复汉化；本地补丁版本不匹配时，会用当前官方文件现场重建
 node localize.js --auto-restore
+
+# 版本无关自愈：只要 app.asar 被官方更新覆盖成英文原版，就地重建汉化并覆盖
+node localize.js --ensure
+
+# 供守护进程/计划任务静默调用，不输出过程日志
+node localize.js --ensure --quiet
 
 # 查看安装路径、客户端版本、汉化状态与可用补丁
 node localize.js --check-status
@@ -139,6 +145,8 @@ node localize.js --launch-localized
 ```
 
 也可双击 `启动汉化版.bat` 使用 Windows 启动自检。切号工具需要在“账号数据写完、客户端尚未重启”的节点调用 `--post-account-switch`；不支持该钩子的工具可改用启动器。主动恢复官方英文版后，状态账本会阻止自动重新汉化。
+
+启动 `启动汉化版.bat` 时会同时拉起 `scripts/update-guard.js`：它轮询 `resources/app.asar`，发现官方自动更新把它换回英文原版后，会在文件稳定后自动重建汉化并覆盖，客户端原本在运行则自动重启。要让它随开机常驻，执行一次 `node scripts/launcher.js install-guard`（创建登录自愈计划任务）；`node scripts/launcher.js uninstall-guard` 可移除。
 
 ### 外置自定义词典（Windows）
 
@@ -184,6 +192,7 @@ Antigravity-Chinese-Localization/
 │   ├── backup-utils.js           # ASAR 备份、哈希与完整性工具
 │   └── macos-launch.js           # macOS 保留签名隔离启动通道
 ├── scripts/
+│   ├── launcher.js               # Node 启动壳：环境/入口校验后委托 localize.js
 │   ├── build-ready.js            # 从 extracted 重建 app.asar.ready
 │   ├── export-i18n-corpus.js     # 导出纯 MIT 中文语料包
 │   └── diagnostics/               # ASAR 文件系统与版本诊断脚本
@@ -193,7 +202,8 @@ Antigravity-Chinese-Localization/
 ├── release-assets/               # Release 资产生成与说明维护脚本
 ├── app.asar.ready                # 预编译补丁镜像
 ├── 一键更新汉化.bat / .command    # Windows / macOS 离线恢复脚本
-├── 启动汉化版.bat / 运行汉化.sh   # Windows / Linux 启动脚本
+├── 打开汉化控制中心.bat / 运行汉化.sh  # Windows / Linux 控制中心启动脚本
+├── 启动汉化版.bat                 # Windows 一次性启动自检入口
 ├── README.md / README.en.md
 └── CHANGELOG.md / CHANGELOG.en.md
 ```

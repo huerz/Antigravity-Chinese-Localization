@@ -32,6 +32,7 @@ const tests = [
   'guided-recovery.test.js',
   'external-dictionary.test.js',
   'recovery-cli.test.js',
+  'self-heal.test.js',
   'macos-auto-restore-launcher.test.js',
   'macos-signed-launch.test.js',
   'ticket-23-v2240-features.test.js',

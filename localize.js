@@ -33,6 +33,7 @@ const {
 } = require('./auto-restore');
 const { createRecoveryStateStore } = require('./src/recovery-state');
 const { runGuidedRecovery } = require('./src/guided-recovery');
+const { shouldRebuildFromInstalled, healLocalization } = require('./src/self-heal');
 
 const CURRENT_VERSION = '2.39.0';
 const RELEASE_VERSION = '1.0.0'; // 自研 fork 发版号；CURRENT_VERSION 保持客户端适配基线
@@ -2902,7 +2903,7 @@ function probeExistingLocalizerService(port) {
 // 命令行参数白名单校验（issue #40，仅直接 CLI 执行时校验，避免 require('./localize') 被宿主参数中断）
 const KNOWN_CLI_FLAGS = [
   '--apply-only', '--auto-restore', '--check-status', '--now', '--launch-signed',
-  '--post-account-switch', '--launch-localized', '--json'
+  '--post-account-switch', '--launch-localized', '--json', '--ensure', '--quiet'
 ];
 
 if (require.main === module) {
@@ -2919,6 +2920,10 @@ if (require.main === module) {
       !process.argv.includes('--post-account-switch') &&
       !process.argv.includes('--launch-localized')) {
     console.error('[参数错误] --json 仅是 --post-account-switch 或 --launch-localized 的输出修饰参数。');
+    process.exit(1);
+  }
+  if (process.argv.includes('--quiet') && !process.argv.includes('--ensure')) {
+    console.error('[参数错误] --quiet 仅用于 --ensure 的静默自检输出。');
     process.exit(1);
   }
   if (process.argv.includes('--launch-signed')) {
@@ -2946,19 +2951,33 @@ if (require.main === module) {
         throw new Error('--launch-localized 当前仅支持 Windows');
       }
       const defaultAppDir = getAppDir(getHostUsername(), true, '');
+      // 启动“汉化版”本身就代表本地化意图；账号切换钩子由正在运行的客户端触发，
+      // 不能在里面杀进程重打包，因此只做预置补丁恢复，不启用现场重建。
       const result = await runGuidedRecovery({
         appDir: defaultAppDir,
         getResourcesDir,
         workspaceDir: WORKSPACE_DIR,
         releaseManager,
         stateStore: recoveryState,
-        intent: null,
+        intent: launchLocalized ? 'localized' : null,
         isAppRunning: isAppRunningStrict,
         stopProcesses: killApp,
-        forceStop: false
+        forceStop: launchLocalized ? true : false
       });
+      let finalResult = result;
+      if (launchLocalized && shouldRebuildFromInstalled(result)) {
+        // 官方更新到新版本后没有同版本预置补丁：改用当前官方 app.asar 现场重建，
+        // 这样不必等社区发新包也能自动恢复汉化。
+        finalResult = await healLocalization({
+          appDir: defaultAppDir,
+          getResourcesDir,
+          stateStore: recoveryState,
+          rebuild: () => runLocalizationWorkflow(defaultAppDir, { stateStore: recoveryState }),
+          logger: (message) => console.log(message)
+        });
+      }
       let launched = false;
-      if (launchLocalized && result.success) {
+      if (launchLocalized && finalResult.success) {
         const appPath = path.join(defaultAppDir, 'Antigravity.exe');
         if (!fs.existsSync(appPath)) throw new Error(`未找到 Antigravity 可执行程序: ${appPath}`);
         const child = spawn(appPath, [], { detached: true, stdio: 'ignore' });
@@ -2970,16 +2989,16 @@ if (require.main === module) {
         child.unref();
         launched = true;
       }
-      const payload = { ...result, launched };
+      const payload = { ...finalResult, launched };
       if (process.argv.includes('--json')) {
         console.log(JSON.stringify(payload, null, 2));
       } else {
-        console.log(result.message);
-        if (result.stateWarning) console.warn(`[状态警告] ${result.stateWarning}`);
-        if (result.lockWarning) console.warn(`[锁警告] ${result.lockWarning}`);
+        console.log(finalResult.message);
+        if (finalResult.stateWarning) console.warn(`[状态警告] ${finalResult.stateWarning}`);
+        if (finalResult.lockWarning) console.warn(`[锁警告] ${finalResult.lockWarning}`);
         if (launched) console.log('[成功] Antigravity 已启动，汉化启动器即将退出。');
       }
-      process.exit(result.success ? 0 : (result.code === 'VERSION_MISMATCH' ? 2 : 1));
+      process.exit(finalResult.success ? 0 : (finalResult.code === 'VERSION_MISMATCH' ? 2 : 1));
     })().catch((err) => {
       if (process.argv.includes('--json')) {
         console.log(JSON.stringify({ success: false, code: 'UNEXPECTED_ERROR', message: err.message }, null, 2));
@@ -3003,7 +3022,7 @@ if (require.main === module) {
       console.log('  Antigravity 2.0 汉化自动恢复程序 (官方更新后自动检查)');
       console.log('=======================================================\n');
       const defaultAppDir = getAppDir(getHostUsername(), true, '');
-      const result = await runGuidedRecovery({
+      let result = await runGuidedRecovery({
         appDir: defaultAppDir,
         getResourcesDir,
         workspaceDir: WORKSPACE_DIR,
@@ -3014,9 +3033,18 @@ if (require.main === module) {
         stopProcesses: killApp,
         forceStop: true,
       });
+      if (shouldRebuildFromInstalled(result)) {
+        result = await healLocalization({
+          appDir: defaultAppDir,
+          getResourcesDir,
+          stateStore: recoveryState,
+          rebuild: () => runLocalizationWorkflow(defaultAppDir, { stateStore: recoveryState }),
+          logger: (message) => console.log(message)
+        });
+      }
       console.log(result.message);
       if (result.success) {
-        if (result.code === 'RESTORED') {
+        if (result.code === 'RESTORED' || result.code === 'REBUILT') {
           console.log('\n[成功] 汉化已顺利恢复为最新状态。');
         } else {
           console.log('\n[状态正常] 客户端运行正常，无需重复操作。');
@@ -3040,6 +3068,30 @@ if (require.main === module) {
       const patch = await findAvailablePatch({ workspaceDir: WORKSPACE_DIR, targetVersion: status.appVersion, releaseManager });
       console.log(JSON.stringify({ status, patch }, null, 2));
       process.exit(0);
+    })().catch((err) => {
+      console.error('[异常]', err.message);
+      process.exit(1);
+    });
+  } else if (process.argv.includes('--ensure')) {
+    // 版本无关的自愈入口：只要客户端被官方更新覆盖成英文原版，
+    // 就用当前官方 app.asar 现场重建汉化并覆盖，不要求存在同版本预置补丁。
+    (async () => {
+      const quiet = process.argv.includes('--quiet');
+      const defaultAppDir = getAppDir(getHostUsername(), true, '');
+      const result = await healLocalization({
+        appDir: defaultAppDir,
+        getResourcesDir,
+        stateStore: recoveryState,
+        rebuild: () => runLocalizationWorkflow(defaultAppDir, { stateStore: recoveryState }),
+        logger: quiet ? () => {} : (message) => console.log(message)
+      });
+      if (quiet) {
+        if (!result.success) console.error(`[自愈失败] ${result.message}`);
+      } else {
+        console.log(result.message);
+        if (result.stateWarning) console.warn(`[状态警告] ${result.stateWarning}`);
+      }
+      process.exit(result.success ? 0 : 1);
     })().catch((err) => {
       console.error('[异常]', err.message);
       process.exit(1);

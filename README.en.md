@@ -120,8 +120,14 @@ node localize.js --now # Or deploy directly via headless CLI
 # Execute localization immediately and exit
 node localize.js --now
 
-# Re-check and re-apply after an official update (exits 2 on version mismatch)
+# Re-check and re-apply after an official update; rebuilds from the installed ASAR when the patch version differs
 node localize.js --auto-restore
+
+# Version-agnostic self heal: rebuild and overwrite as soon as the official updater replaces app.asar
+node localize.js --ensure
+
+# Quiet variant for the guard process and scheduled task
+node localize.js --ensure --quiet
 
 # Show install path, client version, localization state and available patches
 node localize.js --check-status
@@ -137,6 +143,8 @@ node localize.js --launch-localized
 ```
 
 Windows users can also double-click `启动汉化版.bat`. Account switchers should invoke `--post-account-switch` after writing account data and before restarting the client; otherwise, use the launcher. Explicitly restoring the official English client disables automatic re-localization through the recovery journal.
+
+Launching through `启动汉化版.bat` also starts `scripts/update-guard.js`. It polls `resources/app.asar`, and once an official auto-update replaces it with the English original, it rebuilds and overwrites the localized archive after the file settles, restarting the client if it was running. Run `node scripts/launcher.js install-guard` once to keep it alive across logons; `node scripts/launcher.js uninstall-guard` removes it.
 
 ### External Custom Dictionary (Windows)
 
@@ -182,6 +190,7 @@ Antigravity-Chinese-Localization/
 │   ├── backup-utils.js           # ASAR backup, hash, and integrity helpers
 │   └── macos-launch.js           # macOS signed-launch isolated channel
 ├── scripts/
+│   ├── launcher.js              # Node launcher: runtime/entry checks, then delegates to localize.js
 │   ├── build-ready.js            # Rebuild app.asar.ready from extracted/
 │   ├── export-i18n-corpus.js     # Export pure MIT Chinese corpus
 │   └── diagnostics/              # ASAR filesystem and version diagnostics
@@ -191,7 +200,8 @@ Antigravity-Chinese-Localization/
 ├── release-assets/               # Release asset generation and note maintenance scripts
 ├── app.asar.ready                # Prebuilt patch image
 ├── 一键更新汉化.bat / .command    # Windows / macOS offline recovery scripts
-├── 启动汉化版.bat / 运行汉化.sh   # Windows / Linux launcher scripts
+├── 打开汉化控制中心.bat / 运行汉化.sh  # Windows / Linux dashboard launcher
+├── 启动汉化版.bat                 # Windows one-shot launch self-check entry
 ├── README.md / README.en.md
 └── CHANGELOG.md / CHANGELOG.en.md
 ```

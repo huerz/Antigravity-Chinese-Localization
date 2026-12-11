@@ -38,9 +38,9 @@ const declaredFlags = flagsMatch
   : [];
 const expectedFlags = [
   '--apply-only', '--auto-restore', '--check-status', '--now', '--launch-signed',
-  '--post-account-switch', '--launch-localized', '--json'
+  '--post-account-switch', '--launch-localized', '--json', '--ensure', '--quiet'
 ].sort();
-check('白名单恰好是真实存在的八个参数', declaredFlags.join(' '), expectedFlags.join(' '));
+check('白名单恰好是真实存在的十个参数', declaredFlags.join(' '), expectedFlags.join(' '));
 
 // 白名单里的每个参数都必须真的被 process.argv.includes 分支处理
 const unhandled = declaredFlags.filter(
@@ -83,12 +83,14 @@ for (const phantom of phantomCommands) {
   check(`README.en.md 不再出现假的命令行 ${phantom}`, readmeEnSource.includes(phantom), false);
 }
 
-for (const realFlag of expectedFlags.filter(flag => flag !== '--json')) {
+for (const realFlag of expectedFlags.filter(flag => flag !== '--json' && flag !== '--quiet')) {
   check(`README.md 记录了真实参数 ${realFlag}`, readmeSource.includes(`localize.js ${realFlag}`), true);
   check(`README.en.md 记录了真实参数 ${realFlag}`, readmeEnSource.includes(`localize.js ${realFlag}`), true);
 }
 check('README.md 记录了 --json 输出修饰参数', readmeSource.includes('--json'), true);
+check('README.md 记录了 --quiet 静默修饰参数', readmeSource.includes('--quiet'), true);
 check('README.en.md 记录了 --json 输出修饰参数', readmeEnSource.includes('--json'), true);
+check('README.en.md 记录了 --quiet 静默修饰参数', readmeEnSource.includes('--quiet'), true);
 
 check('README.md 声明了参数白名单约束', readmeSource.includes('参数白名单'), true);
 check('README.en.md 声明了参数白名单约束', /argument whitelist/i.test(readmeEnSource), true);
